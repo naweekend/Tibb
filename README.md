@@ -6,13 +6,58 @@
 
 # Tibb (طب) — Offline Clinical Triage, First-Aid & Daily Health Companion
 
-> **Capital Youth Expo · Hackathon (Innovation Sprint) · Competition Code: `04-HK` · Track 2: Healthcare**
+## Download Tibb Android App
 
-- **Live Web PWA Demo:** `<!-- TODO: Paste your Netlify / Vercel / GitHub Pages URL here -->`
-- **Android APK Download (`Tibb.apk`):** `<!-- TODO: Paste your GitHub Releases / Google Drive direct download URL here -->`
-- **2-Minute Video Walkthrough:** `<!-- TODO: Paste your YouTube / Loom / Google Drive video URL here -->`
+<p align="center">
+  <a href="https://shorturl.at/oI4J5">
+    <img src="https://img.shields.io/badge/Download%20for-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" />
+  </a>
+</p>
 
----
+## Team Tibb Members
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Hamza-Ziaa">
+        <img src="https://github.com/Hamza-Ziaa.png" width="110" alt="M. Hamza Zia" />
+        <br />
+        <b>M. Hamza Zia</b>
+      </a>
+      <br />
+      <sub>Team Lead</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/muhammedaliraza61-cmd">
+        <img src="https://github.com/muhammedaliraza61-cmd.png" width="110" alt="Muhammad Ali Raza" />
+        <br />
+        <b>Muhammad Ali Raza</b>
+      </a>
+      <br />
+      <sub>UI/UX Lead</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/nawazishali-cs">
+        <img src="https://github.com/nawazishali-cs.png" width="110" alt="Nawazish Ali" />
+        <br />
+        <b>Nawazish Ali</b>
+      </a>
+      <br />
+      <sub>UI/UX Co-Lead</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/naweekend">
+        <img src="https://github.com/naweekend.png" width="110" alt="Ch Muhammad Nabeel Sadiq" />
+        <br />
+        <b>Ch Muhammad Nabeel Sadiq</b>
+      </a>
+      <br />
+      <sub>Technical Lead</sub>
+    </td>
+  </tr>
+</table>
 
 ## 1. Problem Statement & Solution
 

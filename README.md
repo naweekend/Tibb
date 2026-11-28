@@ -14,7 +14,7 @@
 
 ---
 
-## Download Tibb
+## Download Tibb Android App
 
 <p align="center">
   <a href="https://shorturl.at/oI4J5">

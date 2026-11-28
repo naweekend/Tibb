@@ -1,0 +1,6 @@
+{
+  "name": "Tibb — Offline Clinical Triage",
+  "description": "100% offline rule-based healthcare guidance and WHO IMCI/ETAT clinical triage system with structured symptom evaluation, first aid, vitals estimator, lab OCR, and encrypted family health vault.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}

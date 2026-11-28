@@ -1,0 +1,145 @@
+{
+  "knowledgeBaseMeta": {
+    "version": "2.2.0-offline",
+    "lastReviewedDate": "2026-11-25",
+    "mode": "100_PERCENT_OFFLINE_RULE_BASED",
+    "sources": [
+      "WHO IMCI & ETAT Chart Booklet",
+      "WHO Basic Emergency Care (WHO/ICRC)",
+      "WHO Guidelines for Management of Snakebites (South Asia)",
+      "WHO Maternal & Post-Operative Safety Checklists",
+      "NHS Health A-Z Clinical Guidance",
+      "CDC Clinical & First Aid Guidance",
+      "MedlinePlus Medical Encyclopedia"
+    ],
+    "coverageDomains": [
+      "Common Acute Illnesses (Cold, Viral Fever, Throat, Ear, Eye)",
+      "Respiratory & Pediatric IMCI Breathing Warnings",
+      "Digestive, Hydration, Gallbladder, Stone & Acute Abdomen",
+      "Cardiovascular, Clot (DVT/PE) & Hypertensive Crisis",
+      "Neurological, Headache Subtypes, Stroke FAST & Seizures",
+      "Infectious, Dengue, Typhoid, Malaria, TB, Hepatitis & UTI",
+      "Injuries, Burns, Bleeding, Snakebites, Animal Bites & Poisoning",
+      "Allergic Reactions, Anaphylaxis & Panic vs Cardiac Differentiation",
+      "Diabetes (Hypo / DKA), BP, Thyroid & Anemia Warnings",
+      "Women's Health, Menstrual Care, Pregnancy & Post-Surgery Warnings"
+    ],
+    "scopeAndLimitations_en": [
+      "100% offline rule-based medical guidance — never uses cloud AI and is not a medical diagnosis.",
+      "Covers common, emergency, maternal, menstrual, post-operative, and key systemic/rare red-flag patterns.",
+      "Never prescribes antibiotics, steroids, or exact medication dosages.",
+      "Always seek licensed medical care if symptoms are severe, unusual, or worsening."
+    ],
+    "scopeAndLimitations_ur": [
+      "یہ 100 فیصد آف لائن اصولوں پر مبنی طبی رہنمائی ہے — حتمی تشخیص کا متبادل نہیں۔",
+      "عام بیماریوں، ہنگامی حالتوں، خواتین و حمل، سرجری کے بعد اور نایاب خطرات کی علامات شامل ہیں۔",
+      "ادویات یا اینٹی بائیوٹک تجویز نہیں کی جاتیں۔ شدید علامات پر فوراً ڈاکٹر سے ملیں۔"
+    ]
+  },
+  "categories": [
+    {
+      "id": "HEAD_NEURO",
+      "label_en": "Head & Nerve",
+      "label_ur": "سر اور اعصاب",
+      "short_en": "Headache, dizziness, FAST, fits",
+      "short_ur": "سر درد، چکر، فالج، جھٹکے",
+      "icon": "Brain"
+    },
+    {
+      "id": "CHEST_HEART",
+      "label_en": "Chest & Heart",
+      "label_ur": "سینہ اور دل",
+      "short_en": "Chest pressure, racing heart, clot alert",
+      "short_ur": "سینے کا دباؤ، دل کی دھڑکن",
+      "icon": "HeartPulse"
+    },
+    {
+      "id": "BREATHING_AIRWAYS",
+      "label_en": "Breathing & Throat",
+      "label_ur": "سانس اور گلا",
+      "short_en": "Short breath, wheeze, cough, choking",
+      "short_ur": "سانس پھولنا، دمہ، کھانسی، گلا",
+      "icon": "Wind"
+    },
+    {
+      "id": "FEVER_INFECTION",
+      "label_en": "Fever & Infections",
+      "label_ur": "بخار اور انفیکشن",
+      "short_en": "Dengue, typhoid, malaria, UTI, jaundice",
+      "short_ur": "بخار، ڈینگی، ملیریا، یرقان، پیشاب",
+      "icon": "Thermometer"
+    },
+    {
+      "id": "STOMACH_GI",
+      "label_en": "Stomach & Kidney",
+      "label_ur": "پیٹ، جگر اور گردہ",
+      "short_en": "Belly pain, reflux, loose stools, stones",
+      "short_ur": "پیٹ درد، تیزابیت، دست، پتھری",
+      "icon": "Activity"
+    },
+    {
+      "id": "BITES_INJURIES_POISON",
+      "label_en": "Bites, Burns & Poison",
+      "label_ur": "کاٹنا، جلنا اور زہر",
+      "short_en": "Snake, dog, cuts, burns, drowning",
+      "short_ur": "سانپ، کتا، زخم، جلنا، ڈوبنا",
+      "icon": "ShieldAlert"
+    },
+    {
+      "id": "SKIN_ALLERGY",
+      "label_en": "Skin & Allergy",
+      "label_ur": "جلد اور الرجی",
+      "short_en": "Swelling, hives, rash, skin infection",
+      "short_ur": "گلے کی سوجن، خارش، دانے",
+      "icon": "Sparkles"
+    },
+    {
+      "id": "EYE_EAR",
+      "label_en": "Eye & Ear",
+      "label_ur": "آنکھ اور کان",
+      "short_en": "Vision halos/loss, red eye, earache",
+      "short_ur": "نظر کی تبدیلی، آنکھ، کان درد",
+      "icon": "Eye"
+    },
+    {
+      "id": "MUSCULO_HEAT",
+      "label_en": "Joints, Spine & Heat",
+      "label_ur": "جوڑ، کمر اور لو",
+      "short_en": "Sprain, nerve pain, calf clot, heatstroke",
+      "short_ur": "موچ، کمر درد، ٹانگ سوجن، لو",
+      "icon": "Bone"
+    },
+    {
+      "id": "CHRONIC_METABOLIC",
+      "label_en": "Sugar, BP & Blood",
+      "label_ur": "شوگر، بی پی اور خون",
+      "short_en": "Low/high sugar, BP spikes, anemia, thyroid",
+      "short_ur": "شوگر، بی پی، خون کی کمی، تھائیرائیڈ",
+      "icon": "Gauge"
+    },
+    {
+      "id": "PEDIATRIC_OLDER_PREGNANCY",
+      "label_en": "Child & Senior",
+      "label_ur": "بچے اور بزرگ",
+      "short_en": "Infant danger, croup, senior falls",
+      "short_ur": "بچوں کی علامات، بزرگوں کے مسائل",
+      "icon": "Users"
+    },
+    {
+      "id": "WOMEN_GYNE_PREGNANCY",
+      "label_en": "Periods & Pregnancy",
+      "label_ur": "خواتین، ماہواری اور حمل",
+      "short_en": "Period cramps, heavy bleed, pregnancy alerts",
+      "short_ur": "ماہواری درد، زیادہ خون، حمل کی علامات",
+      "icon": "HeartHandshake"
+    },
+    {
+      "id": "SURGICAL_POSTOP_WOUNDS",
+      "label_en": "Post-Op & Rare Signs",
+      "label_ur": "آپریشن کے بعد اور نایاب علامات",
+      "short_en": "Stitches, post-op fever, clot, panic vs heart",
+      "short_ur": "ٹانکے، سرجری بخار، کلاٹ، گھبراہٹ",
+      "icon": "Stethoscope"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" fill="none">
+  <rect width="1100" height="440" rx="24" fill="#F7F5FC" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="40" y="44" fill="#22143A" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="600">Tibb (طب) — 100% Offline Deterministic Architecture</text>
+  <text x="40" y="66" fill="#6A5D85" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13">Zero external AI SDKs · Zero telemetry · Runs identically in PWA &amp; Android Capacitor APK</text>
+
+  <!-- Node 1: User Device -->
+  <rect x="40" y="100" width="220" height="120" rx="18" fill="#2C194D"/>
+  <text x="60" y="135" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">1. Client UI (React 19)</text>
+  <text x="60" y="158" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• EN / اردو / Roman Urdu</text>
+  <text x="60" y="177" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 110 BPM CPR &amp; Breath Pacers</text>
+  <text x="60" y="196" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Daily Check-In &amp; Vitals</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M265 160 L320 160" stroke="#4A2B7A" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="320,154 332,160 320,166" fill="#4A2B7A"/>
+
+  <!-- Node 2: Emergency Gate -->
+  <rect x="336" y="100" width="240" height="120" rx="18" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="356" y="135" fill="#991B1B" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">2. Emergency Red-Flag Gate</text>
+  <text x="356" y="158" fill="#7F1D1D" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Always runs FIRST (&lt;1 ms)</text>
+  <text x="356" y="177" fill="#7F1D1D" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 18 WHO IMCI / ETAT Rules</text>
+  <text x="356" y="196" fill="#7F1D1D" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Instant 1122 SOS + First Aid</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M580 160 L635 160" stroke="#4A2B7A" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="635,154 647,160 635,166" fill="#4A2B7A"/>
+
+  <!-- Node 3: Condition & DRAP Engine -->
+  <rect x="652" y="100" width="408" height="120" rx="18" fill="#FFFFFF" stroke="#4A2B7A" stroke-width="2"/>
+  <text x="672" y="135" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">3. Offline Condition &amp; Safety Engine</text>
+  <text x="672" y="158" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 70 Curated Conditions + Age/Pregnancy/Post-Op Context</text>
+  <text x="672" y="177" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• DRAP Blocklist (Blocks Antibiotics, Brands &amp; Dosages)</text>
+  <text x="672" y="196" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Non-Diagnostic Verifier &amp; Infant Honey Guard</text>
+
+  <!-- Bottom Row -->
+  <!-- Node 4: Hospital Routing -->
+  <rect x="40" y="270" width="320" height="130" rx="18" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="60" y="305" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">4. Offline Hospital Locator</text>
+  <text x="60" y="328" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 172 Public &amp; Private Facilities</text>
+  <text x="60" y="347" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Interactive Pin-Drop Map (No Tiles)</text>
+  <text x="60" y="366" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Haversine Distance Ranking + BHU QR</text>
+
+  <!-- Node 5: Encrypted Vault -->
+  <rect x="390" y="270" width="330" height="130" rx="18" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="410" y="305" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">5. Encrypted Family Vault</text>
+  <text x="410" y="328" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Dexie IndexedDB (100% On-Device)</text>
+  <text x="410" y="347" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• PBKDF2 (600k) + AES-GCM-256</text>
+  <text x="410" y="366" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• .tibb-backup Export &amp; 1-Click Wipe</text>
+
+  <!-- Node 6: Native & Audio -->
+  <rect x="750" y="270" width="310" height="130" rx="18" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="770" y="305" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">6. Native Android &amp; Audio</text>
+  <text x="770" y="328" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Capacitor LocalNotifications Channel</text>
+  <text x="770" y="347" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Web Audio 110 BPM CPR &amp; TTS</text>
+  <text x="770" y="366" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Strict CSP (connect-src 'self')</text>
+
+  <!-- Vertical connectors -->
+  <path d="M150 220 L150 266" stroke="#8C71C7" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M456 220 L555 266" stroke="#8C71C7" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M856 220 L905 266" stroke="#8C71C7" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>

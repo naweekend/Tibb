@@ -1,0 +1,1604 @@
+[
+  {
+    "id": "cond_ectopic_pregnancy_alert",
+    "name": "Possible Ectopic Pregnancy Warning",
+    "name_ur": "ممکنہ ایکٹوپک حمل کی ہنگامی علامت",
+    "shortDescription": "One-sided pelvic or shoulder-tip pain, light bleeding, or dizziness after a missed period. Needs immediate ultrasound and emergency gynecology care.",
+    "shortDescription_ur": "ماہواری رکنے کے بعد پیٹ کے ایک حصے میں تیز درد، ہلکا خون یا چکر۔ فوری الٹراساؤنڈ اور ہنگامی علاج ضروری ہے۔",
+    "category": "WOMEN_GYNE_PREGNANCY",
+    "commonSymptoms": ["Missed period", "Sharp one-sided lower pelvic pain", "Dizziness or faintness"],
+    "associatedSymptoms": ["Light vaginal spotting", "Shoulder-tip ache"],
+    "riskFactors": ["Missed period", "Prior pelvic infection", "Prior ectopic pregnancy"],
+    "possibleSeverity": "EMERGENCY",
+    "emergencyWarningSigns": ["Sudden fainting", "Severe pelvic pain", "Cold sweat", "Shoulder-tip pain"],
+    "appropriateFirstAid": "MATERNAL_EMERGENCY",
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "No safe home remedy exists — go to the nearest 24/7 emergency maternity hospital or call 1122 right away.",
+      "noteWhenNotApplicable_ur": "گھریلو علاج محفوظ نہیں — فوری 24 گھنٹے زچگی ایمرجنسی ہسپتال جائیں یا 1122 ملائیں۔"
+    },
+    "avoidList": ["Painkillers before ultrasound", "Waiting overnight", "Hot water bottles on sudden severe belly pain"],
+    "whenToConsultDoctor": "Immediately in a hospital emergency department.",
+    "whenUrgentCare": "Same-hour urgent obstetric ultrasound.",
+    "whenEmergencyServices": "Call 1122 immediately if dizzy, fainting, or sudden sharp pelvic pain.",
+    "specialPrecautions": {
+      "children": "Not applicable.",
+      "olderAdults": "Not applicable.",
+      "pregnancy": "Time-critical obstetric emergency requiring immediate emergency ultrasound."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_gyne_ectopic_warning", "sym_maternal_danger"],
+      "supportingAny": ["assoc_missed_period", "assoc_dizziness", "warn_ectopic_pregnancy"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / WHO Maternal Emergency", "referenceTitle": "Ectopic Pregnancy Triage", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_dysmenorrhea_cramps",
+    "name": "Primary Period Cramps (Dysmenorrhea)",
+    "name_ur": "ماہواری کے معمول کے درد",
+    "shortDescription": "Cramping pain in the lower belly or lower back during menstruation caused by natural uterine contractions.",
+    "shortDescription_ur": "ماہواری کے دوران نچلے پیٹ یا کمر میں اینٹھن والا درد جو قدرتی عضلاتی سکڑاؤ سے ہوتا ہے۔",
+    "category": "WOMEN_GYNE_PREGNANCY",
+    "commonSymptoms": ["Lower belly cramping", "Lower back ache"],
+    "associatedSymptoms": ["Mild fatigue", "Mild nausea"],
+    "riskFactors": ["Active menstruation"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Soaking 1+ pad per hour", "Fainting or dizziness", "High fever with foul discharge", "One-sided severe pain after missed period"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Place a warm cloth or wrapped heating pad gently on the lower abdomen for 15–20 minutes.",
+        "Drink warm water or ginger-mint tea and eat light iron-rich meals (daal, spinach, dates + vitamin C).",
+        "Do gentle stretches or a slow walk to ease muscle tension."
+      ],
+      "steps_ur": [
+        "نچلے پیٹ پر 15 سے 20 منٹ نیم گرم کپڑے یا بوتل سے ہلکی ٹکور کریں۔",
+        "گرم پانی یا ادرک پودینہ قہوہ پئیں اور آئرن والی ہلکی غذا (دال، پالک، کھجور) لیں۔",
+        "ہلکی اسٹریچنگ یا آہستہ چہل قدمی سے پٹھوں کو آرام ملتا ہے۔"
+      ]
+    },
+    "avoidList": ["Heavy caffeine", "Very salty processed snacks", "Ignoring soaking bleeding or high fever"],
+    "whenToConsultDoctor": "If pain severely disrupts daily work, worsens over months, or is linked with heavy clots.",
+    "whenUrgentCare": "If fever, foul discharge, or sudden unilateral pain occurs.",
+    "whenEmergencyServices": "Call 1122 if fainting, soaking 1+ pad per hour, or possible pregnancy bleeding.",
+    "specialPrecautions": {
+      "children": "Adolescents with severe pain disrupting school benefit from gynecologic review.",
+      "olderAdults": "Any bleeding after menopause MUST be evaluated promptly by a doctor.",
+      "pregnancy": "Bleeding or cramping during pregnancy needs urgent maternity evaluation."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_gyne_period_cramps"],
+      "supportingAny": ["assoc_nausea_vomit"],
+      "excludeIfSevere": true,
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / ACOG", "referenceTitle": "Dysmenorrhea Self-Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_heavy_menstrual_bleeding",
+    "name": "Heavy Menstrual Bleeding (Anemia & Shock Risk)",
+    "name_ur": "غیر معمولی تیز ماہواری (خون کی کمی کا خطرہ)",
+    "shortDescription": "Bleeding soaking 1+ pad every hour, passing large clots, or causing dizziness and weakness.",
+    "shortDescription_ur": "ہر گھنٹے ایک سے زیادہ پیڈ بھرنا، بڑے گٹھے آنا یا چکر و کمزوری محسوس ہونا۔",
+    "category": "WOMEN_GYNE_PREGNANCY",
+    "commonSymptoms": ["Soaking 1+ pad/hour", "Large blood clots", "Weakness or dizziness"],
+    "associatedSymptoms": ["Pale skin", "Shortness of breath"],
+    "riskFactors": ["Active menstruation", "Anemia", "Fibroids or clotting issues"],
+    "possibleSeverity": "EMERGENCY",
+    "emergencyWarningSigns": ["Fainting or feeling lightheaded", "Soaking 2+ pads in 2 hours", "Positive pregnancy possibility"],
+    "appropriateFirstAid": "UNCONTROLLED_BLEEDING",
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "No safe home remedy replaces urgent hospital assessment — rest lying down and seek same-hour medical care.",
+      "noteWhenNotApplicable_ur": "گھریلو علاج کافی نہیں — آرام سے لیٹ کر فوری ہسپتال ایمرجنسی جائیں۔"
+    },
+    "avoidList": ["Standing or heavy lifting", "Self-prescribed clotting pills or hormones"],
+    "whenToConsultDoctor": "Same-day emergency clinic or gynecologist visit.",
+    "whenUrgentCare": "Immediately if soaking a pad every 1–2 hours.",
+    "whenEmergencyServices": "Call 1122 immediately if dizzy, pale, cold sweat, or fainting.",
+    "specialPrecautions": {
+      "children": "Urgent review needed for heavy adolescent bleeding (rule out clotting disorders).",
+      "olderAdults": "Post-menopausal bleeding requires urgent oncology/gynecology assessment.",
+      "pregnancy": "Treat all heavy bleeding with possible pregnancy as an immediate obstetric emergency."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_gyne_heavy_bleeding"],
+      "supportingAny": ["assoc_heavy_flow", "assoc_dizziness", "warn_heavy_bleed_pad_hour"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / WHO", "referenceTitle": "Abnormal Uterine Bleeding Triage", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_postop_wound_sepsis",
+    "name": "Post-Operative Wound Infection / Sepsis Alert",
+    "name_ur": "آپریشن کے زخم میں انفیکشن یا سیپسس کا خطرہ",
+    "shortDescription": "Increasing redness, heat, pus, opening stitches, or fever after recent surgery. Requires prompt surgical review.",
+    "shortDescription_ur": "حالیہ سرجری کے بعد ٹانکوں پر سرخی، پیپ، گرمائش یا بخار۔ فوری سرجن کو دکھانا ضروری ہے۔",
+    "category": "SURGICAL_POSTOP_WOUNDS",
+    "commonSymptoms": ["Incision warmth or spreading redness", "Pus or cloudy drainage", "Post-op fever"],
+    "associatedSymptoms": ["Chills", "Stitches pulling apart"],
+    "riskFactors": ["Recent surgery", "Diabetes"],
+    "possibleSeverity": "HIGH",
+    "emergencyWarningSigns": ["High fever or shivering chills", "Rapid heartbeat/breathing", "Confusion", "Foul pus or stitches splitting open"],
+    "appropriateFirstAid": "SEVERE_DEHYDRATION_SHOCK",
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "No safe home remedy — keep dressing clean and dry only, and contact your surgical team or hospital today.",
+      "noteWhenNotApplicable_ur": "گھریلو علاج یا ٹوٹکے نہ لگائیں — صرف پٹی صاف خشک رکھیں اور فوری ہسپتال جائیں۔"
+    },
+    "avoidList": ["Turmeric, honey, oil, or home creams on surgical stitches", "Squeezing pus", "Unprescribed antibiotics"],
+    "whenToConsultDoctor": "Contact your operating surgeon or hospital clinic the same day.",
+    "whenUrgentCare": "Same day for any pus, spreading redness, or stitch separation.",
+    "whenEmergencyServices": "Call 1122 immediately for high fever, chills, dizziness, or confusion (sepsis signs).",
+    "specialPrecautions": {
+      "children": "Pediatric post-op fevers escalate fast — urgent surgical check required.",
+      "olderAdults": "Confusion or low energy may be the earliest sign of post-op infection.",
+      "pregnancy": "C-section or episiotomy wound fever/pus needs same-day maternity hospital care."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_postop_high_fever_pus", "sym_postop_wound_redness"],
+      "supportingAny": ["assoc_postop_pus_warmth", "assoc_fever_chills", "assoc_swelling_redness", "warn_postop_sepsis"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / CDC", "referenceTitle": "Surgical Site Infection Prevention", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_dvt_pe_clot",
+    "name": "Deep Vein Thrombosis (DVT) / Lung Clot Warning",
+    "name_ur": "ٹانگ کی رگ میں کلاٹ (DVT) یا پھیپھڑوں کا خطرہ",
+    "shortDescription": "One calf or thigh swollen, hot, and painful — especially after surgery or long bed rest. Can travel to lungs if untreated.",
+    "shortDescription_ur": "ایک ٹانگ یا پنڈلی میں سوجن، گرمائش اور درد — خاص طور پر سرجری یا بستر کے آرام کے بعد۔",
+    "category": "SURGICAL_POSTOP_WOUNDS",
+    "commonSymptoms": ["One-sided calf swelling", "Calf warmth and deep ache", "Sudden shortness of breath"],
+    "associatedSymptoms": ["Sharp chest pain on deep breath", "Fast heart rate"],
+    "riskFactors": ["Recent surgery", "Pregnancy/Postpartum", "Prolonged immobility"],
+    "possibleSeverity": "EMERGENCY",
+    "emergencyWarningSigns": ["Sudden shortness of breath", "Sharp chest pain", "Coughing blood", "Dizziness/fainting"],
+    "appropriateFirstAid": "CHEST_PAIN",
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "DO NOT massage or press the swollen calf — this can dislodge a clot. Keep leg still and go to hospital emergency now.",
+      "noteWhenNotApplicable_ur": "سوجی ہوئی ٹانگ کی مالش ہرگز نہ کریں — کلاٹ پھیپھڑوں میں جا سکتا ہے۔ فوراً ہسپتال جائیں۔"
+    },
+    "avoidList": ["Massaging the painful leg", "Vigorous walking or stretching", "Hot oil rubs"],
+    "whenToConsultDoctor": "Emergency hospital ultrasound (Doppler) required today.",
+    "whenUrgentCare": "Immediate same-day ER evaluation.",
+    "whenEmergencyServices": "Call 1122 immediately if chest pain, breathlessness, or fainting occurs.",
+    "specialPrecautions": {
+      "children": "Rare in children; urgent evaluation needed if swollen limb occurs.",
+      "olderAdults": "Higher clot risk after fractures, stroke, or bed rest.",
+      "pregnancy": "Pregnancy and 6 weeks postpartum carry higher clot risk — urgent scan needed."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_postop_calf_swell_sob", "sym_chest_pleuritic"],
+      "supportingAny": ["assoc_unilateral_leg_swell", "warn_dvt_pe_clot"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / NICE", "referenceTitle": "Venous Thromboembolism Red Flags", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_dka_diabetic_crisis",
+    "name": "Diabetic Crisis (DKA / Severe Sugar Warning)",
+    "name_ur": "شوگر کا شدید بحران (DKA / ہائپو)",
+    "shortDescription": "Dangerous drop (<54) OR severe high blood sugar (>300) with vomiting, deep rapid breathing, or fruity breath odor.",
+    "shortDescription_ur": "شوگر کا انتہائی کم یا 300 سے زائد ہو کر قے، تیز گہرا سانس یا غنودگی ہونا۔",
+    "category": "CHRONIC_METABOLIC",
+    "commonSymptoms": ["Blood sugar >300 or <54 mg/dL", "Repeated vomiting", "Deep fast breathing"],
+    "associatedSymptoms": ["Extreme thirst", "Confusion or drowsiness"],
+    "riskFactors": ["Diabetes", "Missed insulin", "Acute infection"],
+    "possibleSeverity": "EMERGENCY",
+    "emergencyWarningSigns": ["Drowsiness or inability to swallow", "Fruity/acetone breath", "Vomiting all fluids", "Sugar <54 mg/dL"],
+    "appropriateFirstAid": "SEVERE_DEHYDRATION_SHOCK",
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "Go to emergency hospital immediately for IV fluids and doctor-monitored care (only give sugar sips if <70 AND awake).",
+      "noteWhenNotApplicable_ur": "فوری ایمرجنسی ہسپتال جائیں (صرف شوگر 70 سے کم اور ہوش میں ہونے پر میٹھا پانی دیں)۔"
+    },
+    "avoidList": ["Guessing extra insulin doses blindly", "Forcing drinks if drowsy"],
+    "whenToConsultDoctor": "Immediate emergency hospital assessment.",
+    "whenUrgentCare": "Same-hour emergency hospital visit.",
+    "whenEmergencyServices": "Call 1122 immediately for confusion, vomiting + high sugar, or fainting.",
+    "specialPrecautions": {
+      "children": "Type 1 diabetes children can enter DKA within hours during illness — rush to ER.",
+      "olderAdults": "High hyperosmolar dehydration risk — urgent IV fluids required.",
+      "pregnancy": "Gestational diabetes spikes need urgent obstetric team review."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_chronic_sugar_crisis"],
+      "supportingAny": ["warn_dka_fruity_breath", "warn_vomits_everything"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "CDC / WHO Diabetes", "referenceTitle": "Diabetic Ketoacidosis Emergency", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_hepatitis_jaundice",
+    "name": "Acute Hepatitis / Jaundice Pattern",
+    "name_ur": "یرقان یا جگر کی سوزش کی علامات",
+    "shortDescription": "Yellowing of eyes or skin, dark tea-colored urine, upper right belly ache, nausea, and deep fatigue.",
+    "shortDescription_ur": "آنکھوں یا جلد کا پیلا پن، گہرا پیشاب، متلی اور بھوک نہ لگنا۔",
+    "category": "FEVER_INFECTION",
+    "commonSymptoms": ["Yellow whites of eyes", "Dark brown/tea urine", "Nausea and poor appetite"],
+    "associatedSymptoms": ["Mild fever", "Fatigue", "Pale stools"],
+    "riskFactors": ["Contaminated water/food", "Recent unscreened injections"],
+    "possibleSeverity": "HIGH",
+    "emergencyWarningSigns": ["Confusion or extreme drowsiness", "Vomiting blood", "Bleeding gums or easy bruising", "Abdominal swelling"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Drink boiled, cooled water, fresh fruit juice, and light ORS sips for hydration.",
+        "Eat bland boiled meals (khichdi, banana, oats, light daal) and rest completely.",
+        "Arrange liver blood tests (LFTs / viral hepatitis panel) with a physician promptly."
+      ],
+      "steps_ur": [
+        "ابلا ہوا صاف پانی، تازہ ہلکا مشروب اور او آر ایس پئیں اور مکمل آرام کریں۔",
+        "سادہ غیر تلی ہوئی غذا (کھچڑی، کیلا، دلیہ) کھائیں اور تیل گھی سے پرہیز کریں۔",
+        "ڈاکٹر کے مشورے سے جگر کے ٹیسٹ (LFTs) ضرور کروائیں۔"
+      ]
+    },
+    "avoidList": ["Painkillers like extra paracetamol without doctor advice", "Hakeemi/untested liver syrups or street herbs", "Fried fatty food"],
+    "whenToConsultDoctor": "See a licensed doctor within 24 hours for liver function lab testing.",
+    "whenUrgentCare": "Same-day care if vomiting prevents drinking fluids.",
+    "whenEmergencyServices": "Call 1122 immediately for confusion, severe sleepiness, or unusual bleeding.",
+    "specialPrecautions": {
+      "children": "Prevent dehydration carefully; check clean drinking water for whole family.",
+      "olderAdults": "Medication review needed immediately to pause liver-processed pills safely.",
+      "pregnancy": "Jaundice in pregnancy can signal acute liver emergency (HELLP / Hepatitis E) — urgent hospital check."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_jaundice_yellow"],
+      "supportingAny": ["assoc_yellow_eyes", "assoc_nausea_vomit", "assoc_fever_chills"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / MedlinePlus", "referenceTitle": "Viral Hepatitis & Jaundice Guidance", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_renal_colic_stone",
+    "name": "Possible Kidney Stone (Renal Colic)",
+    "name_ur": "گردے کی پتھری کا ممکنہ درد",
+    "shortDescription": "Waves of sharp cramping pain starting in the back/side flank and radiating toward the lower groin, sometimes with pink urine.",
+    "shortDescription_ur": "کمر کے پہلو سے اٹھ کر پیٹ کے نچلے حصے تک جانے والا تیز لہر دار درد۔",
+    "category": "STOMACH_GI",
+    "commonSymptoms": ["Sharp flank-to-groin wave pain", "Nausea or restlessness", "Frequent urge to urinate"],
+    "associatedSymptoms": ["Burning urine", "Blood-tinged urine"],
+    "riskFactors": ["Hot climate dehydration", "Low water intake", "Prior kidney stones"],
+    "possibleSeverity": "HIGH",
+    "emergencyWarningSigns": ["High fever & shaking chills", "Unable to pass urine at all", "Uncontrollable vomiting", "Only one kidney"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "Ultrasound and urinalysis are needed to confirm size and rule out blockage or infection. Sip clean water if not vomiting and see a doctor today.",
+      "noteWhenNotApplicable_ur": "پتھری کے سائز اور رکاوٹ جانچنے کے لیے الٹراساؤنڈ اور ڈاکٹر معائنہ ضروری ہے۔ قے نہ ہو تو تھوڑا پانی پئیں اور آج ہی کلینک جائیں۔"
+    },
+    "avoidList": ["Excessive forced fluid chugging if urine is blocked", "Ignoring fever with flank pain"],
+    "whenToConsultDoctor": "Same-day clinic or ultrasound check.",
+    "whenUrgentCare": "Same hour if pain is severe or vomiting occurs.",
+    "whenEmergencyServices": "Call 1122 if flank pain is paired with high fever/chills or inability to urinate (infected obstruction).",
+    "specialPrecautions": {
+      "children": "Rare in children — always needs pediatric hospital evaluation.",
+      "olderAdults": "Check blood pressure & rule out aortic pain in sudden back/flank pain.",
+      "pregnancy": "Same-day obstetric ultrasound needed before any pain medication."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_kidney_stone", "sym_uti_flank_fever"],
+      "supportingAny": ["assoc_burning_urine", "assoc_nausea_vomit"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / AUA", "referenceTitle": "Kidney Stones Triage", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_gallbladder_biliary",
+    "name": "Possible Gallbladder / Biliary Attack",
+    "name_ur": "پتے کی پتھری یا سوزش کا ممکنہ درد",
+    "shortDescription": "Steady aching or sharp pain in the upper right belly after oily/heavy meals, sometimes radiating to the right shoulder blade.",
+    "shortDescription_ur": "تلی یا چکنائی والی خوراک کے بعد پیٹ کے دائیں اوپری حصے میں درد جو کمر تک جا سکتا ہے۔",
+    "category": "STOMACH_GI",
+    "commonSymptoms": ["Right upper belly pain", "Triggered after meals", "Nausea"],
+    "associatedSymptoms": ["Shoulder blade ache", "Fever if inflamed"],
+    "riskFactors": ["Fatty meals", "Family history"],
+    "possibleSeverity": "HIGH",
+    "emergencyWarningSigns": ["Fever with chills", "Yellow eyes (jaundice)", "Rigid abdomen", "Pain lasting > 4 hours"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "Avoid food temporarily until examined; visit a clinic/hospital today for abdominal ultrasound (rule out cholecystitis).",
+      "noteWhenNotApplicable_ur": "معائنے تک چکنائی و کھانا روکیں اور آج ہی الٹراساؤنڈ و ڈاکٹر چیک اپ کروائیں۔"
+    },
+    "avoidList": ["Fried or creamy foods", "Ignoring fever or yellow eyes"],
+    "whenToConsultDoctor": "Same-day medical evaluation and ultrasound.",
+    "whenUrgentCare": "Prompt ER care if pain lasts > 4 hours or fever develops.",
+    "whenEmergencyServices": "Call 1122 for board-hard belly, yellow eyes + fever, or fainting.",
+    "specialPrecautions": {
+      "children": "Urgent pediatric surgical evaluation needed.",
+      "olderAdults": "Higher risk of silent gallbladder perforation — low threshold for ER.",
+      "pregnancy": "Same-day maternity surgical review needed."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_gallbladder_pain"],
+      "supportingAny": ["assoc_nausea_vomit", "assoc_yellow_eyes", "assoc_fever_chills"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / MedlinePlus", "referenceTitle": "Gallstones & Cholecystitis", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_severe_anemia",
+    "name": "Anemia / Low Hemoglobin Warning",
+    "name_ur": "خون کی کمی (اینیمیا / ہیموگلوبن کم ہونا)",
+    "shortDescription": "Pale inner eyelids/palms, fatigue, palpitations, and breathlessness on climbing stairs due to low red blood cells or iron.",
+    "shortDescription_ur": "ہتھیلیوں اور آنکھوں کا پیلا پن، تھکاوٹ، دل دھڑکنا اور سیڑھیاں چڑھنے پر سانس پھولنا۔",
+    "category": "CHRONIC_METABOLIC",
+    "commonSymptoms": ["Pale skin/eyelids", "Fatigue and weakness", "Breathless on exertion"],
+    "associatedSymptoms": ["Dizziness", "Fast heartbeat"],
+    "riskFactors": ["Heavy periods", "Pregnancy", "Thalassemia trait / poor iron intake"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["Chest pain", "Fainting", "Breathless while sitting still", "Pale child unable to feed"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Get a simple CBC & Ferritin blood test at a clinic before starting high-dose supplements.",
+        "Pair natural iron foods (lentils, spinach, liver/lean meat, black chickpeas) with Vitamin C (lemon/guava) to boost absorption.",
+        "Avoid drinking chai/tea within 1 hour of meals (tea tannins block iron absorption)."
+      ],
+      "steps_ur": [
+        "سپلیمنٹ شروع کرنے سے پہلے کلینک سے CBC اور آئرن لیب ٹیسٹ کروائیں۔",
+        "آئرن والی غذا (دالیں، پالک، کالے چنے، گوشت) کے ساتھ لیموں یا امرود لیں۔",
+        "کھانے کے فوری بعد یا پہلے 1 گھنٹہ چائے نہ پئیں کیونکہ چائے آئرن جذب ہونے سے روکتی ہے۔"
+      ]
+    },
+    "avoidList": ["Chai right with meals", "Skipping thalassemia screening if chronic family anemia exists"],
+    "whenToConsultDoctor": "Schedule clinic CBC review this week.",
+    "whenUrgentCare": "Same day if dizzy at rest or pregnant with Hb < 9.",
+    "whenEmergencyServices": "Call 1122 if chest pain, fainting, or breathlessness at rest occurs.",
+    "specialPrecautions": {
+      "children": "Severe pallor in children requires urgent pediatric blood count.",
+      "olderAdults": "New anemia in seniors needs GI evaluation to rule out silent blood loss.",
+      "pregnancy": "Routine prenatal iron and CBC monitoring is essential."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_severe_anemia", "sym_neuro_mild_dizziness"],
+      "supportingAny": ["assoc_dizziness", "assoc_heavy_flow"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO", "referenceTitle": "Anemia Prevention & Control", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_thyroid_endocrine",
+    "name": "Possible Thyroid / Endocrine Imbalance",
+    "name_ur": "تھائیرائیڈ یا ہارمونل توازن کی خرابی",
+    "shortDescription": "Unexplained weight loss or gain, hand tremors, sensitivity to heat/cold, hair fall, or mild front-neck fullness.",
+    "shortDescription_ur": "بغیر وجہ وزن کم یا زیادہ ہونا، ہاتھ کانپنا، گرمی یا سردی زیادہ لگنا یا گلے میں سوجن۔",
+    "category": "CHRONIC_METABOLIC",
+    "commonSymptoms": ["Unexplained weight shift", "Hand tremor or cold/heat intolerance", "Fatigue or neck fullness"],
+    "associatedSymptoms": ["Racing pulse", "Irregular periods"],
+    "riskFactors": ["Family thyroid history", "Autoimmune history", "Iodine deficiency"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["High fever + racing heart >130 + delirium (thyroid storm)", "Neck swelling pressing airway"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Use iodized household salt in normal modest cooking amounts.",
+        "Log heart rate, weight, and sleep changes for 7 days and ask your doctor for a simple TSH/T4 blood test."
+      ],
+      "steps_ur": [
+        "کھانے میں مناسب مقدار میں آئوڈین ملا نمک استعمال کریں۔",
+        "ہفتے بھر دھڑکن اور وزن نوٹ کر کے ڈاکٹر سے TSH لیب ٹیسٹ کروائیں۔"
+      ]
+    },
+    "avoidList": ["Unregulated kelp/herbal thyroid pills", "Ignoring racing heartbeat or neck airway pressure"],
+    "whenToConsultDoctor": "Book routine clinic appointment for TSH panel.",
+    "whenUrgentCare": "Same-day care if resting heart rate stays > 115 bpm.",
+    "whenEmergencyServices": "Call 1122 for high fever with severe agitation/racing heart or trouble breathing.",
+    "specialPrecautions": {
+      "children": "Growth delay or early fatigue warrants pediatric TSH screening.",
+      "olderAdults": "Can mimic depression or trigger atrial fibrillation — check pulse regularly.",
+      "pregnancy": "Untreated thyroid imbalance affects baby growth — consult obstetrician early."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_thyroid_endocrine", "sym_chest_palpitations"],
+      "supportingAny": ["assoc_sweating"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / ATA", "referenceTitle": "Thyroid Disorder Triage", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_tb_prolonged_cough",
+    "name": "Prolonged Cough / TB Screening Alert (>14 Days)",
+    "name_ur": "14 دن سے زائد کھانسی / ٹی بی اسکریننگ الرٹ",
+    "shortDescription": "Cough lasting over 2 weeks with evening fever, night sweats, or weight loss. Needs free sputum screening at a clinic.",
+    "shortDescription_ur": "دو ہفتے سے زیادہ کھانسی، شام کا ہلکا بخار، رات کا پسینہ یا وزن گرنا۔ سرکاری مرکز میں مفت ٹیسٹ ضروری ہے۔",
+    "category": "SURGICAL_POSTOP_WOUNDS",
+    "commonSymptoms": ["Cough > 14 days", "Night sweats", "Unexplained weight loss"],
+    "associatedSymptoms": ["Low evening fever", "Blood-streaked sputum"],
+    "riskFactors": ["Household TB contact", "Weight loss", "Diabetes"],
+    "possibleSeverity": "HIGH",
+    "emergencyWarningSigns": ["Coughing up bright red blood", "Severe breathlessness", "High fever with confusion"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "Home remedies cannot treat TB — visit a TB DOTS clinic or hospital this week for free sputum microscopy/X-ray. Wear a mask and ventilate rooms.",
+      "noteWhenNotApplicable_ur": "گھریلو علاج ٹی بی کا متبادل نہیں — قریبی ہسپتال یا ٹی بی سینٹر میں مفت بلغم ٹیسٹ کروائیں اور کمرہ ہوا دار رکھیں۔"
+    },
+    "avoidList": ["Taking random antibiotic courses (masks TB diagnosis)", "Sharing crowded poorly ventilated spaces without masking"],
+    "whenToConsultDoctor": "Visit clinic / TB DOTS center within 48 hours.",
+    "whenUrgentCare": "Same day if blood streaks appear in sputum.",
+    "whenEmergencyServices": "Call 1122 immediately if coughing large amounts of fresh blood or gasping.",
+    "specialPrecautions": {
+      "children": "Children living with any prolonged-cough adult need pediatric screening.",
+      "olderAdults": "Watch weight and appetite loss closely.",
+      "pregnancy": "Safe TB screening & treatment protects both mother and newborn."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_tb_chronic_warning", "sym_cough_over_14d"],
+      "supportingAny": ["assoc_night_sweats_wtloss", "assoc_cough_phlegm", "assoc_fever_chills"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / National TB Control Pakistan", "referenceTitle": "TB Screening Thresholds", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_panic_episode_non_cardiac",
+    "name": "Acute Anxiety / Panic Episode (After Red Flags Cleared)",
+    "name_ur": "اچانک شدید گھبراہٹ یا پینک اٹیک (خطرناک علامات کے بغیر)",
+    "shortDescription": "Sudden surge of fear, rapid breathing, fast heartbeat, or finger tingling lasting 5–20 minutes WITHOUT radiating chest pressure or stroke signs.",
+    "shortDescription_ur": "اچانک خوف، تیز سانس، دھڑکن یا ہاتھوں میں جھنجھناہٹ (بغیر دل کے دورے کی علامات کے)۔",
+    "category": "SURGICAL_POSTOP_WOUNDS",
+    "commonSymptoms": ["Sudden wave of fear", "Fast heartbeat", "Tingling hands or over-breathing"],
+    "associatedSymptoms": ["Mild dizziness", "Sweaty palms"],
+    "riskFactors": ["Recent shock or trauma", "Sleep deprivation", "High caffeine"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["Crushing chest pressure", "Pain to left arm/jaw", "Face droop or slurred speech", "Fainting"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Start the 2-Minute Cyclic Sighing pacer: double-inhale through the nose, long slow 6-second exhale.",
+        "Name 5 things you see and 4 things you can touch to anchor back to your surroundings.",
+        "If chest pressure, jaw/arm pain, or true shortness of breath appears, treat immediately as cardiac emergency."
+      ],
+      "steps_ur": [
+        "2 منٹ کا سانس پیسر شروع کریں: ناک سے دو بار سانس اندر کھینچیں اور 6 سیکنڈ میں آہستہ باہر نکالیں۔",
+        "اردگرد کی 5 چیزیں دیکھیں اور 4 چیزوں کو چھو کر توجہ حال میں لائیں۔",
+        "اگر سینے میں دباؤ یا بازو میں درد ہو تو ہرگز گھبراہٹ سمجھ کر نظر انداز نہ کریں، فوری 1122 بلائیں۔"
+      ]
+    },
+    "avoidList": ["Assuming first-time severe chest pain is 'just anxiety'", "Rebreathing forcefully into tight plastic bags"],
+    "whenToConsultDoctor": "Consult a physician or mental health counselor if panic attacks recur.",
+    "whenUrgentCare": "Same day if first-ever racing heartbeat episode or age > 40 with risk factors.",
+    "whenEmergencyServices": "Call 1122 immediately for chest pressure, arm/jaw pain, fainting, or stroke signs.",
+    "specialPrecautions": {
+      "children": "Calm reassuring presence and slow breathing together.",
+      "olderAdults": "Always rule out heart rhythm or blood pressure events first in older adults.",
+      "pregnancy": "Prioritize left-side calm rest and check blood pressure."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_panic_vs_cardiac", "sym_chest_palpitations"],
+      "supportingAny": ["assoc_dizziness", "assoc_sweating"],
+      "excludeIfSevere": true,
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / Stanford Cyclic Sighing / WHO mhGAP", "referenceTitle": "Panic vs Cardiac Triage", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_acute_glaucoma_alert",
+    "name": "Acute Angle-Closure Glaucoma Warning",
+    "name_ur": "آنکھ کے دباؤ کا اچانک خطرناک حملہ (گلوکوما)",
+    "shortDescription": "Sudden severe one-eye ache, headache, blurred vision with rainbow halos around lights, and nausea. Vision-threatening emergency.",
+    "shortDescription_ur": "ایک آنکھ میں اچانک شدید درد، روشنی کے گرد قوس قزح کے دائرے اور متلی۔ بینائی بچانے کے لیے فوری ایمرجنسی ضروری ہے۔",
+    "category": "EYE_EAR",
+    "commonSymptoms": ["Severe one-eye pain", "Rainbow halos around lights", "Nausea/vomiting"],
+    "associatedSymptoms": ["Red hard eye", "Headache on same side"],
+    "riskFactors": ["Age > 50", "Farsightedness", "Family glaucoma history"],
+    "possibleSeverity": "EMERGENCY",
+    "emergencyWarningSigns": ["Sudden vision blur", "Severe eye pain", "Rainbow halos", "Vomiting with eye pain"],
+    "appropriateFirstAid": "ACUTE_ABDOMINAL_EMERGENCY",
+    "safeHomeCare": {
+      "applicable": false,
+      "steps_en": [],
+      "steps_ur": [],
+      "noteWhenNotApplicable_en": "Permanent vision loss can occur within hours — rush to a hospital eye emergency department immediately.",
+      "noteWhenNotApplicable_ur": "چند گھنٹوں میں مستقل بینائی جا سکتی ہے — فوری آنکھوں کے ایمرجنسی ہسپتال جائیں۔"
+    },
+    "avoidList": ["Using leftover steroid or pupil-dilating eye drops", "Sleeping it off until morning"],
+    "whenToConsultDoctor": "Immediate emergency eye department care.",
+    "whenUrgentCare": "Same-hour eye emergency.",
+    "whenEmergencyServices": "Call 1122 or rush immediately to a tertiary eye emergency unit.",
+    "specialPrecautions": {
+      "children": "Urgent pediatric ophthalmology referral.",
+      "olderAdults": "High-risk emergency in adults over 50.",
+      "pregnancy": "Immediate specialist eye review."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_glaucoma_eye_halos", "sym_eye_sudden_vision_chemical"],
+      "supportingAny": ["assoc_nausea_vomit", "warn_sudden_vision_loss"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / AAO", "referenceTitle": "Acute Angle Closure Eye Emergency", "year": 2025 }],
+    "lastReviewedDate": "2026-11-25"
+  },
+  {
+    "id": "cond_sciatica_radiculopathy",
+    "name": "Sciatica Nerve Pain (Radiating Leg Ache Without Cauda Equina)",
+    "name_ur": "عرق النساء (کمر سے ایک ٹانگ تک جانے والا اعصابی درد)",
+    "shortDescription": "Burning or shooting ache from lower back into one buttock and thigh, while bladder/bowel control and leg strength remain normal.",
+    "shortDescription_ur": "کمر کے نچلے حصے سے ایک کولہے یا ٹانگ میں جاتا ہوا کھنچاؤ یا جھنجھناہٹ والا درد (جبکہ پیشاب اور ٹانگ کی طاقت نارمل ہو)۔",
+    "category": "MUSCULO_HEAT",
+    "commonSymptoms": ["Back-to-leg shooting pain", "Worse sitting or coughing", "Single-side buttock ache"],
+    "associatedSymptoms": ["Mild foot tingling"],
+    "riskFactors": ["Prolonged sitting", "Disc bulge", "Sudden bending strain"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["Groin or inner thigh numbness", "Sudden difficulty passing urine or bowel incontinence", "Both legs weak or foot dragging"],
+    "appropriateFirstAid": "HEAD_SPINAL_TRAUMA",
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Keep moving gently with short slow walks — avoid long sitting (> 30 min) or complete bed rest.",
+        "Use a 15-minute wrapped warm compress on the lower back or a cold pack along the sore hip, plus a pillow under/between knees when lying down.",
+        "If urine trouble, groin numbness, or sudden foot drop appears, go straight to emergency."
+      ],
+      "steps_ur": [
+        "مکمل بستر پر لیٹے رہنے کے بجائے ہلکی آہستہ چہل قدمی جاری رکھیں اور 30 منٹ سے زیادہ لگاتار نہ بیٹھیں۔",
+        "کمر پر 15 منٹ نیم گرم ٹکور کریں اور لیٹتے وقت گھٹنوں کے نیچے یا درمیان تکیہ رکھیں۔",
+        "اگر پیشاب میں رکاوٹ یا پاؤں سن ہونے لگے تو فوراً ایمرجنسی جائیں۔"
+      ]
+    },
+    "avoidList": ["Aggressive spine pulling/manipulation by untrained bone-setters", "Heavy forward bending or twisting lifts", "Sitting on low hard stools"],
+    "whenToConsultDoctor": "Consult a doctor or physiotherapist if radiating leg pain persists beyond 1 week.",
+    "whenUrgentCare": "Same-day medical evaluation if pain is severe or calf numbness progresses.",
+    "whenEmergencyServices": "Call 1122 IMMEDIATELY if groin/saddle numbness, double leg weakness, or bladder/bowel loss develops.",
+    "specialPrecautions": {
+      "children": "Sciatica in children requires urgent pediatric spine review.",
+      "olderAdults": "Screen for vascular claudication or lumbar stenosis.",
+      "pregnancy": "Left-side rest with pelvic pillow eases pregnancy sciatic nerve pressure."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_musc_sciatica_leg_pain"],
+      "excludeIfSevere": true,
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE / NHS", "referenceTitle": "Sciatica & Low Back Red Flags", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_vitd_bone_fatigue",
+    "name": "Vitamin D / Calcium Bone Fatigue Pattern",
+    "name_ur": "وٹامن ڈی اور کیلشیم کی کمی (ہڈیوں میں ہلکا درد و تھکاوٹ)",
+    "shortDescription": "Diffuse aching in ribs, shins, hips, and shoulders paired with low indoor sunlight exposure and muscle fatigue.",
+    "shortDescription_ur": "دھوپ کی کمی کی وجہ سے پنڈلیوں، کولہوں، پسلیوں میں ہلکا درد اور مسلسل جسمانی کمزوری و تھکاوٹ۔",
+    "category": "CHRONIC_METABOLIC",
+    "commonSymptoms": ["Diffuse shin/bone soreness", "Muscle heaviness climbing stairs", "Low outdoor sun exposure"],
+    "associatedSymptoms": ["Fatigue", "Nighttime leg cramps"],
+    "riskFactors": ["Indoor lifestyle", "Full-cover clothing without sun", "Pregnancy/lactation"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Sudden focal bone pain after fall (fracture)", "Fever with bone pain", "Severe chest tightness"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Request a 25-OH Vitamin D & Calcium lab test from your clinician before taking high-dose weekly ampoules/injections.",
+        "Get 15–20 minutes of gentle morning sunlight (before 10:30 AM) on forearms/hands 3–4 days a week.",
+        "Include calcium-rich dairy/yogurt (or fortified milk/sesame seeds & almonds if dairy-free), eggs, and fortified grains."
+      ],
+      "steps_ur": [
+        "زیادہ خوراک والے وٹامن ڈی انجکشن یا کیپسول سے پہلے ڈاکٹر سے 25-OH Vitamin D ٹیسٹ ضرور کروائیں۔",
+        "ہفتے میں 3 سے 4 بار صبح 10:30 بجے سے پہلے 15 منٹ ہلکی دھوپ میں بیٹھیں۔",
+        "غذا میں دودھ، دہی، انڈا یا تل و سبز پتوں والی سبزیاں شامل کریں۔"
+      ]
+    },
+    "avoidList": ["Swallowing unprescribed high-dose Vitamin D injections/ampoules monthly without labs (toxicity/kidney stone risk)"],
+    "whenToConsultDoctor": "Schedule routine physician review and Vitamin D / CBC blood check.",
+    "whenUrgentCare": "Same-day exam if sudden focal bone pain prevents walking.",
+    "whenEmergencyServices": "Call 1122 if severe spasms, breathing distress, or suspected fracture after a fall.",
+    "specialPrecautions": {
+      "children": "Bowlegs, delayed walking, or soft skulls in toddlers require pediatric rickets screening.",
+      "olderAdults": "Pair Vitamin D + weight-bearing courtyard walks to reduce hip fracture risk.",
+      "pregnancy": "Routine prenatal calcium and doctor-dosed Vitamin D protect fetal bone growth."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_vitd_bone_fatigue"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "Endocrine Society / NHS", "referenceTitle": "Vitamin D Deficiency Screening & Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_gout_uric_acid_flare",
+    "name": "Possible Gout / High Uric Acid Acute Joint Flare",
+    "name_ur": "یورک ایسڈ / گٹھیا کا اچانک شدید جوڑ درد (پاؤں کا انگوٹھا یا ٹخنہ)",
+    "shortDescription": "Sudden intensely tender, warm, swollen joint (classic big toe, midfoot, or ankle) triggered after red meat, dehydration, or sugary drinks.",
+    "shortDescription_ur": "بغیر چوٹ کے پیر کے انگوٹھے یا ٹخنے میں اچانک تیز درد، گرمائش اور سوجن (اکثر زیادہ یورک ایسڈ کی وجہ سے)۔",
+    "category": "MUSCULO_HEAT",
+    "commonSymptoms": ["Hot red painful big toe or ankle", "Extreme touch sensitivity even to bedsheet", "Swelling peaking within 24 hours"],
+    "associatedSymptoms": ["Mild warmth around joint"],
+    "riskFactors": ["High uric acid", "Red meat / organ meat", "Dehydration or sweet cold drinks"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["High fever & shivering chills with swollen joint (must rule out septic joint infection)", "Both calves swollen"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Rest and elevate the foot on a soft pillow; place a wrapped cool cloth/ice pack for 15 minutes to ease throbbing warmth.",
+        "Drink 2.5–3 liters of plain water daily (unless kidney/heart fluid-restricted) to help clear uric acid naturally.",
+        "Avoid organ meats (kaleji/paya), heavy red meat, sugary colas/juices, and seek clinic uric acid & joint check."
+      ],
+      "steps_ur": [
+        "پاؤں کو تکیے پر اونچا رکھ کر آرام دیں اور کپڑے میں لپٹی ٹھنڈی پٹی 15 منٹ رکھیں۔",
+        "گردوں کی پابندی نہ ہو تو روزانہ 10 سے 12 گلاس سادہ پانی پئیں تاکہ یورک ایسڈ خارج ہو سکے۔",
+        "کلیجی، پائے، بڑا گوشت اور میٹھے مشروبات سے پرہیز کریں اور ڈاکٹر سے معائنہ کروائیں۔"
+      ]
+    },
+    "avoidList": ["Organ meats (kaleji, maghaz, paya), sugary soft drinks, and heavy frying", "Self-taking high-dose painkillers if kidney disease or stomach ulcer exists"],
+    "whenToConsultDoctor": "See a clinic doctor within 24–48 hours for serum uric acid test and safe flare control.",
+    "whenUrgentCare": "Same-day ER exam if joint redness comes with fever > 100.4°F / chills (to rule out joint infection).",
+    "whenEmergencyServices": "Call 1122 or ER immediately for high fever, shivering, or spreading leg redness.",
+    "specialPrecautions": {
+      "children": "Big-toe swelling with fever in children is usually infection/osteomyelitis — urgent pediatric care.",
+      "olderAdults": "Watch kidney function and dehydration from diuretic blood-pressure medicines.",
+      "pregnancy": "Urgent physician exam before any anti-inflammatory medicine."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_rare_gout_joint_flare"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE / ACR", "referenceTitle": "Gout Diagnosis and Flare Management", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_allergic_viral_conjunctivitis",
+    "name": "Allergic or Viral Pink Eye (Conjunctivitis)",
+    "name_ur": "آنکھ کی الرجی یا وائرل آشوبِ چشم (سرخی، خارش یا پانی)",
+    "shortDescription": "Red, itchy, watery or mild sticky eye without sudden blurry vision, corneal spots, or chemical exposure.",
+    "shortDescription_ur": "آنکھوں میں سرخی، خارش، پانی یا ہلکی چپچپاہٹ (بینائی بالکل صاف اور کوئی کیمیکل نہ گرا ہو)۔",
+    "category": "EYE_EAR",
+    "commonSymptoms": ["Red irritated eye(s)", "Watery clear discharge or morning crusting", "Itchy or gritty sensation"],
+    "associatedSymptoms": ["Sneezing", "Mild lid puffiness"],
+    "riskFactors": ["Seasonal pollen/dust", "School/family contact", "Eye rubbing"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Sudden blurry vision or severe deep eye pain", "Seeing rainbow halos around lights", "Chemical splash or metal chip in eye"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Wash hands thoroughly before and after touching near eyes; do NOT share towels, pillows, kajal/surma, or eye droppers.",
+        "Gently wipe crusts from inner to outer corner using sterile cotton dipped in cooled boiled water.",
+        "Use cool moist compress over closed lids for itching; see clinic before using any steroid eye drops."
+      ],
+      "steps_ur": [
+        "آنکھوں کو چھونے سے پہلے اور بعد میں صابن سے ہاتھ دھوئیں؛ تولیہ، تکیہ یا سرمہ ہرگز شیئر نہ کریں۔",
+        "ابال کر ٹھنڈے کیے گئے پانی میں بھگوئی صاف روئی سے پلکیں اندر سے باہر کی طرف نرمی سے صاف کریں۔",
+        "خارش پر ٹھنڈے پانی کی پٹی رکھیں؛ بغیر ڈاکٹر مشورے کے اسٹیرائیڈ آئی ڈراپس ہرگز نہ ڈالیں۔"
+      ]
+    },
+    "avoidList": ["Over-the-counter steroid eye drops (can permanently worsen corneal ulcers or glaucoma)", "Wearing contact lenses or eye makeup until completely cleared"],
+    "whenToConsultDoctor": "See a doctor or eye clinic within 24–48h if thick yellow/green pus glues lashes shut or redness lasts > 4 days.",
+    "whenUrgentCare": "Same-day ophthalmology exam if light hurts severely (photophobia) or one pupil looks larger.",
+    "whenEmergencyServices": "Call 1122 / eye ER immediately for chemical splash (flush 15 min first) or sudden vision drop.",
+    "specialPrecautions": {
+      "children": "Newborn (< 28 days) sticky red eye needs immediate same-day hospital check.",
+      "olderAdults": "Rule out acute glaucoma if one eye aches sharply with nausea or halos.",
+      "pregnancy": "Safe cool compresses & preservative-free lubricating drops first; verify drops with doctor."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_eye_red_sticky"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "AAO / NHS", "referenceTitle": "Conjunctivitis Red Flag & Home Hygiene Guidance", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_otitis_externa_bppv",
+    "name": "Outer Ear Irritation (Swimmer's Ear) or Positional Vertigo",
+    "name_ur": "کان کا بیرونی ورم (پانی لگنے سے درد) یا کروٹ بدلتے چکر (BPPV)",
+    "shortDescription": "Ear pain worsened by tugging the earlobe/water trapped after showering, OR brief spinning dizziness when turning head in bed.",
+    "shortDescription_ur": "نہانے کے بعد کان میں درد/بھاری پن یا بستر میں کروٹ بدلتے وقت مختصر شدید چکر آنا۔",
+    "category": "EYE_EAR",
+    "commonSymptoms": ["Ear fullness or itch after bathing", "Pain pulling outer ear", "Brief room-spinning wave turning head"],
+    "associatedSymptoms": ["Mild muffled hearing"],
+    "riskFactors": ["Water trapped after shower", "Cotton-bud scraping", "Inner ear crystal shift"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Red hot swelling behind ear bone + fever", "Face droop, slurred speech, or inability to walk straight"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Keep ears dry while showering (coat clean cotton lightly with petroleum jelly at outer opening during bath, remove right after).",
+        "NEVER push cotton buds, hairpins, feathers, or warm cooking oil deep into a painful or perforated ear canal.",
+        "For positional spinning dizziness when lying down, sit up slowly in steps and book an ENT/clinic canal check."
+      ],
+      "steps_ur": [
+        "نہاتے وقت کان خشک رکھیں اور کان کے اندر پانی نہ جانے دیں۔",
+        "کان میں کاٹن بڈ، تنکا یا گرم تیل ہرگز نہ ڈالیں کیونکہ اس سے پردہ زخمی یا انفیکشن بڑھ سکتا ہے۔",
+        "چکر کی صورت میں بستر سے آہستہ آہستہ اٹھیں اور ای این ٹی ڈاکٹر سے کان کا معائنہ کروائیں۔"
+      ]
+    },
+    "avoidList": ["Cotton swabs (Q-tips), ear candles, mustard/garlic hot oil drops without intact-eardrum confirmation"],
+    "whenToConsultDoctor": "See ENT/clinic within 24–48 hours for safe canal inspection and targeted ear drops.",
+    "whenUrgentCare": "Same-day visit for severe pain, thick foul discharge, or child tugging ear with fever.",
+    "whenEmergencyServices": "Call 1122 / ER immediately if swelling/redness appears behind the ear or vertigo comes with slurred speech/weakness.",
+    "specialPrecautions": {
+      "children": "Children with high fever + ear pain need clinic otoscope check.",
+      "olderAdults": "Dizziness increases fall risk — use support rails and stand slowly.",
+      "pregnancy": "Safe without medication via ear dryness and gradual posture changes."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_ear_pain_discharge"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE / AAO-HNS", "referenceTitle": "Acute Otitis Externa & BPPV Guidance", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_sinusitis_tonsillitis",
+    "name": "Sinus Congestion or Acute Sore Throat / Tonsillitis",
+    "name_ur": "سائنس کی بندش (ماتھے و گال میں دباؤ) یا گلے/ٹانسلز کی سوزش",
+    "shortDescription": "Facial cheek/forehead pressure, thick blocked nose, or sore swollen throat glands without severe breathing difficulty.",
+    "shortDescription_ur": "بند ناک کی وجہ سے ماتھے اور گالوں میں بھاری پن، یا گلے اور ٹانسلز میں سوجن و درد (سانس بحال)۔",
+    "category": "BREATHING_AIRWAYS",
+    "commonSymptoms": ["Forehead/cheek pressure bending forward", "Painful swallowing", "Swollen tender neck glands"],
+    "associatedSymptoms": ["Mild fever", "Thick nasal congestion"],
+    "riskFactors": ["Cold air exposure", "Seasonal allergies", "Viral respiratory spread"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["Unable to swallow saliva / drooling", "Muffled hot-potato voice, neck stiffness, or stridor"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Gargle 3–4 times daily with half teaspoon salt dissolved in a glass of warm water for soothing throat inflammation.",
+        "Inhale gentle warm steam over a stable bowl (not boiling splash) or rinse nose with sterile saline spray.",
+        "Rest voice, sip warm honey-ginger water (only age >= 1 year) or broth, and keep hydrated."
+      ],
+      "steps_ur": [
+        "دن میں 3 سے 4 بار نیم گرم نمک والے پانی کے غرارے کریں تاکہ گلے کی سوجن کم ہو۔",
+        "محفوظ فاصلے سے ہلکی بھاپ لیں یا نمکین پانی (Saline) سے ناک صاف کریں۔",
+        "نیم گرم یخنی یا شہد ملا پانی (1 سال سے زائد عمر) پئیں اور آرام کریں۔"
+      ]
+    },
+    "avoidList": ["Self-starting antibiotics (Amoxicillin/Azithromycin) without a doctor's throat exam (most viral cases clear in 5–7 days)", "Cold ice drinks or smoky environments"],
+    "whenToConsultDoctor": "See a doctor if high fever, white spots on tonsils without cough, or sinus pressure worsens after day 5.",
+    "whenUrgentCare": "Same-day ER visit if unable to open mouth fully, drooling saliva, or swelling pushes tonsil to one side.",
+    "whenEmergencyServices": "Call 1122 immediately for noisy stridor breathing or throat closing.",
+    "specialPrecautions": {
+      "children": "Drooling + refusal to drink + leaning forward is a pediatric airway emergency.",
+      "olderAdults": "Watch hydration closely when swallowing hurts.",
+      "pregnancy": "Warm saline gargles and steam are drug-free and pregnancy-safe."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_sore_throat", "sym_cough_cold_mild"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE NG84 / IDSA", "referenceTitle": "Acute Sore Throat & Sinusitis Antimicrobial Stewardship", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_fungal_ringworm_scabies",
+    "name": "Superficial Fungal Ringworm (Tinea) or Scabies Itch Pattern",
+    "name_ur": "جلد کا فنگل انفیکشن (داد) یا رات کو شدید خارش (کھجلی / اسکیبیز)",
+    "shortDescription": "Circular ring-shaped scaly border rash OR intense nighttime itching between finger webs, wrists, and waist folds.",
+    "shortDescription_ur": "جسم پر گول دائروں کی شکل کے کھردرے دھبے (داد) یا رات کو انگلیوں و کلائیوں میں شدید خارش۔",
+    "category": "SKIN_ALLERGY",
+    "commonSymptoms": ["Scaly ring border rash", "Intense nighttime itching", "Household members also itching"],
+    "associatedSymptoms": ["Mild scratching redness"],
+    "riskFactors": ["Humid sweat", "Tight damp clothes", "Shared bedding or towels"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Spreading hot swollen pus area + high fever", "Lip, tongue, or throat swelling"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Keep skin creases cool, airy, and completely dry after bathing; wear loose washed cotton clothing daily.",
+        "Avoid steroid-mixed skin creams (Betamethasone/Clobetasol combinations) which temporarily hide redness while spreading fungal ringworm deeper.",
+        "For night-itch between fingers in household members, wash sheets/towels in hot water and consult a clinic for targeted single-course skin therapy."
+      ],
+      "steps_ur": [
+        "نہانے کے بعد جلد کی تہوں کو اچھی طرح خشک رکھیں اور روزانہ دھلے ہوئے کھلے سوتی کپڑے پہنیں۔",
+        "اسٹیرائیڈ ملاوٹ والی کریمیں ہرگز نہ لگائیں ورنہ داد عارضی طور پر چھپ کر اندر تک پھیل جاتا ہے۔",
+        "خارش پورے گھر میں ہو تو چادریں اور تولیے گرم پانی سے دھوئیں اور ڈاکٹر سے درست مرہم لگوائیں۔"
+      ]
+    },
+    "avoidList": ["Over-the-counter steroid-antifungal combo creams on fungal rashes (causes tinea incognito)", "Sharing towels, combs, or bedding"],
+    "whenToConsultDoctor": "Visit a clinic or dermatologist so true fungal vs scabies patterns get accurate single-agent treatment.",
+    "whenUrgentCare": "Same-day review if scratched skin develops warm pus, red streaks, or fever.",
+    "whenEmergencyServices": "Call 1122 for facial/throat swelling or high fever with confusion.",
+    "specialPrecautions": {
+      "children": "Trim nails short to prevent secondary bacterial nail-scratch infection; treat household close contacts together if scabies.",
+      "olderAdults": "Watch dry cracked skin carefully for secondary cellulitis.",
+      "pregnancy": "Discuss topical skin treatments with obstetric doctor before applying."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_skin_contact_rash", "sym_skin_hives_urticaria"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / BAD", "referenceTitle": "Superficial Dermatophyte & Scabies Management", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_shingles_herpes_zoster",
+    "name": "Possible Shingles (Herpes Zoster Nerve Rash)",
+    "name_ur": "ہرپیز زوسٹر / شنگلز (ایک طرف جلن دار آبلوں کی پٹی)",
+    "shortDescription": "Burning, tingling skin pain along one side of torso, chest, waist, or forehead followed by clustered fluid blisters that do not cross the midline.",
+    "shortDescription_ur": "کمر، پسلی یا چہرے کے صرف ایک طرف جلن و سوئیاں چبھنے کے بعد گچھوں میں دانے نکلنا۔",
+    "category": "SKIN_ALLERGY",
+    "commonSymptoms": ["One-sided burning tingling band", "Clustered blisters along single nerve stripe", "Sharp sensitivity to light shirt touch"],
+    "associatedSymptoms": ["Mild headache", "Fatigue"],
+    "riskFactors": ["Age 50+", "Prior chickenpox", "Recent stress or low immunity"],
+    "possibleSeverity": "HIGH",
+    "emergencyWarningSigns": ["Blisters near nose tip, eyelid, or inside eye (ophthalmic zoster risk)", "Fever + stiff neck or confusion"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "See a physician within 72 hours of rash onset — early prescribed antiviral therapy sharply lowers long-term nerve pain.",
+        "Keep blisters clean, loosely covered with breathable cotton, and soothe burning with cool wet gauze compresses.",
+        "Avoid direct skin contact with pregnant women who never had chickenpox, newborns, or immune-compromised relatives until blisters crust dry."
+      ],
+      "steps_ur": [
+        "دانے نکلنے کے 72 گھنٹوں کے اندر ڈاکٹر سے رجوع کریں تاکہ بروقت دوا سے اعصابی درد سے بچا جا سکے۔",
+        "آبلوں کو صاف اور ڈھیلے سوتی کپڑے سے ڈھانپیں، ٹھنڈے گیلے کپڑے کی پٹی آرام دیتی ہے۔",
+        "جب تک آبلے سوکھ کر کھرنڈ نہ بن جائیں، حاملہ خواتین، نوزائیدہ بچوں اور کمزور مدافعت والے افراد سے فاصلہ رکھیں۔"
+      ]
+    },
+    "avoidList": ["Popping or scratching blisters", "Applying greasy pastes, toothpaste, or unprescribed steroid creams on blister band"],
+    "whenToConsultDoctor": "Promptly within 24–72 hours of rash/tingling appearance.",
+    "whenUrgentCare": "Same-day ER/ophthalmology if blisters appear on the forehead, eyelid, or nose tip.",
+    "whenEmergencyServices": "Call 1122 immediately for eye vision change, neck stiffness, or severe confusion.",
+    "specialPrecautions": {
+      "children": "Rare in young children — urgent pediatrician review.",
+      "olderAdults": "Higher risk of post-herpetic neuralgia; early 72h doctor visit is critical.",
+      "pregnancy": "Urgent obstetric consultation before medicines."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_skin_contact_rash", "sym_skin_cellulitis"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "CDC / NHS", "referenceTitle": "Herpes Zoster (Shingles) Early Care & Eye Red Flags", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_dental_toothache_abscess",
+    "name": "Dental Decay, Gum Inflammation, or Localized Tooth Abscess",
+    "name_ur": "دانت کا درد، مسوڑھوں کی سوجن یا دانت کا پھوڑا",
+    "shortDescription": "Localized tooth sensitivity or throbbing gum ache from dental decay, trapped food, or localized root/gum inflammation requiring dentist evaluation.",
+    "shortDescription_ur": "کیڑا لگنے، کھانا پھنسنے یا مسوڑھے کی سوزش سے دانت میں ٹیس یا دھڑکتا درد جس کے لیے ڈینٹسٹ کا معائنہ ضروری ہے۔",
+    "category": "HEAD_NEURO",
+    "commonSymptoms": ["Toothache or hot/cold twinge", "Tender or swollen localized gum", "Pain on biting"],
+    "associatedSymptoms": ["Bad taste in mouth", "Mild jaw soreness"],
+    "riskFactors": ["Deep dental cavity", "Sweet sticky snacks", "Delayed dental checkup"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["Spreading cheek, eye, or under-tongue swelling", "Fever with difficulty swallowing or opening mouth", "Neck stiffness or breathing tightness"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Rinse gently with warm saltwater (1/2 teaspoon salt in a glass of lukewarm water) 3–4 times daily to soothe gums and clear debris.",
+        "Apply a wrapped cool cloth pack on the outer cheek for 15 minutes at a time to calm throbbing and swelling.",
+        "Keep chewing on the opposite side, choose soft lukewarm foods, and book a qualified dentist visit promptly."
+      ],
+      "steps_ur": [
+        "دن میں 3 سے 4 بار نیم گرم نمکین پانی سے ہلکی کلی کریں تاکہ مسوڑھوں کی سوجن کم ہو اور صفائی رہے۔",
+        "درد اور سوجن کم کرنے کے لیے گال کے باہر 15 منٹ ٹھنڈے کپڑے کی پٹی رکھیں۔",
+        "متاثرہ طرف سے چبانے سے گریز کریں، نرم نیم گرم غذا لیں اور جلد ڈینٹسٹ سے معائنہ کروائیں۔"
+      ]
+    },
+    "avoidList": ["Crushing or holding aspirin tablets directly on the gum (causes chemical burn)", "Applying concentrated clove oil onto open gum ulcers", "Heat packs over swollen cheeks"],
+    "whenToConsultDoctor": "Book a dentist appointment within 24–48 hours for persistent toothache or gum boil.",
+    "whenUrgentCare": "Same-day dentist/clinic if throbbing pain prevents sleep or localized gum swelling grows.",
+    "whenEmergencyServices": "Call 1122 / visit ER immediately if facial, eyelid, or floor-of-mouth swelling spreads or swallowing/breathing becomes difficult.",
+    "specialPrecautions": {
+      "children": "Avoid adult topical numbing gels; seek pediatric dentist care early for swollen gums.",
+      "olderAdults": "Watch dry mouth and denture friction ulcers closely for secondary infection.",
+      "pregnancy": "Safe dental checkups and warm saltwater rinses help control pregnancy gingivitis; inform dentist of pregnancy."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_head_toothache_gum"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / NHS", "referenceTitle": "Oral Health & Acute Dental Pain Triage", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_constipation_hemorrhoids",
+    "name": "Functional Constipation & Mild Hemorrhoids (Piles / Fissure)",
+    "name_ur": "قبض اور ابتدائی بواسیر / اینل فشر",
+    "shortDescription": "Infrequent, dry, hard stools or straining causing mild soreness, itching, or tiny bright-red streaks from surface hemorrhoids or small fissures.",
+    "shortDescription_ur": "پانی اور ریشے کی کمی سے سخت پاخانہ، زور لگنا یا صفائی پر ہلکی تازہ سرخی اور چبھن۔",
+    "category": "STOMACH_GI",
+    "commonSymptoms": ["Hard or infrequent stools", "Straining on toilet", "Mild stinging or bright-red wipe streak"],
+    "associatedSymptoms": ["Mild bloating", "Incomplete bowel feeling"],
+    "riskFactors": ["Low water or fiber intake", "Prolonged sitting", "Pregnancy or post-surgery pain medicines"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Dark black tarry stools or heavy rectal bleeding", "Severe bloated belly with vomiting & no gas", "Fainting or dizziness"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Hydrate steadily (8–10 glasses plain water unless fluid-restricted) and stir 1–2 teaspoons Ispaghol (psyllium husk) into a full glass of water, followed by another glass.",
+        "Soak in a shallow warm sitz bath for 15 minutes after bowel movements to relax sphincter spasm and soothe piles/fissure discomfort.",
+        "Elevate feet on a small footrest while seated on the toilet, avoid straining > 5 minutes, and add soft fiber (papaya, prunes, oats, cooked vegetables)."
+      ],
+      "steps_ur": [
+        "دن بھر 8 سے 10 گلاس پانی پئیں اور 1 سے 2 چائے کے چمچ اسپغول پورے گلاس پانی میں ملا کر فوراً پئیں، پھر ایک اور گلاس پانی پئیں۔",
+        "پاخانے کے بعد 15 منٹ نیم گرم پانی کے ٹب (Sitz bath) میں بیٹھیں تاکہ سوجن اور چبھن کم ہو۔",
+        "ٹوائلٹ میں پاؤں کے نیچے چھوٹا اسٹول رکھیں، 5 منٹ سے زیادہ زور نہ لگائیں اور پپیتا، جو کا دلیہ اور سبزیاں شامل کریں۔"
+      ]
+    },
+    "avoidList": ["Forceful straining or prolonged toilet sitting", "Taking psyllium (isabgol) dry without plenty of water", "Unprescribed harsh stimulant laxatives during belly pain"],
+    "whenToConsultDoctor": "If constipation lasts > 2 weeks, occurs with unexplained weight loss, or affects adults > 45 as a new bowel habit change.",
+    "whenUrgentCare": "Same-day doctor visit for persistent bright rectal bleeding, severe painful thrombosed lump, or fever.",
+    "whenEmergencyServices": "Call 1122 immediately for black tarry stools, heavy bleeding, dizziness, or rigid bloated abdomen with vomiting.",
+    "specialPrecautions": {
+      "children": "Encourage fluids, fruit puree, and unhurried toilet routine; check with pediatrician before any laxative.",
+      "olderAdults": "Review medicines causing constipation and watch carefully for new bowel changes or dehydration.",
+      "pregnancy": "Warm water, Ispaghol with ample water, and short gentle walks relieve pregnancy constipation safely."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_gi_constipation_piles"],
+      "excludeIfSevere": true,
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE / NHS", "referenceTitle": "Constipation & Haemorrhoids Primary Care Guidance", "year": 2025 }],
+    "lastReviewedDate": "2026-11-27"
+  },
+  {
+    "id": "cond_allergic_rhinitis_sinus",
+    "name": "Allergic Rhinitis / Seasonal Sinus Congestion",
+    "name_ur": "موسمی الرجی اور ناک بند ہونا (سائنسائٹس)",
+    "shortDescription": "Sneezing fits, clear watery nasal drip, itchy eyes/nose, and forehead heaviness triggered by dust, pollen, or smoke.",
+    "shortDescription_ur": "دھول، پولن یا دھوئیں سے بار بار چھینکیں، ناک سے پتلا پانی، آنکھوں میں خارش اور ماتھے میں بوجھ۔",
+    "category": "RESPIRATORY",
+    "commonSymptoms": ["Repeated sneezing & watery nose", "Itchy nose or watery eyes", "Mild sinus pressure"],
+    "associatedSymptoms": ["Mild frontal headache", "Post-nasal throat tickle"],
+    "riskFactors": ["Smog/dust exposure", "Spring/autumn pollen", "Family history of asthma or eczema"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["High fever with swollen red eye", "Severe facial swelling", "Wheezing or difficulty breathing"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Rinse nasal passages gently with sterile/boiled-then-cooled saline water to clear trapped dust and pollen.",
+        "Wear a clean mask outdoors during smog or sweeping, and keep bedroom windows closed during peak dust hours.",
+        "Inhale plain warm steam for 5–10 minutes to loosen thick sinus mucus."
+      ],
+      "steps_ur": [
+        "ابلے ہوئے نیم گرم نمکین پانی (سلائن) سے ناک کی صفائی کریں تاکہ دھول اور پولن نکل جائے۔",
+        "اسموگ یا گرد و غبار میں باہر نکلتے وقت صاف ماسک پہنیں۔",
+        "بند ناک کھولنے کے لیے 5 سے 10 منٹ سادہ گرم پانی کی بھاپ لیں۔"
+      ]
+    },
+    "avoidList": ["Overusing decongestant nasal drops beyond 3 days", "Smoke, incense, and strong chemical sprays"],
+    "whenToConsultDoctor": "If symptoms disturb sleep for > 2 weeks or fail to settle with saline rinses.",
+    "whenUrgentCare": "Same-day care if severe facial pain, high fever, or one-sided foul nasal discharge appears.",
+    "whenEmergencyServices": "Call 1122 if breathing becomes labored, lips turn blue, or eye swelling impairs vision.",
+    "specialPrecautions": {
+      "children": "Use gentle pediatric saline drops and avoid adult nasal sprays.",
+      "olderAdults": "Check with a clinician before taking sedating antihistamines if blood pressure or prostate issues exist.",
+      "pregnancy": "Saline nasal rinses and steam inhalation are safe first-line choices."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_cough_cold_mild", "sym_headache_mild_tension"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / ARIA", "referenceTitle": "Allergic Rhinitis Primary Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_vertigo_bppv",
+    "name": "Possible Positional Vertigo (BPPV / Inner Ear Balance)",
+    "name_ur": "چکر آنا (کان کے توازن کی عارضی خرابی)",
+    "shortDescription": "Brief spinning sensation triggered by rolling over in bed, looking up, or standing up quickly.",
+    "shortDescription_ur": "کروٹ بدلتے، اوپر دیکھتے یا اچانک اٹھتے وقت چند سیکنڈ کے لیے کمرہ گھومنے کا احساس۔",
+    "category": "HEAD_NEURO",
+    "commonSymptoms": ["Brief spinning dizziness", "Triggered by head turn", "Mild nausea"],
+    "associatedSymptoms": ["Ear fullness", "Unsteady walk"],
+    "riskFactors": ["Recent viral cold", "Dehydration", "Sudden head movement"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Slurred speech or face droop", "One-sided arm/leg weakness", "Sudden severe headache or double vision"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Sit or lie down immediately when spinning starts; focus eyes on one still object.",
+        "Rise slowly from bed: sit on the edge for 60 seconds before standing.",
+        "Stay well hydrated with plain water or ORS if warm weather or sweating is present."
+      ],
+      "steps_ur": [
+        "چکر آتے ہی فوراً بیٹھ یا لیٹ جائیں اور کسی ایک ساکت چیز پر نظر جمائیں۔",
+        "بستر سے آہستہ اٹھیں: کھڑے ہونے سے پہلے 60 سیکنڈ بستر کے کنارے بیٹھیں۔",
+        "گرمی یا پسینے کی صورت میں سادہ پانی یا او آر ایس پیتے رہیں۔"
+      ]
+    },
+    "avoidList": ["Driving or climbing ladders while dizzy", "Sudden neckjerks or standing up rapidly"],
+    "whenToConsultDoctor": "Schedule clinic review if spinning episodes recur over several days or hearing drops.",
+    "whenUrgentCare": "Same-day evaluation if dizziness is continuous for > 1 hour with vomiting.",
+    "whenEmergencyServices": "Call 1122 immediately if dizziness comes with weakness, slurred speech, chest pain, or fainting.",
+    "specialPrecautions": {
+      "children": "Vertigo in children should be evaluated by a pediatrician to check ears and hydration.",
+      "olderAdults": "High fall risk—use support rails and check blood pressure sitting vs standing.",
+      "pregnancy": "Lie on the left side and rise slowly to prevent postural blood-pressure drops."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_neuro_mild_dizziness", "sym_ear_pain_discharge"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE", "referenceTitle": "Vertigo & Balance Assessment", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_scabies_skin_mite",
+    "name": "Possible Scabies (Intense Night-Time Itchy Rash)",
+    "name_ur": "خارش (رات کو بڑھنے والی متعدی جلدی خارش)",
+    "shortDescription": "Intense itching—especially worse at night—between fingers, wrists, waist, or folds, often affecting multiple family members.",
+    "shortDescription_ur": "رات کو شدید ہونے والی خارش، خاص طور پر انگلیوں کے درمیان، کلائی یا کمر پر، جو گھر کے دیگر افراد کو بھی ہو سکتی ہے۔",
+    "category": "SKIN_WOUNDS",
+    "commonSymptoms": ["Intense night itching", "Tiny bumps between fingers/wrists", "Household contacts itchy"],
+    "associatedSymptoms": ["Scratch marks"],
+    "riskFactors": ["Close household contact", "Shared bedding or towels"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Spreading warm red pus-filled skin with fever", "Swollen lymph glands"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Wash all recently worn clothes, bedsheets, and towels in hot water and dry in direct sunlight.",
+        "Trim fingernails short to prevent skin breaks and secondary bacterial infection from scratching.",
+        "Visit a BHU or clinic so all household close contacts receive coordinated topical treatment together."
+      ],
+      "steps_ur": [
+        "پہنے ہوئے کپڑے، چادریں اور تولیے گرم پانی سے دھو کر تیز دھوپ میں سکھائیں۔",
+        "ناخن چھوٹے رکھیں تاکہ کھجانے سے زخم اور انفیکشن نہ بنے۔",
+        "قریبی بی ایچ یو یا کلینک سے گھر کے تمام قریبی افراد کے لیے بیک وقت مرہم/لوشن تجویز کروائیں۔"
+      ]
+    },
+    "avoidList": ["Sharing towels, bedding, or clothes", "Applying random steroid creams which mask and worsen spread"],
+    "whenToConsultDoctor": "Visit clinic this week for confirmed diagnosis and household-wide lotion guidance.",
+    "whenUrgentCare": "Same-day care if scratched areas become hot, swollen, yellow-crusted, or cause fever.",
+    "whenEmergencyServices": "Call 1122 if high fever, rapid spreading redness, or chills develop.",
+    "specialPrecautions": {
+      "children": "Infants may have bumps on palms and soles; seek pediatric-safe topical guidance.",
+      "olderAdults": "Apply soothing fragrance-free moisturizer after medical treatment to calm dry skin.",
+      "pregnancy": "Confirm pregnancy-safe topical lotion with your doctor."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_skin_contact_rash"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO", "referenceTitle": "Scabies Control & Primary Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_heat_cramps_sunburn",
+    "name": "Mild Heat Cramps / Early Sun Exposure Fatigue",
+    "name_ur": "گرمی سے پٹھوں میں کھنچاؤ اور دھوپ کی تھکان",
+    "shortDescription": "Painful calf or abdominal muscle cramps and heavy sweating after outdoor labor or sports in hot weather, while fully alert.",
+    "shortDescription_ur": "شدید گرمی میں کام یا کھیل کے بعد پنڈلی یا پیٹ میں کھنچاؤ اور زیادہ پسینہ آنا، جبکہ ہوش و حواس مکمل بحال ہوں۔",
+    "category": "GENERAL_FEVER",
+    "commonSymptoms": ["Muscle cramps after heat", "Heavy sweating", "Thirst and mild fatigue"],
+    "associatedSymptoms": ["Mild headache"],
+    "riskFactors": ["Outdoor work in peak summer", "Low water/electrolyte intake"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Confusion or slurred speech", "Stopped sweating with hot dry skin", "Fainting or vomiting"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Move immediately into shade or a cool fan-ventilated room and loosen tight clothing.",
+        "Sip cool ORS or lightly salted lemon water (shikanjabeen) steadily over 30–60 minutes.",
+        "Gently stretch and rest cramped muscles; apply a cool damp cloth to neck and forehead."
+      ],
+      "steps_ur": [
+        "فوراً سائے یا پنکھے والی ٹھنڈی جگہ پر جائیں اور تنگ کپڑے ڈھیلے کریں۔",
+        "30 سے 60 منٹ میں آہستہ آہستہ ٹھنڈا او آر ایس یا ہلکے نمک والی سکنجبین پئیں۔",
+        "کھنچاؤ والے پٹھوں کو آرام دیں اور ماتھے و گردن پر ٹھنڈا گیلا کپڑا رکھیں۔"
+      ]
+    },
+    "avoidList": ["Returning to direct sun the same day", "Chilled sugary sodas or excessive caffeine"],
+    "whenToConsultDoctor": "If cramps or weakness persist beyond 2 hours of cooling and hydration.",
+    "whenUrgentCare": "Same-day clinic care if unable to keep fluids down or dark scanty urine occurs.",
+    "whenEmergencyServices": "Call 1122 immediately for confusion, fainting, high body temperature, or seizures (heat stroke).",
+    "specialPrecautions": {
+      "children": "Children dehydrate faster in heat—offer small frequent ORS sips in shade.",
+      "olderAdults": "Check blood pressure and avoid sudden ice baths.",
+      "pregnancy": "Rest in a cool room and hydrate promptly to protect maternal circulation."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_heat_exhaustion", "sym_musc_sprain_strain"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / CDC", "referenceTitle": "Heat-Related Illness Prevention", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_plantar_fasciitis_heel",
+    "name": "Plantar Fasciitis / Morning Heel & Arch Strain",
+    "name_ur": "ایڑی کا درد (صبح اٹھتے وقت پاؤں کے تلوے میں کھنچاؤ)",
+    "shortDescription": "Sharp heel or arch ache on the first steps out of bed in the morning that eases slightly after walking.",
+    "shortDescription_ur": "صبح بستر سے پہلا قدم رکھتے وقت ایڑی یا تلوے میں تیز درد جو تھوڑا چلنے سے کچھ کم ہو جاتا ہے۔",
+    "category": "MUSCULOSKELETAL",
+    "commonSymptoms": ["Morning heel pain", "Arch tenderness", "Worse after prolonged standing"],
+    "associatedSymptoms": ["Tight calf muscles"],
+    "riskFactors": ["Flat hard chappals/sandals", "Long kitchen or shop standing", "Sudden weight gain"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Sudden inability to bear any weight after injury", "Hot red swollen calf", "Foot numbness"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Roll a chilled water bottle under your foot arch for 10 minutes twice daily.",
+        "Do gentle calf and toe-towel stretches before stepping out of bed.",
+        "Switch from flat thin slippers to cushioned, supportive heel-cup footwear indoors and outdoors."
+      ],
+      "steps_ur": [
+        "دن میں دو بار 10 منٹ کے لیے پاؤں کے تلوے کے نیچے ٹھنڈے پانی کی بوتل گھمائیں۔",
+        "صبح بستر سے اترنے سے پہلے پنڈلی اور پاؤں کے پنجے کو ہلکا سا کھینچ کر نرم کریں۔",
+        "پتلی چپلی کی بجائے نرم اور سپورٹ والی جوتی یا چپل استعمال کریں۔"
+      ]
+    },
+    "avoidList": ["Walking barefoot on hard marble/tile floors", "High-impact jumping until pain settles"],
+    "whenToConsultDoctor": "If heel pain lasts > 3 weeks despite cushioned footwear and stretching.",
+    "whenUrgentCare": "Same-day review if heel becomes hot, red, or swollen without clear strain.",
+    "whenEmergencyServices": "Call 1122 if foot turns pale/cold or sudden calf swelling with breathlessness occurs.",
+    "specialPrecautions": {
+      "children": "Heel pain in active children may be growth-plate strain—rest from running and consult a doctor.",
+      "olderAdults": "Diabetic patients must inspect feet daily for blisters or ulcers.",
+      "pregnancy": "Supportive cushioned shoes help offset pregnancy weight shift."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_musc_sprain_strain", "sym_musc_cold_joint_knee"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS", "referenceTitle": "Heel Pain & Plantar Fasciitis", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_iron_deficiency_fatigue",
+    "name": "Nutritional Fatigue / Low Energy & Mild Dehydration",
+    "name_ur": "غذائی کمی، تھکاوٹ اور ہلکی پانی کی کمی",
+    "shortDescription": "Daytime tiredness, mild lightheadedness, and poor focus linked to skipped meals, low water intake, or low dietary iron.",
+    "shortDescription_ur": "ناشتہ یا کھانا چھوڑنے، کم پانی پینے یا آئرن کی کمی سے دن بھر سستی، ہلکا سر گھومنا اور کمزوری۔",
+    "category": "CHRONIC_METABOLIC",
+    "commonSymptoms": ["Daytime fatigue", "Mild dizziness on standing", "Poor concentration"],
+    "associatedSymptoms": ["Mild headache"],
+    "riskFactors": ["Skipping breakfast", "Excessive chai with meals", "Low water intake"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Fainting or blackouts", "Chest pain or racing irregular heart", "Severe pallor or breathlessness"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Eat balanced regular meals with protein (daal, eggs, yogurt, chana) and whole grains instead of sugary snacks.",
+        "Drink 8 glasses of clean water spaced across the day and keep tea/coffee 1 hour away from meals.",
+        "Request a routine CBC and blood sugar check at your local clinic if tiredness persists > 2 weeks."
+      ],
+      "steps_ur": [
+        "میٹھے سنیکس کی بجائے باقاعدہ متوازن غذا (دال، انڈا، دہی، چنے، روٹی) کھائیں۔",
+        "دن بھر میں 8 گلاس صاف پانی پئیں اور چائے کھانے سے کم از کم 1 گھنٹہ الگ رکھیں۔",
+        "اگر تھکاوٹ 2 ہفتے سے زیادہ رہے تو کلینک سے CBC اور شوگر ٹیسٹ کروائیں۔"
+      ]
+    },
+    "avoidList": ["Crash fasting or energy drinks", "Self-starting high-dose iron pills without a blood test"],
+    "whenToConsultDoctor": "If fatigue persists > 2 weeks or interferes with daily work/school.",
+    "whenUrgentCare": "Same-day check if dizziness occurs while sitting or blood sugar readings are abnormal.",
+    "whenEmergencyServices": "Call 1122 for fainting, chest pain, or severe shortness of breath.",
+    "specialPrecautions": {
+      "children": "Check growth, appetite, and school energy with a pediatrician.",
+      "olderAdults": "Screen for vitamin B12, thyroid, and medication side effects.",
+      "pregnancy": "Routine antenatal iron, folate, and hydration monitoring is vital."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_neuro_mild_dizziness", "sym_rare_vitd_bone_fatigue"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO", "referenceTitle": "Healthy Diet & Micronutrient Guidance", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_mild_gerd_heartburn",
+    "name": "Acid Reflux / Heartburn (Tezabiyat / GERD)",
+    "name_ur": "معدے کی تیزابیت اور سینے میں جلن",
+    "shortDescription": "Burning feeling rising behind the breastbone after oily/spicy meals or lying flat too soon after dinner.",
+    "shortDescription_ur": "تلی ہوئی یا مصالحے دار غذا کے بعد یا کھانے کے فوراً بعد لیٹنے پر سینے اور گلے میں جلن۔",
+    "category": "STOMACH_GI",
+    "commonSymptoms": ["Burning behind breastbone", "Sour taste in mouth", "Worse when lying flat after meals"],
+    "associatedSymptoms": ["Mild burping", "Upper belly fullness"],
+    "riskFactors": ["Late-night heavy dinners", "Fried/spicy foods", "Excessive chai/coffee on empty stomach"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Crushing chest pressure spreading to arm/jaw", "Sweating + shortness of breath", "Vomiting blood or black stools"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Wait at least 2.5 to 3 hours after dinner before lying down, and slightly elevate your head pillow.",
+        "Eat smaller, less oily portions and sip plain water or fennel (saunf) water after meals.",
+        "Avoid tight waistbands and empty-stomach strong tea or carbonated drinks."
+      ],
+      "steps_ur": [
+        "رات کے کھانے کے کم از کم ڈھائی سے تین گھنٹے بعد لیٹیں اور سرہانہ ہلکا سا اونچا رکھیں۔",
+        "کم مقدار میں ہلکی، کم چکنائی والی غذا لیں اور کھانے کے بعد سادہ پانی یا سونف کا پانی پئیں۔",
+        "خالی پیٹ کڑک چائے، سوڈا اور تنگ بیلٹ سے پرہیز کریں۔"
+      ]
+    },
+    "avoidList": ["Lying flat right after eating", "Painkiller NSAIDs on an empty stomach"],
+    "whenToConsultDoctor": "If heartburn occurs > 2 times a week or needs antacids regularly.",
+    "whenUrgentCare": "Same-day review if swallowing becomes painful or food feels stuck.",
+    "whenEmergencyServices": "Call 1122 immediately if chest discomfort feels crushing, spreads to arm/jaw, or causes sweating/breathlessness.",
+    "specialPrecautions": {
+      "children": "Persistent vomiting or poor weight gain in infants needs pediatric review.",
+      "olderAdults": "Never assume chest burning in adults > 40 is just gas—rule out cardiac causes if new or exertional.",
+      "pregnancy": "Small frequent meals and sleeping propped on the left side help pregnancy reflux."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_abdo_epigastric_reflux"],
+      "excludeIfSevere": true,
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE", "referenceTitle": "Dyspepsia & GORD Management", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_mild_tension_neck_strain",
+    "name": "Cervical / Desk & Phone Posture Neck Strain",
+    "name_ur": "موبائل یا کام کے غلط انداز سے گردن اور کندھوں کا کھنچاؤ",
+    "shortDescription": "Stiff neck, upper-shoulder knots, and dull back-of-head ache from prolonged phone looking-down or desk posture.",
+    "shortDescription_ur": "زیادہ دیر سر جھکا کر موبائل دیکھنے یا بیٹھ کر کام کرنے سے گردن میں اکڑاؤ اور کندھوں میں درد۔",
+    "category": "MUSCULOSKELETAL",
+    "commonSymptoms": ["Stiff neck turning", "Upper shoulder tightness", "Back-of-head tension"],
+    "associatedSymptoms": ["Eye strain"],
+    "riskFactors": ["Prolonged mobile/laptop use", "High or stiff pillow"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Fever with stiff neck (cannot touch chin to chest)", "Arm numbness or hand weakness", "Recent road/fall trauma"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Hold phone/screens at eye level and take a 2-minute posture break every 30 minutes.",
+        "Apply a warm compress to tight shoulder muscles for 15 minutes and do slow gentle chin-tucks.",
+        "Use a single medium-support pillow that keeps your neck neutral while sleeping."
+      ],
+      "steps_ur": [
+        "موبائل یا اسکرین کو آنکھوں کے برابر رکھیں اور ہر 30 منٹ بعد 2 منٹ کا وقفہ لیں۔",
+        "کندھوں اور گردن پر 15 منٹ نیم گرم سکائی کریں اور آہستہ سے گردن کو سیدھا کھینچیں۔",
+        "سوتے وقت ایک مناسب تکیہ استعمال کریں جو گردن کو زیادہ اونچا یا نیچا نہ کرے۔"
+      ]
+    },
+    "avoidList": ["Forceful neck cracking by untrained persons", "Sleeping on two stacked thick pillows"],
+    "whenToConsultDoctor": "If stiffness persists > 10 days or radiates down the shoulder blade.",
+    "whenUrgentCare": "Same-day care if tingling/numbness travels into fingers.",
+    "whenEmergencyServices": "Call 1122 immediately if neck stiffness comes with high fever, severe headache, or after trauma.",
+    "specialPrecautions": {
+      "children": "Fever + stiff neck in a child is an emergency—seek urgent hospital care.",
+      "olderAdults": "Gentle range-of-motion only; avoid sudden twisting.",
+      "pregnancy": "Supportive side-lying pillow eases upper back tension."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_musc_neck_shoulder_tension", "sym_headache_mild_tension"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS", "referenceTitle": "Neck Pain & Posture Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_mild_conjunctivitis",
+    "name": "Mild Pink Eye / Viral or Allergic Conjunctivitis",
+    "name_ur": "آنکھوں کی سرخی (آشوبِ چشم / الرجی)",
+    "shortDescription": "Red, watery, or mildly gritty eyes without vision loss or severe deep eye pain.",
+    "shortDescription_ur": "آنکھوں میں سرخی، پانی آنا یا ہلکی چبھن، جبکہ نظر بالکل صاف ہو اور شدید درد نہ ہو۔",
+    "category": "HEAD_NEURO",
+    "commonSymptoms": ["Red eye white", "Watery or mild sticky eyelids", "Gritty itching"],
+    "associatedSymptoms": ["Mild light sensitivity"],
+    "riskFactors": ["Dust/smoke exposure", "Close contact with infected household member"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Sudden blurred or lost vision", "Severe deep eye pain or halos around lights", "Chemical splash"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Wipe eyelids gently from inner to outer corner using clean cotton dipped in boiled-then-cooled water (use a fresh pad per eye).",
+        "Wash hands thoroughly with soap before and after touching your face; use a separate towel and pillowcase.",
+        "Wear clean sunglasses outdoors and remove contact lenses completely until eyes are clear."
+      ],
+      "steps_ur": [
+        "ابال کر ٹھنڈے کیے ہوئے صاف پانی میں بھگوئی روئی سے آنکھ کو اندر سے باہر کی طرف نرمی سے صاف کریں۔",
+        "چہرے کو ہاتھ لگانے سے پہلے اور بعد میں صابن سے ہاتھ دھوئیں اور علیحدہ تولیہ استعمال کریں۔",
+        "باہر نکلتے وقت صاف دھوپ کا چشمہ پہنیں اور ٹھیک ہونے تک کانٹیکٹ لینز نہ لگائیں۔"
+      ]
+    },
+    "avoidList": ["Over-the-counter steroid eye drops without an eye specialist", "Sharing surma/kajal or towels"],
+    "whenToConsultDoctor": "Visit clinic if thick yellow pus persists > 48 hours or symptoms do not improve in 3 days.",
+    "whenUrgentCare": "Same-day eye check for contact-lens wearers or worsening light sensitivity.",
+    "whenEmergencyServices": "Call 1122 / eye ER immediately for sudden vision loss, severe throbbing eye pain, or chemical exposure.",
+    "specialPrecautions": {
+      "children": "Newborn (< 1 month) sticky red eyes require urgent same-day doctor evaluation.",
+      "olderAdults": "Always rule out acute glaucoma if eye redness comes with headache or halos.",
+      "pregnancy": "Cool clean compresses and strict hand hygiene are safe."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_eye_red_sticky"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / NHS", "referenceTitle": "Conjunctivitis Primary Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_mild_otitis_earache",
+    "name": "Mild Earache / Post-Cold Ear Fullness",
+    "name_ur": "کان میں ہلکا درد یا نزلے کے بعد کان بند ہونا",
+    "shortDescription": "Dull ear fullness, popping, or mild ache following a cold or swimming, without high fever or mastoid swelling.",
+    "shortDescription_ur": "زکام یا نہانے کے بعد کان میں بھاری پن یا ہلکا درد، بغیر تیز بخار یا کان کے پیچھے سوجن کے۔",
+    "category": "HEAD_NEURO",
+    "commonSymptoms": ["Ear fullness or popping", "Mild earache", "Recent cold/congestion"],
+    "associatedSymptoms": ["Mild muffled hearing"],
+    "riskFactors": ["Recent upper respiratory cold", "Water trapped in ear canal"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Swollen red tender bone behind ear", "High fever with severe pain", "Spinning vertigo or facial weakness"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Apply a warm dry cloth against the outer ear for 10–15 minutes to ease discomfort.",
+        "Keep the ear dry while bathing and swallow/yawn gently to equalize ear pressure.",
+        "Never insert cotton buds, matchsticks, or warm cooking oil into the ear canal."
+      ],
+      "steps_ur": [
+        "آرام کے لیے کان کے باہر کی طرف 10 سے 15 منٹ نیم گرم خشک کپڑا رکھیں۔",
+        "نہاتے وقت کان میں پانی جانے سے بچائیں۔",
+        "کان کے اندر کاٹن بڈ، تیلی یا گرم تیل ہرگز نہ ڈالیں۔"
+      ]
+    },
+    "avoidList": ["Inserting cotton swabs, pins, or home oil drops", "Ignoring fluid/pus draining from the ear"],
+    "whenToConsultDoctor": "If ear pain lasts > 48 hours or hearing remains muffled.",
+    "whenUrgentCare": "Same-day doctor visit if fluid/pus drains from the ear or fever rises.",
+    "whenEmergencyServices": "Call 1122 if swelling appears behind the ear with high fever, severe headache, or neck stiffness.",
+    "specialPrecautions": {
+      "children": "Children under 2 with ear tugging and fever need prompt pediatric ear exam.",
+      "olderAdults": "Diabetic seniors with severe ear pain need urgent ENT assessment.",
+      "pregnancy": "Warm external compress is safe; avoid unprescribed ear drops."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_ear_pain_discharge"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NICE / WHO", "referenceTitle": "Earache & Otitis Primary Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_mild_palpitations_stress",
+    "name": "Benign Palpitations / Caffeine & Stress Flutter",
+    "name_ur": "تناؤ یا چائے کافی کی وجہ سے دل کی تیز دھڑکن",
+    "shortDescription": "Brief awareness of fast or fluttering heartbeat triggered by poor sleep, strong chai/coffee, or emotional stress—without chest pain or fainting.",
+    "shortDescription_ur": "نیند کی کمی، زیادہ چائے کافی یا ذہنی دباؤ کے باعث دل کی دھڑکن محسوس ہونا، بغیر سینے کے درد یا بے ہوشی کے۔",
+    "category": "CARDIAC_CHEST",
+    "commonSymptoms": ["Brief heart flutter", "Triggered by stress or caffeine", "No chest pain"],
+    "associatedSymptoms": ["Poor sleep", "Mild restlessness"],
+    "riskFactors": ["Multiple cups of strong chai/energy drinks", "Sleep deprivation", "Dehydration or anemia"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["Chest pressure or arm/jaw pain", "Fainting or near-fainting", "Shortness of breath or pulse > 130 at rest"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Sit calmly, loosen collar, and practice 2 minutes of slow cyclic sighing (double inhale, long slow exhale).",
+        "Drink a glass of plain water and pause all caffeine, energy drinks, and nicotine.",
+        "Measure resting pulse using the Vitals tapper and book a routine ECG + CBC/TSH check if episodes repeat."
+      ],
+      "steps_ur": [
+        "پرسکون بیٹھ جائیں اور 2 منٹ آہستہ گہری سانس کی مشق کریں (دوہری سانس اندر، لمبی سانس باہر)۔",
+        "ایک گلاس سادہ پانی پئیں اور چائے، کافی یا انرجی ڈرنکس روک دیں۔",
+        "وائٹلز ٹیب سے دھڑکن نوٹ کریں اور بار بار ہونے پر ڈاکٹر سے ECG اور CBC ٹیسٹ کروائیں۔"
+      ]
+    },
+    "avoidList": ["Energy drinks or double-shot coffee", "Ignoring dizziness or chest tightness"],
+    "whenToConsultDoctor": "Schedule an ECG and thyroid/hemoglobin check this week if palpitations recur.",
+    "whenUrgentCare": "Same-day care if resting heart rate stays > 110 bpm for over 30 minutes.",
+    "whenEmergencyServices": "Call 1122 immediately if palpitations come with chest pain, fainting, or trouble breathing.",
+    "specialPrecautions": {
+      "children": "Persistent fast pulse at rest in a child requires prompt pediatric ECG.",
+      "olderAdults": "New irregular pulse in seniors should be checked promptly to rule out atrial fibrillation.",
+      "pregnancy": "Mild pulse rise is common, but dizzy spells or breathlessness require obstetric review."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_chest_palpitations", "sym_rare_panic_vs_cardiac"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / AHA", "referenceTitle": "Palpitations Patient Guidance", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_primary_dysmenorrhea",
+    "name": "Primary Menstrual Cramps (Mahwari ka Dard)",
+    "name_ur": "ماہواری کا معمولی درد (ڈسمینوریا)",
+    "shortDescription": "Cramping lower-belly or lower-back ache during the first 1–2 days of normal menstruation without heavy flooding or fever.",
+    "shortDescription_ur": "ماہواری کے ابتدائی 1 سے 2 دنوں میں پیٹ کے نچلے حصے یا کمر میں ہلکا مروڑ اور درد، بغیر غیر معمولی خون یا بخار کے۔",
+    "category": "MATERNAL_GYNE",
+    "commonSymptoms": ["Lower belly cramps", "Lower back ache", "Starts with normal period flow"],
+    "associatedSymptoms": ["Mild fatigue", "Mild nausea"],
+    "riskFactors": ["First 48 hours of cycle", "Cold weather or low hydration"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Soaking > 1 pad per hour for 2+ hours", "Severe one-sided pain or fainting", "Missed period + severe pain (ectopic risk)"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Place a warm hot-water bottle wrapped in a towel over the lower abdomen for 15–20 minutes.",
+        "Sip warm water, ginger/chamomile herbal tea, or light broth and do gentle pelvic stretches.",
+        "Track cycle dates and flow heaviness in your local encrypted vault."
+      ],
+      "steps_ur": [
+        "تولیہ میں لپٹی نیم گرم پانی کی بوتل پیٹ کے نچلے حصے پر 15 سے 20 منٹ رکھیں۔",
+        "نیم گرم پانی، ادرک کا قہوہ یا ہلکی یخنی پئیں اور ہلکی اسٹریچنگ کریں۔",
+        "ماہواری کی تاریخیں اور شدت ایپ کے محفوظ ریکارڈ میں درج کریں۔"
+      ]
+    },
+    "avoidList": ["Very cold drinks if they worsen cramps", "Ignoring sudden severe one-sided pain or missed-period bleeding"],
+    "whenToConsultDoctor": "If cramps suddenly worsen with age, fail to ease, or disrupt school/work every month.",
+    "whenUrgentCare": "Same-day care if fever, foul discharge, or heavy clots develop.",
+    "whenEmergencyServices": "Call 1122 immediately for fainting, soaking pads hourly, or severe one-sided abdominal pain.",
+    "specialPrecautions": {
+      "children": "Adolescents with severe pain missing school monthly benefit from gynecology review.",
+      "olderAdults": "Any bleeding after menopause is abnormal and requires prompt medical evaluation.",
+      "pregnancy": "Any bleeding or cramping in pregnancy requires immediate obstetric assessment."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_gyne_period_cramps"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / ACOG", "referenceTitle": "Menstrual Health & Dysmenorrhea", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_mild_contact_eczema",
+    "name": "Mild Contact Dermatitis / Detergent or Soap Irritation",
+    "name_ur": "صابن یا سرف سے جلدی الرجی (کانٹیکٹ ڈرماٹائٹس)",
+    "shortDescription": "Dry, red, itchy patches on hands, forearms, or neck shortly after using harsh dish soap, surf detergent, hair dye, or artificial jewelry.",
+    "shortDescription_ur": "تیز صابن، کپڑے دھونے کے سرف، بالوں کے رنگ یا مصنوعی زیور کے بعد ہاتھوں یا جلد پر سرخی، خشکی اور خارش۔",
+    "category": "SKIN_WOUNDS",
+    "commonSymptoms": ["Red itchy dry patches", "Located on hands or contact area", "Mild flaking"],
+    "associatedSymptoms": ["Mild stinging after washing"],
+    "riskFactors": ["Frequent dishwashing/laundry without gloves", "Scented soaps or henna/dye"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Lip/tongue swelling or trouble breathing", "Rapidly spreading blisters", "Warm pus with fever"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Stop contact with the suspected soap, surf, dye, or metal immediately and rinse skin with cool plain water.",
+        "Apply plain fragrance-free petroleum jelly (Vaseline) or thick unscented moisturizer right after patting dry.",
+        "Wear cotton-lined rubber gloves while washing dishes or laundry."
+      ],
+      "steps_ur": [
+        "مشکوک صابن، سرف، رنگ یا زیور کا استعمال فوری روک دیں اور جلد کو ٹھنڈے سادہ پانی سے دھوئیں۔",
+        "ہلکا خشک کر کے بغیر خوشبو والی پیٹرولیم جیلی یا موئسچرائزر لگائیں۔",
+        "برتن یا کپڑے دھوتے وقت دستانے پہنیں۔"
+      ]
+    },
+    "avoidList": ["Scented lotions, bleach, or scrubbing the rash", "Unprescribed strong steroid creams on thin skin"],
+    "whenToConsultDoctor": "If rash cracks, oozes, or lasts > 1 week despite avoiding triggers.",
+    "whenUrgentCare": "Same-day clinic review if blisters spread or yellow crusting appears.",
+    "whenEmergencyServices": "Call 1122 immediately for facial/lip swelling, hives all over, or wheezing.",
+    "specialPrecautions": {
+      "children": "Use mild fragrance-free baby washes and cotton clothing.",
+      "olderAdults": "Dry fragile skin benefits from lukewarm (not hot) showers.",
+      "pregnancy": "Plain petroleum jelly and trigger avoidance are safe."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_skin_contact_rash"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "NHS / DermNet", "referenceTitle": "Contact Dermatitis Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_mild_pharyngitis_viral",
+    "name": "Viral Sore Throat / Mild Pharyngitis",
+    "name_ur": "گلے کی وائرل خراش اور سوزش",
+    "shortDescription": "Scratchy, dry, or mildly painful throat with mild hoarseness or runny nose—usually viral and settles with supportive care without antibiotics.",
+    "shortDescription_ur": "نزلے یا موسم کی تبدیلی کے ساتھ گلے میں خراش، خشکی یا ہلکا درد، جو عموماً وائرل ہوتا ہے اور اینٹی بائیوٹک کے بغیر ٹھیک ہو جاتا ہے۔",
+    "category": "RESPIRATORY",
+    "commonSymptoms": ["Scratchy sore throat", "Mild cough or runny nose", "Hoarse voice"],
+    "associatedSymptoms": ["Mild body ache"],
+    "riskFactors": ["Weather change", "Cold drinks/dust", "Household viral cold"],
+    "possibleSeverity": "MILD",
+    "emergencyWarningSigns": ["Drooling or unable to swallow saliva", "High fever with muffled 'hot potato' voice", "Stridor or breathing difficulty"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Gargle with warm salt water (1/2 teaspoon salt in 1 glass warm water) 3–4 times daily.",
+        "Sip warm liquids, broth, or ginger-tulsi tea (and 1 tsp honey only for ages >= 12 months).",
+        "Rest your voice and avoid smoky or dusty air."
+      ],
+      "steps_ur": [
+        "دن میں 3 سے 4 بار نیم گرم نمکین پانی سے غرارے کریں۔",
+        "نیم گرم پانی، یخنی یا ادرک کا قہوہ پئیں (شہد صرف 1 سال سے بڑے بچوں اور بڑوں کے لیے)۔",
+        "آواز کو آرام دیں اور دھوئیں یا گرد سے بچیں۔"
+      ]
+    },
+    "avoidList": ["Unnecessary antibiotics for viral sore throat", "Honey for infants under 12 months"],
+    "whenToConsultDoctor": "If severe throat pain lasts > 3 days, high fever develops, or white tonsil spots appear without cough.",
+    "whenUrgentCare": "Same-day clinic check if unable to swallow liquids comfortably.",
+    "whenEmergencyServices": "Call 1122 immediately if drooling, noisy breathing (stridor), or inability to open mouth occurs.",
+    "specialPrecautions": {
+      "children": "Never give honey under 12 months; watch hydration closely.",
+      "olderAdults": "Monitor fever and breathing rate.",
+      "pregnancy": "Warm salt-water gargles and warm fluids are safe."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_sore_throat", "sym_cough_cold_mild"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / NICE", "referenceTitle": "Acute Sore Throat Stewardship", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  },
+  {
+    "id": "cond_stage1_hypertension_watch",
+    "name": "Elevated Blood Pressure Watch (Hypertension Follow-Up)",
+    "name_ur": "بلڈ پریشر میں ہلکا اضافہ (نگرانی اور احتیاط)",
+    "shortDescription": "Repeated resting blood pressure readings above 130/80 mmHg without emergency headache, chest pain, or vision changes.",
+    "shortDescription_ur": "آرام کی حالت میں بلڈ پریشر 130/80 سے زیادہ رہنا، بغیر شدید سر درد، سینے کے درد یا نظر کی خرابی کے۔",
+    "category": "CHRONIC_METABOLIC",
+    "commonSymptoms": ["Elevated BP reading (>= 130/80)", "Mild back-of-head heaviness", "Often symptom-free"],
+    "associatedSymptoms": ["Mild fatigue"],
+    "riskFactors": ["High salt/pickle/processed food intake", "Family hypertension", "Stress and low daily walking"],
+    "possibleSeverity": "MODERATE",
+    "emergencyWarningSigns": ["BP >= 180/120 mmHg", "Chest pain or shortness of breath", "Severe headache, blurred vision, or numbness"],
+    "appropriateFirstAid": null,
+    "safeHomeCare": {
+      "applicable": true,
+      "steps_en": [
+        "Log resting BP morning and evening for 7 days (sit quietly 5 minutes with feet flat before measuring).",
+        "Follow DASH principles: cut added table salt, pickles (achaar), papad, and packaged snacks; add potassium-rich vegetables and fruits.",
+        "Take prescribed BP medicines consistently—never stop them just because today's reading looks normal."
+      ],
+      "steps_ur": [
+        "صبح و شام 5 منٹ آرام سے بیٹھ کر بلڈ پریشر ناپیں اور 7 دن کا ریکارڈ محفوظ کریں۔",
+        "نمک، اچار، پاپڑ اور پیکٹ والے سنیکس کم کریں؛ سبزیاں اور پھل بڑھائیں۔",
+        "ڈاکٹر کی تجویز کردہ بی پی کی دوا باقاعدگی سے جاری رکھیں۔"
+      ]
+    },
+    "avoidList": ["Stopping prescribed BP medicine abruptly", "Salty pickles, namkeen, and excessive red meat"],
+    "whenToConsultDoctor": "Bring your 7-day BP log to a doctor this week for tailored management.",
+    "whenUrgentCare": "Same-day clinic visit if BP stays >= 160/100 mmHg.",
+    "whenEmergencyServices": "Call 1122 immediately if BP >= 180/120 mmHg or any chest pain, weakness, or vision change occurs.",
+    "specialPrecautions": {
+      "children": "Elevated pediatric BP requires specialist pediatric evaluation.",
+      "olderAdults": "Stand slowly to avoid sudden dizziness from BP shifts.",
+      "pregnancy": "BP >= 140/90 in pregnancy requires urgent same-day obstetric screening for pre-eclampsia."
+    },
+    "matchingRules": {
+      "symptomIds": ["sym_chronic_bp_elevated"],
+      "minMatchScore": 45
+    },
+    "sources": [{ "institution": "WHO / AHA", "referenceTitle": "Hypertension & DASH Primary Care", "year": 2025 }],
+    "lastReviewedDate": "2026-11-28"
+  }
+]
+

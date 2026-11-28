@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2C194D"/>
+      <stop offset="55%" stop-color="#3E236E"/>
+      <stop offset="100%" stop-color="#1E1038"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="85%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#A992E2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2C194D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#D4C6F4" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#2C194D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#glow1)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#glow2)"/>
+
+  <!-- Decorative matte clay circles -->
+  <circle cx="1050" cy="88" r="54" fill="#9B7BE3" opacity="0.22"/>
+  <circle cx="1090" cy="255" r="78" fill="#6D48C7" opacity="0.22"/>
+  <circle cx="965" cy="215" r="26" fill="#EDE6FC" opacity="0.18"/>
+
+  <!-- Badge -->
+  <rect x="64" y="48" width="350" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.12" stroke="#D4C6F4" stroke-opacity="0.28"/>
+  <circle cx="84" cy="64" r="5" fill="#34D399"/>
+  <text x="98" y="69" fill="#F5F2FB" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13" font-weight="600">100% OFFLINE · ZERO CLOUD AI · CAPITAL YOUTH EXPO 04-HK</text>
+
+  <!-- Title -->
+  <text x="64" y="148" fill="#FFFFFF" font-family="Fraunces, Georgia, serif" font-size="68" font-weight="600" letter-spacing="-1.5">tibb.</text>
+  <text x="220" y="146" fill="#D4C6F4" font-family="Segoe UI, Tahoma, sans-serif" font-size="44" font-weight="600">طب</text>
+
+  <!-- Subtitle -->
+  <text x="64" y="194" fill="#EAE4F5" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="22" font-weight="500">Offline Clinical Triage, Interactive First-Aid &amp; Daily Family Health Vault</text>
+  <text x="64" y="224" fill="#B8ABD4" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="15">WHO IMCI / ETAT Emergency Rules · DRAP Stewardship · English, Urdu &amp; Roman Urdu</text>
+
+  <!-- Stat Pills -->
+  <g transform="translate(64, 260)">
+    <rect width="170" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#D4C6F4" stroke-opacity="0.22"/>
+    <text x="18" y="24" fill="#FCA5A5" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">18 Rules</text>
+    <text x="18" y="42" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Emergency Override</text>
+  </g>
+  <g transform="translate(250, 260)">
+    <rect width="170" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#D4C6F4" stroke-opacity="0.22"/>
+    <text x="18" y="24" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">70 Conditions</text>
+    <text x="18" y="42" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Offline Screening</text>
+  </g>
+  <g transform="translate(436, 260)">
+    <rect width="170" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#D4C6F4" stroke-opacity="0.22"/>
+    <text x="18" y="24" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">172 Hospitals</text>
+    <text x="18" y="42" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Offline Pin Map</text>
+  </g>
+  <g transform="translate(622, 260)">
+    <rect width="180" height="52" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#D4C6F4" stroke-opacity="0.22"/>
+    <text x="18" y="24" fill="#6EE7B7" font-family="Plus Jakarta Sans, sans-serif" font-size="18" font-weight="700">AES-GCM-256</text>
+    <text x="18" y="42" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="11">Encrypted Local Vault</text>
+  </g>
+</svg>

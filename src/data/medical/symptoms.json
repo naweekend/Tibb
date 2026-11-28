@@ -1,0 +1,774 @@
+{
+  "subOptionDimensions": {
+    "severities": [
+      { "id": "MILD", "label_en": "Mild (manageable)", "label_ur": "ہلکا (قابلِ برداشت)" },
+      { "id": "MODERATE", "label_en": "Moderate (limits daily activity)", "label_ur": "درمیانہ (کام میں رکاوٹ)" },
+      { "id": "SEVERE", "label_en": "Severe (intense / distressing)", "label_ur": "شدید (ناقابلِ برداشت)" }
+    ],
+    "durations": [
+      { "id": "MINUTES_HOURS", "label_en": "Minutes to < 24 hours", "label_ur": "24 گھنٹے سے کم", "hoursApprox": 8 },
+      { "id": "ONE_TWO_DAYS", "label_en": "1 to 2 days", "label_ur": "1 سے 2 دن", "hoursApprox": 36 },
+      { "id": "THREE_SEVEN_DAYS", "label_en": "3 to 7 days", "label_ur": "3 سے 7 دن", "hoursApprox": 96 },
+      { "id": "OVER_TWO_WEEKS", "label_en": "Over 14 days / ongoing", "label_ur": "14 دن سے زیادہ", "hoursApprox": 360 }
+    ],
+    "onsets": [
+      { "id": "GRADUAL", "label_en": "Gradual", "label_ur": "آہستہ آہستہ" },
+      { "id": "SUDDEN", "label_en": "Sudden", "label_ur": "اچانک" }
+    ],
+    "frequencies": [
+      { "id": "FIRST_TIME", "label_en": "First time", "label_ur": "پہلی بار" },
+      { "id": "OCCASIONAL", "label_en": "Comes & goes", "label_ur": "کبھی کبھار" },
+      { "id": "CONSTANT", "label_en": "Constant / worsening", "label_ur": "مسلسل یا بڑھ رہا ہے" }
+    ],
+    "locationsByCategory": {
+      "HEAD_NEURO": ["Forehead / Temples", "One Side of Head", "Back of Head / Neck", "Whole Head"],
+      "CHEST_HEART": ["Center Chest", "Left Chest", "To Arm / Jaw / Back", "Tender Chest Muscle"],
+      "BREATHING_AIRWAYS": ["Throat / Upper Airway", "Deep Chest", "Sinuses / Nose"],
+      "FEVER_INFECTION": ["General Fever", "Lower Urinary / Pelvis", "Kidney Flank Back", "Eyes / Joints"],
+      "STOMACH_GI": ["Upper Stomach", "Right Lower Belly", "Right Upper Belly", "Lower Cramps", "Whole Belly"],
+      "BITES_INJURIES_POISON": ["Hand / Arm", "Foot / Leg", "Face / Neck / Head", "Torso", "Swallowed"],
+      "SKIN_ALLERGY": ["Lips / Tongue / Throat", "Single Skin Patch", "Widespread Rash / Hives"],
+      "EYE_EAR": ["One Eye", "Both Eyes", "One Ear", "Both Ears"],
+      "MUSCULO_HEAT": ["Lower Back / Spine", "Neck / Upper Shoulders", "Wrist / Hand / Fingers", "Knee / Joint (Cold Flare)", "One Calf / Leg", "Big Toe / Foot Joint", "Whole Body (Heat)"],
+      "CHRONIC_METABOLIC": ["Blood Sugar / Glucometer", "Blood Pressure", "Thyroid / Neck / Energy"],
+      "PEDIATRIC_OLDER_PREGNANCY": ["Child Hydration / Fever", "Child Chest / Throat", "Senior Hip / Balance"],
+      "WOMEN_GYNE_PREGNANCY": ["Lower Pelvis / Cramps", "One-Sided Pelvis", "Pregnancy Vision / Head", "Postpartum Care"],
+      "SURGICAL_POSTOP_WOUNDS": ["Surgical Incision Site", "One Leg / Calf Swelling", "Neck Glands / Systemic", "Panic / Chest Tightness"]
+    },
+    "associatedSymptoms": [
+      { "id": "assoc_nausea_vomit", "label_en": "Nausea or vomiting", "label_ur": "متلی یا قے", "categories": ["HEAD_NEURO", "STOMACH_GI", "FEVER_INFECTION", "EYE_EAR", "CHEST_HEART", "WOMEN_GYNE_PREGNANCY", "PEDIATRIC_OLDER_PREGNANCY", "CHRONIC_METABOLIC"] },
+      { "id": "assoc_light_sound", "label_en": "Light or sound sensitivity", "label_ur": "روشنی/شور سے الجھن", "categories": ["HEAD_NEURO", "EYE_EAR", "FEVER_INFECTION"] },
+      { "id": "assoc_fever_chills", "label_en": "Fever or chills", "label_ur": "بخار یا سردی", "categories": ["FEVER_INFECTION", "BREATHING_AIRWAYS", "HEAD_NEURO", "STOMACH_GI", "SKIN_ALLERGY", "EYE_EAR", "PEDIATRIC_OLDER_PREGNANCY", "WOMEN_GYNE_PREGNANCY", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "assoc_sweating", "label_en": "Cold sweat", "label_ur": "ٹھنڈا پسینہ", "categories": ["CHEST_HEART", "CHRONIC_METABOLIC", "MUSCULO_HEAT", "FEVER_INFECTION", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "assoc_dizziness", "label_en": "Dizziness or faintness", "label_ur": "چکر آنا", "categories": ["HEAD_NEURO", "CHEST_HEART", "MUSCULO_HEAT", "CHRONIC_METABOLIC", "EYE_EAR", "WOMEN_GYNE_PREGNANCY", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "assoc_cough_phlegm", "label_en": "Cough or phlegm", "label_ur": "کھانسی یا بلغم", "categories": ["BREATHING_AIRWAYS", "FEVER_INFECTION", "CHEST_HEART", "PEDIATRIC_OLDER_PREGNANCY", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "assoc_body_joint_ache", "label_en": "Bone, joint, or eye pain", "label_ur": "ہڈیوں یا آنکھ کا درد", "categories": ["FEVER_INFECTION", "MUSCULO_HEAT", "HEAD_NEURO", "CHRONIC_METABOLIC", "BREATHING_AIRWAYS"] },
+      { "id": "assoc_loose_stools", "label_en": "Watery stools", "label_ur": "پتلے دست", "categories": ["STOMACH_GI", "FEVER_INFECTION", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "assoc_burning_urine", "label_en": "Burning urine", "label_ur": "پیشاب میں جلن", "categories": ["FEVER_INFECTION", "STOMACH_GI", "WOMEN_GYNE_PREGNANCY"] },
+      { "id": "assoc_heartburn_acid", "label_en": "Acid reflux after food", "label_ur": "کھانے کے بعد تیزابیت", "categories": ["STOMACH_GI", "CHEST_HEART", "WOMEN_GYNE_PREGNANCY"] },
+      { "id": "assoc_swelling_redness", "label_en": "Warmth or spreading redness", "label_ur": "گرمائش یا سرخی", "categories": ["SKIN_ALLERGY", "BITES_INJURIES_POISON", "EYE_EAR", "MUSCULO_HEAT", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "assoc_itching", "label_en": "Itching or raised hives", "label_ur": "خارش یا چھپاکی", "categories": ["SKIN_ALLERGY", "EYE_EAR", "BITES_INJURIES_POISON", "WOMEN_GYNE_PREGNANCY"] },
+      { "id": "assoc_heavy_flow", "label_en": "Heavy period flow or clots", "label_ur": "تیز ماہواری یا گٹھے", "categories": ["WOMEN_GYNE_PREGNANCY"] },
+      { "id": "assoc_missed_period", "label_en": "Missed period / possible pregnancy", "label_ur": "ماہواری رکنا / ممکنہ حمل", "categories": ["WOMEN_GYNE_PREGNANCY", "STOMACH_GI"] },
+      { "id": "assoc_yellow_eyes", "label_en": "Yellow eyes or dark tea urine", "label_ur": "آنکھوں کی زردی / گہرا پیشاب", "categories": ["FEVER_INFECTION", "STOMACH_GI"] },
+      { "id": "assoc_unilateral_leg_swell", "label_en": "One calf warm, swollen, or painful", "label_ur": "ایک پنڈلی میں سوجن یا درد", "categories": ["SURGICAL_POSTOP_WOUNDS", "MUSCULO_HEAT", "WOMEN_GYNE_PREGNANCY"] },
+      { "id": "assoc_night_sweats_wtloss", "label_en": "Night sweats or weight loss", "label_ur": "رات کو پسینہ یا وزن کم ہونا", "categories": ["BREATHING_AIRWAYS", "FEVER_INFECTION", "CHRONIC_METABOLIC", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "assoc_postop_pus_warmth", "label_en": "Pus, foul fluid, or opening stitches", "label_ur": "ٹانکوں سے پیپ یا کھلنا", "categories": ["SURGICAL_POSTOP_WOUNDS", "SKIN_ALLERGY"] }
+    ],
+    "warningSigns": [
+      { "id": "warn_chest_radiate", "label_en": "Chest pressure spreading to arm, jaw, or back", "label_ur": "سینے کا دباؤ بازو، جبڑے یا کمر تک", "categories": ["CHEST_HEART", "CHRONIC_METABOLIC", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "warn_cold_sweat", "label_en": "Cold sweat, nausea, or sense of doom", "label_ur": "ٹھنڈا پسینہ اور گھبراہٹ", "categories": ["CHEST_HEART", "STOMACH_GI", "CHRONIC_METABOLIC", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "warn_face_arm_speech", "label_en": "Face droop, one-side weakness, or slurred speech", "label_ur": "چہرہ ٹیڑھا، کمزوری یا زبان لڑکھڑانا", "categories": ["HEAD_NEURO", "CHRONIC_METABOLIC", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "warn_thunderclap_onset", "label_en": "Explosive 'worst-ever' headache in seconds", "label_ur": "چند سیکنڈ میں شدید ترین سر درد", "categories": ["HEAD_NEURO"] },
+      { "id": "warn_stiff_neck", "label_en": "Stiff neck (chin cannot touch chest)", "label_ur": "گردن کا اکڑاؤ", "categories": ["HEAD_NEURO", "FEVER_INFECTION", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "warn_non_blanching_rash", "label_en": "Red/purple rash that stays under glass press", "label_ur": "نہ مٹنے والے سرخ/جامنی دھبے", "categories": ["FEVER_INFECTION", "SKIN_ALLERGY", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "warn_blue_lips", "label_en": "Bluish/gray lips, tongue, or nails", "label_ur": "ہونٹوں یا زبان کا نیلا پن", "categories": ["BREATHING_AIRWAYS", "CHEST_HEART", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "warn_chest_indrawing", "label_en": "Ribs pulling in or noisy stridor at rest", "label_ur": "پسلی چلنا یا سانس میں سیٹی", "categories": ["BREATHING_AIRWAYS", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "warn_unable_speak_sentences", "label_en": "Gasping / unable to finish sentences", "label_ur": "جملہ پورا نہ کر سکنا", "categories": ["BREATHING_AIRWAYS", "CHEST_HEART", "SKIN_ALLERGY", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "warn_tongue_throat_swelling", "label_en": "Swelling of lips, tongue, or throat", "label_ur": "ہونٹ، زبان یا گلے کی سوجن", "categories": ["SKIN_ALLERGY", "BREATHING_AIRWAYS", "BITES_INJURIES_POISON"] },
+      { "id": "warn_seizure_active", "label_en": "Seizures, shaking fits, or rolled eyes", "label_ur": "جھٹکے یا مرگی کا دورہ", "categories": ["HEAD_NEURO", "FEVER_INFECTION", "PEDIATRIC_OLDER_PREGNANCY", "WOMEN_GYNE_PREGNANCY"] },
+      { "id": "warn_fainted_unresponsive", "label_en": "Fainted or unusually hard to wake", "label_ur": "بے ہوش یا جاگنے میں دشواری", "categories": ["HEAD_NEURO", "CHEST_HEART", "MUSCULO_HEAT", "CHRONIC_METABOLIC", "PEDIATRIC_OLDER_PREGNANCY", "WOMEN_GYNE_PREGNANCY"] },
+      { "id": "warn_bleeding_wont_stop", "label_en": "Active bleeding soaking through cloth", "label_ur": "نہ رکنے والا خون", "categories": ["BITES_INJURIES_POISON", "STOMACH_GI", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "warn_coughing_vomiting_blood", "label_en": "Vomiting blood or black/bloody stool", "label_ur": "قے یا پاخانے میں خون", "categories": ["STOMACH_GI", "FEVER_INFECTION", "BREATHING_AIRWAYS"] },
+      { "id": "warn_rigid_board_abdomen", "label_en": "Abdomen hard/rigid or unbearable to touch", "label_ur": "پیٹ کا سخت ہونا", "categories": ["STOMACH_GI", "WOMEN_GYNE_PREGNANCY", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "warn_unable_to_drink", "label_en": "Unable to keep any sips down", "label_ur": "پانی بھی نہ پی سکنا", "categories": ["STOMACH_GI", "FEVER_INFECTION", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "warn_vomits_everything", "label_en": "Vomits everything swallowed", "label_ur": "ہر چیز کی قے آنا", "categories": ["STOMACH_GI", "PEDIATRIC_OLDER_PREGNANCY", "CHRONIC_METABOLIC"] },
+      { "id": "warn_sunken_eyes_no_urine", "label_en": "Sunken eyes or no urine for >6 hours", "label_ur": "6 گھنٹے سے پیشاب نہ آنا", "categories": ["STOMACH_GI", "PEDIATRIC_OLDER_PREGNANCY", "MUSCULO_HEAT"] },
+      { "id": "warn_snake_bite", "label_en": "Fang marks, swelling, or drooping eyelids", "label_ur": "سانپ کے دانت یا پلکیں جھکنا", "categories": ["BITES_INJURIES_POISON"] },
+      { "id": "warn_swallowed_poison_chemical", "label_en": "Chemical, pesticide, or pill overdose", "label_ur": "زہر، اسپرے یا زائد گولیاں", "categories": ["BITES_INJURIES_POISON"] },
+      { "id": "warn_post_trauma_vomit", "label_en": "Head hit with drowsiness or vomiting", "label_ur": "سر چوٹ کے بعد غنودگی یا الٹی", "categories": ["HEAD_NEURO", "BITES_INJURIES_POISON", "PEDIATRIC_OLDER_PREGNANCY"] },
+      { "id": "warn_sudden_vision_loss", "label_en": "Sudden blurry vision, halos + eye ache, or splash", "label_ur": "نظر کم ہونا یا آنکھ میں شدید درد", "categories": ["EYE_EAR", "HEAD_NEURO", "PEDIATRIC_OLDER_PREGNANCY", "WOMEN_GYNE_PREGNANCY"] },
+      { "id": "warn_loss_of_bowel_bladder", "label_en": "Groin/leg numbness or bladder control loss", "label_ur": "ٹانگ سن یا پیشاب کا قابو نہ رہنا", "categories": ["MUSCULO_HEAT", "SURGICAL_POSTOP_WOUNDS"] },
+      { "id": "warn_hot_dry_confused", "label_en": "Hot flushed skin in heat with confusion", "label_ur": "لو میں خشک گرم جلد اور بہکی باتیں", "categories": ["MUSCULO_HEAT", "FEVER_INFECTION"] },
+      { "id": "warn_pregnancy_bleed_bp", "label_en": "Pregnancy: severe head pain, blur, or bleeding", "label_ur": "حمل: شدید سر درد، دھندلا پن یا خون", "categories": ["PEDIATRIC_OLDER_PREGNANCY", "WOMEN_GYNE_PREGNANCY", "HEAD_NEURO", "STOMACH_GI"] },
+      { "id": "warn_new_confusion_delirium", "label_en": "Older adult suddenly confused or unable to stand", "label_ur": "بزرگ میں اچانک حواس کھونا", "categories": ["PEDIATRIC_OLDER_PREGNANCY", "HEAD_NEURO"] },
+      { "id": "warn_ectopic_pregnancy", "label_en": "Missed period + sharp one-side pelvis pain + dizzy", "label_ur": "ماہواری رکی + ایک طرف تیز پیٹ درد + چکر", "categories": ["WOMEN_GYNE_PREGNANCY", "STOMACH_GI"] },
+      { "id": "warn_heavy_bleed_pad_hour", "label_en": "Soaking 1+ pad per hour or fainting with clots", "label_ur": "گھنٹے میں ایک پیڈ بھرنا یا بے ہوشی", "categories": ["WOMEN_GYNE_PREGNANCY"] },
+      { "id": "warn_postop_sepsis", "label_en": "Post-op high fever, foul pus, or stitches splitting", "label_ur": "آپریشن کے بعد تیز بخار یا ٹانکوں سے پیپ", "categories": ["SURGICAL_POSTOP_WOUNDS", "FEVER_INFECTION"] },
+      { "id": "warn_dvt_pe_clot", "label_en": "One calf hot/swollen + sudden chest/breath pain", "label_ur": "ایک پنڈلی سوجنا اور اچانک سانس/سینہ درد", "categories": ["SURGICAL_POSTOP_WOUNDS", "CHEST_HEART", "MUSCULO_HEAT"] },
+      { "id": "warn_dka_fruity_breath", "label_en": "High sugar (>300) + fast deep breath + fruity odor", "label_ur": "تیز شوگر، گہرا سانس اور قے", "categories": ["CHRONIC_METABOLIC", "BREATHING_AIRWAYS"] }
+    ]
+  },
+  "contextualBranches": [
+    {
+      "id": "branch_headache_where",
+      "categoryId": "HEAD_NEURO",
+      "triggerSymptomIds": ["sym_headache_mild_tension", "sym_headache_migraine", "sym_head_thunderclap", "sym_head_fever_stiff_neck"],
+      "selectionMode": "SINGLE",
+      "question_en": "Where is the headache felt most?",
+      "question_ur": "سر درد کس حصے میں زیادہ محسوس ہو رہا ہے؟",
+      "options": [
+        {
+          "id": "opt_head_forehead",
+          "label_en": "Forehead or temples (tight band)",
+          "label_ur": "پیشانی یا کنپٹیوں میں دباؤ",
+          "locationLabel": "Forehead / Temples",
+          "boostConditionIds": ["cond_tension_headache"]
+        },
+        {
+          "id": "opt_head_one_side",
+          "label_en": "One side of head (throbbing)",
+          "label_ur": "سر کے ایک حصے میں دھڑکتا درد",
+          "locationLabel": "One Side of Head",
+          "boostSymptomIds": ["sym_headache_migraine"],
+          "boostConditionIds": ["cond_migraine"]
+        },
+        {
+          "id": "opt_head_sinus_eyes",
+          "label_en": "Behind eyes / cheeks (bending worsens)",
+          "label_ur": "آنکھوں یا رخساروں کے پیچھے بھاری پن",
+          "locationLabel": "Behind Eyes / Sinuses",
+          "boostConditionIds": ["cond_sinusitis_tonsillitis"]
+        },
+        {
+          "id": "opt_head_back_neck",
+          "label_en": "Back of head & tight neck muscles",
+          "label_ur": "سر کے پچھلے حصے اور گردن میں اکڑاؤ",
+          "locationLabel": "Back of Head / Neck",
+          "boostConditionIds": ["cond_tension_headache"]
+        }
+      ]
+    },
+    {
+      "id": "branch_headache_pattern",
+      "categoryId": "HEAD_NEURO",
+      "triggerSymptomIds": ["sym_headache_mild_tension", "sym_headache_migraine"],
+      "selectionMode": "MULTI",
+      "question_en": "Which headache triggers or extra signs match best?",
+      "question_ur": "سر درد کی خاص علامات یا وجہ منتخب کریں:",
+      "options": [
+        {
+          "id": "opt_head_screen_stress",
+          "label_en": "Triggered by screen strain, lack of sleep, or fasting",
+          "label_ur": "اسکرین، نیند کی کمی یا روزے/پیاس سے",
+          "boostConditionIds": ["cond_tension_headache"]
+        },
+        {
+          "id": "opt_head_aura_nausea",
+          "label_en": "Light/sound bothers eyes, nausea, or zig-zag lines",
+          "label_ur": "روشنی/شور سے تکلیف، متلی یا نظر میں چمک",
+          "boostSymptomIds": ["sym_headache_migraine"],
+          "boostConditionIds": ["cond_migraine"]
+        },
+        {
+          "id": "opt_head_thunderclap_flag",
+          "label_en": "Explosive 'worst-ever' pain in seconds OR stiff neck + fever",
+          "label_ur": "چند سیکنڈ میں شدید ترین درد یا گردن کا اکڑاؤ + بخار",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_head_thunderclap", "sym_head_fever_stiff_neck"]
+        }
+      ]
+    },
+    {
+      "id": "branch_stomach_pattern",
+      "categoryId": "STOMACH_GI",
+      "triggerSymptomIds": ["sym_abdo_epigastric_reflux", "sym_abdo_right_lower_pain", "sym_rare_gallbladder_pain", "sym_rare_kidney_stone", "sym_gi_diarrhea_mild"],
+      "selectionMode": "MULTI",
+      "question_en": "Where & when does the stomach discomfort feel strongest?",
+      "question_ur": "پیٹ یا معدے کی تکلیف کب اور کہاں زیادہ محسوس ہوتی ہے؟",
+      "options": [
+        {
+          "id": "opt_gi_after_spicy",
+          "label_en": "Upper burning or sour burps after spicy food / lying down",
+          "label_ur": "مسالے دار کھانے یا لیٹنے پر سینے/معدے میں جلن",
+          "locationLabel": "Upper Stomach",
+          "boostSymptomIds": ["sym_abdo_epigastric_reflux"]
+        },
+        {
+          "id": "opt_gi_right_upper_fat",
+          "label_en": "Right upper belly cramp after oily/fatty meals",
+          "label_ur": "چکنائی کے بعد دائیں اوپری پیٹ میں شدید درد",
+          "locationLabel": "Right Upper Belly",
+          "boostSymptomIds": ["sym_rare_gallbladder_pain"]
+        },
+        {
+          "id": "opt_gi_right_lower",
+          "label_en": "Moving into right lower belly + worse walking/pressing",
+          "label_ur": "دائیں نچلے پیٹ میں بڑھتا درد + چلنے پر تکلیف",
+          "locationLabel": "Right Lower Belly",
+          "boostSymptomIds": ["sym_abdo_right_lower_pain"]
+        },
+        {
+          "id": "opt_gi_flank_wave",
+          "label_en": "Sharp flank-to-groin wave pain (possible kidney stone)",
+          "label_ur": "پہلو سے نیچے اٹھتی تیز درد کی لہر (گردے کی پتھری)",
+          "locationLabel": "Kidney Flank Back",
+          "boostSymptomIds": ["sym_rare_kidney_stone"]
+        }
+      ]
+    },
+    {
+      "id": "branch_fever_pattern",
+      "categoryId": "FEVER_INFECTION",
+      "triggerSymptomIds": ["sym_fever_mild_recent", "sym_fever_dengue_pattern", "sym_fever_prolonged_enteric"],
+      "selectionMode": "MULTI",
+      "question_en": "How does the fever behave?",
+      "question_ur": "بخار کی نوعیت کیسی ہے؟",
+      "options": [
+        {
+          "id": "opt_fever_viral_cold",
+          "label_en": "Recent mild fever (<48h) with mild throat/cold",
+          "label_ur": "48 گھنٹے سے کم ہلکا بخار اور نزلہ/خراش",
+          "boostSymptomIds": ["sym_fever_mild_recent"]
+        },
+        {
+          "id": "opt_fever_dengue_bone",
+          "label_en": "High fever + deep bone/joint ache or pain behind eyes",
+          "label_ur": "تیز بخار + ہڈیوں/جوڑوں اور آنکھوں کے پیچھے درد",
+          "boostSymptomIds": ["sym_fever_dengue_pattern"]
+        },
+        {
+          "id": "opt_fever_enteric_step",
+          "label_en": "Rising fever >3 days + chills or tummy upset",
+          "label_ur": "3 دن سے زائد بڑھتا بخار + سردی یا پیٹ خرابی",
+          "boostSymptomIds": ["sym_fever_prolonged_enteric"]
+        },
+        {
+          "id": "opt_fever_bleed_spots_danger",
+          "label_en": "Purple skin spots, nose/gum bleeding, or stiff neck",
+          "label_ur": "جامنی دھبے، مسوڑھوں/ناک سے خون یا گردن کا اکڑاؤ",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_fever_petechial_rash"]
+        }
+      ]
+    },
+    {
+      "id": "branch_eye_side",
+      "categoryId": "EYE_EAR",
+      "triggerSymptomIds": ["sym_eye_red_sticky", "sym_eye_sudden_vision_chemical", "sym_rare_glaucoma_eye_halos"],
+      "selectionMode": "SINGLE",
+      "question_en": "Which eye is affected?",
+      "question_ur": "کون سی آنکھ متاثر ہے؟",
+      "options": [
+        { "id": "opt_eye_left", "label_en": "Left eye only", "label_ur": "صرف بائیں آنکھ", "locationLabel": "Left Eye" },
+        { "id": "opt_eye_right", "label_en": "Right eye only", "label_ur": "صرف دائیں آنکھ", "locationLabel": "Right Eye" },
+        { "id": "opt_eye_both", "label_en": "Both eyes", "label_ur": "دونوں آنکھیں", "locationLabel": "Both Eyes" }
+      ]
+    },
+    {
+      "id": "branch_eye_character",
+      "categoryId": "EYE_EAR",
+      "triggerSymptomIds": ["sym_eye_red_sticky"],
+      "selectionMode": "MULTI",
+      "question_en": "What does the eye look or feel like?",
+      "question_ur": "آنکھ میں تکلیف یا اخراج کی نوعیت کیا ہے؟",
+      "options": [
+        {
+          "id": "opt_eye_itch_watery",
+          "label_en": "Itchy, watery clear tears (allergy)",
+          "label_ur": "خارش اور صاف پانی (الرجی)",
+          "boostConditionIds": ["cond_allergic_viral_conjunctivitis"]
+        },
+        {
+          "id": "opt_eye_sticky_pus",
+          "label_en": "Thick yellow/green sticky pus gluing lashes",
+          "label_ur": "گاڑھا پیلا مواد اور پلکیں چپکنا",
+          "boostConditionIds": ["cond_allergic_viral_conjunctivitis"]
+        },
+        {
+          "id": "opt_eye_gritty_dust",
+          "label_en": "Gritty dust / welding flash feeling",
+          "label_ur": "مٹی یا ریت چبھنے کا احساس",
+          "boostConditionIds": ["cond_allergic_viral_conjunctivitis"]
+        },
+        {
+          "id": "opt_eye_chemical_splash",
+          "label_en": "Chemical / acid / soap splash in eye",
+          "label_ur": "آنکھ میں کیمیکل یا تیزاب گرنا",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_eye_sudden_vision_chemical"]
+        },
+        {
+          "id": "opt_eye_glaucoma_halos",
+          "label_en": "Severe eye ache + rainbow halos + nausea",
+          "label_ur": "شدید آنکھ درد + قوس قزح کے دائرے",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_rare_glaucoma_eye_halos"]
+        }
+      ]
+    },
+    {
+      "id": "branch_ear_side",
+      "categoryId": "EYE_EAR",
+      "triggerSymptomIds": ["sym_ear_pain_discharge"],
+      "selectionMode": "SINGLE",
+      "question_en": "Which ear has pain or fullness?",
+      "question_ur": "کس کان میں درد یا بھاری پن ہے؟",
+      "options": [
+        { "id": "opt_ear_left", "label_en": "Left ear", "label_ur": "بایاں کان", "locationLabel": "Left Ear" },
+        { "id": "opt_ear_right", "label_en": "Right ear", "label_ur": "دایاں کان", "locationLabel": "Right Ear" },
+        { "id": "opt_ear_both", "label_en": "Both ears", "label_ur": "دونوں کان", "locationLabel": "Both Ears" }
+      ]
+    },
+    {
+      "id": "branch_ear_character",
+      "categoryId": "EYE_EAR",
+      "triggerSymptomIds": ["sym_ear_pain_discharge"],
+      "selectionMode": "MULTI",
+      "question_en": "Pick the exact ear symptom pattern:",
+      "question_ur": "کان کی تکلیف کی درست کیفیت چنیں:",
+      "options": [
+        {
+          "id": "opt_ear_swimmer_water",
+          "label_en": "Blocked/itchy after swimming or shower",
+          "label_ur": "نہانے یا تیراکی کے بعد کان بند/خارش",
+          "boostConditionIds": ["cond_otitis_externa_bppv"]
+        },
+        {
+          "id": "opt_ear_sharp_ache",
+          "label_en": "Sharp earache (worse pulling outer ear)",
+          "label_ur": "کان کھینچنے یا دبانے پر تیز درد",
+          "boostConditionIds": ["cond_otitis_externa_bppv"]
+        },
+        {
+          "id": "opt_ear_vertigo_spin",
+          "label_en": "Room spinning dizzy spell turning in bed",
+          "label_ur": "کروٹ بدلتے ہی کمرہ گھومنا (چکر)",
+          "boostConditionIds": ["cond_otitis_externa_bppv"]
+        },
+        {
+          "id": "opt_ear_mastoid_red",
+          "label_en": "Hot red swelling behind ear + fever",
+          "label_ur": "کان کے پیچھے گرم سوجن اور بخار",
+          "isDanger": true,
+          "redFlagCategory": "HEAD_SPINAL_TRAUMA",
+          "redFlagReason_en": "Redness/swelling behind the ear with fever suggests possible mastoiditis requiring urgent ENT ER evaluation.",
+          "redFlagReason_ur": "کان کے پیچھے سوجن اور بخار خطرناک انفیکشن کی علامت ہے — فوری ہسپتال جائیں۔"
+        }
+      ]
+    },
+    {
+      "id": "branch_chest_quality",
+      "categoryId": "CHEST_HEART",
+      "triggerSymptomIds": [],
+      "selectionMode": "MULTI",
+      "question_en": "How does the chest feeling behave right now?",
+      "question_ur": "سینے کی کیفیت اس وقت کیسی ہے؟",
+      "options": [
+        {
+          "id": "opt_chest_squeezing_center",
+          "label_en": "Heavy squeezing pressure in center chest",
+          "label_ur": "درمیان میں بھاری دباؤ یا جکڑن",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_chest_crushing"]
+        },
+        {
+          "id": "opt_chest_pleuritic_breath",
+          "label_en": "Sharp stab only on deep breath/cough",
+          "label_ur": "صرف گہری سانس یا کھانسی پر چبھن",
+          "boostSymptomIds": ["sym_chest_pleuritic"],
+          "boostConditionIds": ["cond_chest_wall_pleuritic"]
+        },
+        {
+          "id": "opt_chest_panic_flutter",
+          "label_en": "Fast flutter + fear/tingling fingers (no pain)",
+          "label_ur": "تیز دھڑکن + گھبراہٹ اور ہاتھ سن ہونا",
+          "boostSymptomIds": ["sym_rare_panic_vs_cardiac"],
+          "boostConditionIds": ["cond_panic_episode_non_cardiac"]
+        },
+        {
+          "id": "opt_chest_rib_tender",
+          "label_en": "Spot hurts sharply when pressed by finger",
+          "label_ur": "انگلی سے دبانے پر ایک جگہ دکھن",
+          "boostSymptomIds": ["sym_chest_wall_strain"],
+          "boostConditionIds": ["cond_chest_wall_pleuritic"]
+        }
+      ]
+    },
+    {
+      "id": "branch_musc_pattern",
+      "categoryId": "MUSCULO_HEAT",
+      "triggerSymptomIds": [],
+      "selectionMode": "MULTI",
+      "question_en": "What triggers or matches the pain best?",
+      "question_ur": "درد کس وجہ سے یا کس انداز میں ہے؟",
+      "options": [
+        {
+          "id": "opt_musc_chores_back",
+          "label_en": "Standing, kitchen chores, or bending",
+          "label_ur": "کھڑے رہنے، جھکنے یا گھر کے کام سے",
+          "boostSymptomIds": ["sym_musc_housework_backache"],
+          "boostConditionIds": ["cond_housework_lumbar_ergonomics"]
+        },
+        {
+          "id": "opt_musc_neck_wrist",
+          "label_en": "Neck knots, shoulder, or wrist typing/chopping",
+          "label_ur": "گردن/کندھے میں گرہ یا کلائی درد",
+          "boostSymptomIds": ["sym_musc_neck_shoulder_tension"],
+          "boostConditionIds": ["cond_neck_shoulder_wrist_overuse"]
+        },
+        {
+          "id": "opt_musc_winter_knee",
+          "label_en": "Cold-weather morning stiffness in knees/joints",
+          "label_ur": "سردی میں صبح گھٹنوں/جوڑوں کی اکڑن",
+          "boostSymptomIds": ["sym_musc_cold_joint_knee"],
+          "boostConditionIds": ["cond_cold_weather_joint_flare"]
+        },
+        {
+          "id": "opt_musc_bigtoe_gout",
+          "label_en": "Sudden hot red big toe or ankle flare",
+          "label_ur": "پیر کے انگوٹھے میں اچانک گرم سوجن",
+          "boostSymptomIds": ["sym_rare_gout_joint_flare"],
+          "boostConditionIds": ["cond_gout_uric_acid_flare"]
+        },
+        {
+          "id": "opt_musc_sciatica_leg",
+          "label_en": "Shooting down one leg (urine stays normal)",
+          "label_ur": "ایک ٹانگ میں جاتا درد (پیشاب نارمل)",
+          "boostSymptomIds": ["sym_musc_sciatica_leg_pain"],
+          "boostConditionIds": ["cond_sciatica_radiculopathy"]
+        },
+        {
+          "id": "opt_musc_groin_numb",
+          "label_en": "Leg weakness or urine/groin numbness",
+          "label_ur": "ٹانگ بے جان یا پیشاب کا قابو نہ رہنا",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_musc_back_nerve_weakness"]
+        }
+      ]
+    },
+    {
+      "id": "branch_airways_detail",
+      "categoryId": "BREATHING_AIRWAYS",
+      "triggerSymptomIds": ["sym_cough_cold_mild", "sym_sore_throat"],
+      "selectionMode": "MULTI",
+      "question_en": "Narrow down nose, sinus, or throat signs:",
+      "question_ur": "ناک، سائنس یا گلے کی مخصوص علامت چنیں:",
+      "options": [
+        {
+          "id": "opt_airway_sinus_face",
+          "label_en": "Forehead/cheek pressure bending forward > 5d",
+          "label_ur": "ماتھے یا گالوں میں بھاری پن اور بند ناک",
+          "boostConditionIds": ["cond_sinusitis_tonsillitis"]
+        },
+        {
+          "id": "opt_airway_tonsils_white",
+          "label_en": "Swollen tonsils / white patches + fever",
+          "label_ur": "گلے کے غدود سوجے اور سفید دھبے + بخار",
+          "boostConditionIds": ["cond_sinusitis_tonsillitis"]
+        },
+        {
+          "id": "opt_airway_dry_runny",
+          "label_en": "Sneezing & clear runny nose < 3 days",
+          "label_ur": "چھینکیں اور پتلا زکام (3 دن سے کم)",
+          "boostConditionIds": ["cond_common_cold_uri"]
+        },
+        {
+          "id": "opt_airway_ribs_stridor",
+          "label_en": "Ribs sucking in or gasping between words",
+          "label_ur": "پسلیاں اندر دھنسنا یا سانس ٹوٹنا",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_breathing_severe_unable"]
+        }
+      ]
+    },
+    {
+      "id": "branch_skin_look",
+      "categoryId": "SKIN_ALLERGY",
+      "triggerSymptomIds": ["sym_skin_contact_rash", "sym_skin_hives_urticaria", "sym_skin_cellulitis"],
+      "selectionMode": "MULTI",
+      "question_en": "Describe the rash or skin spots:",
+      "question_ur": "جلد کے دانوں یا دھبوں کی شکل کیسی ہے؟",
+      "options": [
+        {
+          "id": "opt_skin_ringworm",
+          "label_en": "Ring-shaped raised red scaly ring (daadh)",
+          "label_ur": "گول دائرے دار کھردری خارش (داد)",
+          "boostConditionIds": ["cond_fungal_ringworm_scabies"]
+        },
+        {
+          "id": "opt_skin_scabies_night",
+          "label_en": "Intense night itch between fingers / wrists",
+          "label_ur": "رات کو انگلیوں کے درمیان شدید خارش",
+          "boostConditionIds": ["cond_fungal_ringworm_scabies"]
+        },
+        {
+          "id": "opt_skin_shingles_band",
+          "label_en": "One-sided burning/tingling blister stripe",
+          "label_ur": "جسم کے ایک طرف جلن دار آبلوں کی پٹی",
+          "boostConditionIds": ["cond_shingles_herpes_zoster"]
+        },
+        {
+          "id": "opt_skin_throat_swell",
+          "label_en": "Swollen lips/eyelids or trouble breathing",
+          "label_ur": "ہونٹ/گلا سوجنا یا سانس میں تنگی",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_allergy_anaphylaxis"]
+        }
+      ]
+    },
+    {
+      "id": "branch_dental_pain",
+      "categoryId": "HEAD_NEURO",
+      "triggerSymptomIds": ["sym_head_toothache_gum"],
+      "selectionMode": "MULTI",
+      "question_en": "Tooth or gum detail (select what fits best)",
+      "question_ur": "دانت یا مسوڑھوں کی تفصیل منتخب کریں",
+      "options": [
+        {
+          "id": "opt_dental_cold_sweet",
+          "label_en": "Brief sharp twinge with cold, hot, or sweet drinks",
+          "label_ur": "ٹھنڈا، گرم یا میٹھا لگنے سے تیز ٹیس",
+          "boostConditionIds": ["cond_dental_toothache_abscess"]
+        },
+        {
+          "id": "opt_dental_gum_throb",
+          "label_en": "Localized throbbing toothache or tender swollen gum",
+          "label_ur": "دانت میں دھڑکتا درد یا مسوڑھے پر سوجن",
+          "boostConditionIds": ["cond_dental_toothache_abscess"]
+        },
+        {
+          "id": "opt_dental_cheek_fever_danger",
+          "label_en": "Spreading cheek/jaw swelling + fever or trouble swallowing",
+          "label_ur": "گال یا جبڑے میں پھیلتی سوجن + بخار یا نگلنے میں مشکل",
+          "isDanger": true,
+          "redFlagCategory": "HEAD_SPINAL_TRAUMA",
+          "redFlagReason_en": "Spreading facial/jaw swelling with fever or swallowing difficulty signals a possible deep dental infection — urgent hospital ER care needed.",
+          "redFlagReason_ur": "گال یا جبڑے کی پھیلتی سوجن اور بخار یا نگلنے میں مشکل خطرناک انفیکشن کی علامت ہے — فوری ہسپتال ایمرجنسی جائیں۔"
+        }
+      ]
+    },
+    {
+      "id": "branch_gi_bowel_detail",
+      "categoryId": "STOMACH_GI",
+      "triggerSymptomIds": ["sym_gi_constipation_piles"],
+      "selectionMode": "MULTI",
+      "question_en": "Bowel pattern & rectal symptoms (tap what applies)",
+      "question_ur": "پاخانے کی کیفیت اور علامات منتخب کریں",
+      "options": [
+        {
+          "id": "opt_gi_hard_stool_strain",
+          "label_en": "Dry, infrequent hard stools or straining",
+          "label_ur": "سخت، خشک پاخانہ یا زور لگانا پڑنا",
+          "boostConditionIds": ["cond_constipation_hemorrhoids"]
+        },
+        {
+          "id": "opt_gi_bright_red_piles",
+          "label_en": "Stinging ache or tiny bright-red streak on wiping",
+          "label_ur": "چبھن والا درد یا صفائی پر ہلکی تازہ سرخی",
+          "boostConditionIds": ["cond_constipation_hemorrhoids"]
+        },
+        {
+          "id": "opt_gi_obstruction_danger",
+          "label_en": "Severe belly bloating + unable to pass gas + vomiting",
+          "label_ur": "پیٹ میں شدید پھولاؤ + گیس بند + مسلسل قے",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_abdo_sudden_severe_rigid"]
+        },
+        {
+          "id": "opt_gi_black_tarry_danger",
+          "label_en": "Dark black tarry stool or heavy rectal bleeding",
+          "label_ur": "سیاہ تارکول جیسا پاخانہ یا زیادہ خون آنا",
+          "isDanger": true,
+          "boostSymptomIds": ["sym_gi_blood_vomit_stool"]
+        }
+      ]
+    },
+    {
+      "id": "branch_uti_detail",
+      "categoryId": "FEVER_INFECTION",
+      "triggerSymptomIds": ["sym_uti_burning", "sym_uti_flank_fever"],
+      "selectionMode": "MULTI",
+      "question_en": "Urinary detail (helps separate mild irritation vs kidney/retention danger)",
+      "question_ur": "پیشاب کی مزید کیفیت منتخب کریں",
+      "options": [
+        {
+          "id": "opt_uti_mild_burning",
+          "label_en": "Mild burning/frequency without fever or back pain",
+          "label_ur": "بغیر بخار یا کمر درد کے ہلکی جلن اور بار بار پیشاب",
+          "boostSymptomIds": ["sym_uti_burning"]
+        },
+        {
+          "id": "opt_uti_flank_rigors",
+          "label_en": "Side/flank kidney pain + chills or fever",
+          "label_ur": "پہلو میں درد + سردی یا بخار",
+          "boostSymptomIds": ["sym_uti_flank_fever"]
+        },
+        {
+          "id": "opt_uti_unable_pass_danger",
+          "label_en": "Cannot pass urine at all + painful swollen lower belly",
+          "label_ur": "پیشاب بالکل بند ہونا اور نچلے پیٹ میں شدید ابھار/درد",
+          "isDanger": true,
+          "redFlagCategory": "ACUTE_ABDOMINAL_EMERGENCY",
+          "redFlagReason_en": "Complete inability to urinate with painful lower-belly fullness indicates acute urinary retention — go to ER immediately.",
+          "redFlagReason_ur": "پیشاب کا بالکل بند ہونا اور مثانے میں شدید درد فوری ہنگامی حالت ہے — فوراً ہسپتال ایمرجنسی جائیں۔"
+        }
+      ]
+    }
+  ],
+  "symptoms": [
+    { "id": "sym_headache_mild_tension", "categoryId": "HEAD_NEURO", "label_en": "Dull band-like headache", "label_ur": "ہلکا یا دباؤ والا سر درد", "isEmergencyTrigger": false },
+    { "id": "sym_headache_migraine", "categoryId": "HEAD_NEURO", "label_en": "One-sided throbbing migraine + light/nausea", "label_ur": "ایک طرف دھڑکتا درد اور متلی", "isEmergencyTrigger": false },
+    { "id": "sym_head_thunderclap", "categoryId": "HEAD_NEURO", "label_en": "Sudden explosive worst-ever headache", "label_ur": "چند سیکنڈ میں شدید ترین سر درد", "isEmergencyTrigger": true },
+    { "id": "sym_head_fever_stiff_neck", "categoryId": "HEAD_NEURO", "label_en": "Headache with high fever & stiff neck", "label_ur": "بخار اور گردن کے اکڑاؤ کے ساتھ سر درد", "isEmergencyTrigger": true },
+    { "id": "sym_headache_post_trauma", "categoryId": "HEAD_NEURO", "label_en": "Head blow followed by drowsiness or vomiting", "label_ur": "سر چوٹ کے بعد غنودگی یا الٹی", "isEmergencyTrigger": true },
+    { "id": "sym_neuro_stroke_fast", "categoryId": "HEAD_NEURO", "label_en": "Face droop, one-arm weakness, or slurred speech", "label_ur": "چہرہ ٹیڑھا، بازو کمزور یا زبان لڑکھڑانا", "isEmergencyTrigger": true },
+    { "id": "sym_neuro_seizure", "categoryId": "HEAD_NEURO", "label_en": "Seizures or shaking fits", "label_ur": "مرگی یا جھٹکوں کا دورہ", "isEmergencyTrigger": true },
+    { "id": "sym_neuro_unconscious", "categoryId": "HEAD_NEURO", "label_en": "Fainted or unresponsive", "label_ur": "بے ہوش ہو جانا", "isEmergencyTrigger": true },
+    { "id": "sym_neuro_mild_dizziness", "categoryId": "HEAD_NEURO", "label_en": "Mild dizziness when standing up", "label_ur": "اٹھتے وقت ہلکے چکر", "isEmergencyTrigger": false },
+    { "id": "sym_head_toothache_gum", "categoryId": "HEAD_NEURO", "label_en": "Toothache, sensitive tooth, or swollen gum", "label_ur": "دانت کا درد یا مسوڑھوں کی سوجن", "isEmergencyTrigger": false },
+
+    { "id": "sym_chest_crushing", "categoryId": "CHEST_HEART", "label_en": "Crushing chest pain or heavy tightness", "label_ur": "سینے میں شدید دباؤ یا جکڑن", "isEmergencyTrigger": true },
+    { "id": "sym_chest_exertion_radiate", "categoryId": "CHEST_HEART", "label_en": "Chest pain spreading to arm, jaw, or back", "label_ur": "سینے کا درد بازو یا جبڑے تک جانا", "isEmergencyTrigger": true },
+    { "id": "sym_chest_pleuritic", "categoryId": "CHEST_HEART", "label_en": "Sharp chest pain on deep breath", "label_ur": "گہری سانس پر سینے میں چبھن", "isEmergencyTrigger": false },
+    { "id": "sym_chest_palpitations", "categoryId": "CHEST_HEART", "label_en": "Racing or fluttering heartbeat", "label_ur": "دل کی دھڑکن تیز ہونا", "isEmergencyTrigger": false },
+    { "id": "sym_chest_wall_strain", "categoryId": "CHEST_HEART", "label_en": "Mild tender chest wall muscle ache", "label_ur": "سینے کے پٹھے میں ہلکا درد", "isEmergencyTrigger": false },
+
+    { "id": "sym_breathing_severe_unable", "categoryId": "BREATHING_AIRWAYS", "label_en": "Severe breathlessness / gasping / blue lips", "label_ur": "شدید سانس رکنا یا ہونٹ نیلے ہونا", "isEmergencyTrigger": true },
+    { "id": "sym_airway_choking", "categoryId": "BREATHING_AIRWAYS", "label_en": "Choking — food or object stuck in throat", "label_ur": "گلے میں کوئی چیز پھنس جانا", "isEmergencyTrigger": true },
+    { "id": "sym_breathing_asthma_wheeze", "categoryId": "BREATHING_AIRWAYS", "label_en": "Wheezing or asthma tightness", "label_ur": "سانس میں سیٹی یا دمے کا دباؤ", "isEmergencyTrigger": false },
+    { "id": "sym_cough_cold_mild", "categoryId": "BREATHING_AIRWAYS", "label_en": "Runny nose, sneezing & mild cough", "label_ur": "نزلہ، زکام اور ہلکی کھانسی", "isEmergencyTrigger": false },
+    { "id": "sym_cough_fever_chest", "categoryId": "BREATHING_AIRWAYS", "label_en": "High fever + deep phlegm cough", "label_ur": "تیز بخار اور گہری بلغم کھانسی", "isEmergencyTrigger": false },
+    { "id": "sym_cough_over_14d", "categoryId": "BREATHING_AIRWAYS", "label_en": "Cough lasting over 14 days", "label_ur": "14 دن سے زائد کھانسی", "isEmergencyTrigger": false },
+    { "id": "sym_sore_throat", "categoryId": "BREATHING_AIRWAYS", "label_en": "Sore throat or painful swallowing", "label_ur": "گلے میں خراش یا درد", "isEmergencyTrigger": false },
+
+    { "id": "sym_fever_mild_recent", "categoryId": "FEVER_INFECTION", "label_en": "Mild to moderate fever (< 48h)", "label_ur": "ہلکا بخار (48 گھنٹے سے کم)", "isEmergencyTrigger": false },
+    { "id": "sym_fever_dengue_pattern", "categoryId": "FEVER_INFECTION", "label_en": "High fever + severe bone, joint, or eye pain", "label_ur": "تیز بخار اور ہڈیوں/آنکھوں میں درد", "isEmergencyTrigger": false },
+    { "id": "sym_fever_prolonged_enteric", "categoryId": "FEVER_INFECTION", "label_en": "Fever > 3 days + chills or belly discomfort", "label_ur": "3 دن سے زائد بخار اور سردی/پیٹ خرابی", "isEmergencyTrigger": false },
+    { "id": "sym_fever_petechial_rash", "categoryId": "FEVER_INFECTION", "label_en": "Fever + purple spots or bleeding gums", "label_ur": "بخار کے ساتھ جامنی دھبے یا خون", "isEmergencyTrigger": true },
+    { "id": "sym_uti_burning", "categoryId": "FEVER_INFECTION", "label_en": "Burning or frequent urination", "label_ur": "پیشاب میں جلن یا بار بار آنا", "isEmergencyTrigger": false },
+    { "id": "sym_uti_flank_fever", "categoryId": "FEVER_INFECTION", "label_en": "Side kidney pain + high fever & chills", "label_ur": "کمر کے پہلو میں درد + تیز بخار", "isEmergencyTrigger": false },
+    { "id": "sym_rare_jaundice_yellow", "categoryId": "FEVER_INFECTION", "label_en": "Yellow eyes/skin, dark urine, or fatigue", "label_ur": "آنکھوں کی زردی، گہرا پیشاب (یرقان)", "isEmergencyTrigger": false },
+
+    { "id": "sym_abdo_sudden_severe_rigid", "categoryId": "STOMACH_GI", "label_en": "Sudden severe or board-hard abdomen", "label_ur": "پیٹ میں اچانک سخت شدید درد", "isEmergencyTrigger": true },
+    { "id": "sym_abdo_right_lower_pain", "categoryId": "STOMACH_GI", "label_en": "Lower right belly pain getting worse", "label_ur": "دائیں نچلے پیٹ میں بڑھتا درد", "isEmergencyTrigger": false },
+    { "id": "sym_rare_gallbladder_pain", "categoryId": "STOMACH_GI", "label_en": "Right upper belly pain after meals", "label_ur": "کھانے کے بعد دائیں اوپری پیٹ میں درد", "isEmergencyTrigger": false },
+    { "id": "sym_rare_kidney_stone", "categoryId": "STOMACH_GI", "label_en": "Sharp cramping flank-to-groin wave pain", "label_ur": "گردے سے نیچے اٹھتا شدید مروڑ والا درد", "isEmergencyTrigger": false },
+    { "id": "sym_abdo_epigastric_reflux", "categoryId": "STOMACH_GI", "label_en": "Upper stomach burning or acid reflux", "label_ur": "معدے میں جلن یا تیزابیت", "isEmergencyTrigger": false },
+    { "id": "sym_gi_diarrhea_mild", "categoryId": "STOMACH_GI", "label_en": "Watery diarrhea or mild cramps", "label_ur": "دست اور پیٹ میں مروڑ", "isEmergencyTrigger": false },
+    { "id": "sym_gi_constipation_piles", "categoryId": "STOMACH_GI", "label_en": "Constipation, hard stools, or painful bleeding piles", "label_ur": "قبض، سخت پاخانہ یا بواسیر کا درد/خون", "isEmergencyTrigger": false },
+    { "id": "sym_gi_vomits_everything", "categoryId": "STOMACH_GI", "label_en": "Vomits everything — cannot keep water down", "label_ur": "پانی بھی نہ ٹھہرنا اور مسلسل قے", "isEmergencyTrigger": true },
+    { "id": "sym_gi_severe_dehydration", "categoryId": "STOMACH_GI", "label_en": "Sunken eyes, dry mouth, or no urine > 6h", "label_ur": "دھنسی آنکھیں یا 6 گھنٹے سے پیشاب نہیں", "isEmergencyTrigger": true },
+    { "id": "sym_gi_blood_vomit_stool", "categoryId": "STOMACH_GI", "label_en": "Blood in vomit or black/bloody stool", "label_ur": "قے یا پاخانے میں خون", "isEmergencyTrigger": true },
+
+    { "id": "sym_bite_snake", "categoryId": "BITES_INJURIES_POISON", "label_en": "Snake bite (suspected or confirmed)", "label_ur": "سانپ کا کاٹنا", "isEmergencyTrigger": true },
+    { "id": "sym_bite_animal_dog", "categoryId": "BITES_INJURIES_POISON", "label_en": "Dog, cat, or animal bite / deep scratch", "label_ur": "کتے، بلی یا جانور کا کاٹنا", "isEmergencyTrigger": true },
+    { "id": "sym_injury_heavy_bleeding", "categoryId": "BITES_INJURIES_POISON", "label_en": "Heavy bleeding that won't stop", "label_ur": "شدید اور نہ رکنے والا خون", "isEmergencyTrigger": true },
+    { "id": "sym_burn_severe_chemical_elec", "categoryId": "BITES_INJURIES_POISON", "label_en": "Large, face, chemical, or electric burn", "label_ur": "زیادہ جلنا، چہرے، تیزاب یا کرنٹ", "isEmergencyTrigger": true },
+    { "id": "sym_poison_chemical_overdose", "categoryId": "BITES_INJURIES_POISON", "label_en": "Swallowed poison, spray, acid, or overdose", "label_ur": "زہر، اسپرے یا زائد گولیاں نگلنا", "isEmergencyTrigger": true },
+    { "id": "sym_drowning_electrocution", "categoryId": "BITES_INJURIES_POISON", "label_en": "Near-drowning or electrical shock", "label_ur": "ڈوبنا یا بجلی کا کرنٹ", "isEmergencyTrigger": true },
+    { "id": "sym_injury_minor_cut", "categoryId": "BITES_INJURIES_POISON", "label_en": "Small cut or skin scrape", "label_ur": "معمولی کٹ یا خراش", "isEmergencyTrigger": false },
+    { "id": "sym_burn_minor_thermal", "categoryId": "BITES_INJURIES_POISON", "label_en": "Small heat/steam burn (< palm size)", "label_ur": "معمولی گرم پانی یا بھاپ سے جلنا", "isEmergencyTrigger": false },
+    { "id": "sym_injury_suspected_fracture", "categoryId": "BITES_INJURIES_POISON", "label_en": "Deformed bone or cannot bear weight", "label_ur": "ہڈی ٹوٹنے کا شبہ", "isEmergencyTrigger": false },
+
+    { "id": "sym_allergy_anaphylaxis", "categoryId": "SKIN_ALLERGY", "label_en": "Swollen lips/tongue/throat or wheeze", "label_ur": "ہونٹ/زبان/گلا سوجنا یا سانس رکنا", "isEmergencyTrigger": true },
+    { "id": "sym_skin_hives_urticaria", "categoryId": "SKIN_ALLERGY", "label_en": "Itchy hives without throat swelling", "label_ur": "خارش والے دانے (سانس نارمل)", "isEmergencyTrigger": false },
+    { "id": "sym_skin_contact_rash", "categoryId": "SKIN_ALLERGY", "label_en": "Dry, red, itchy skin patch", "label_ur": "جلد پر ہلکی سرخی اور خارش", "isEmergencyTrigger": false },
+    { "id": "sym_skin_cellulitis", "categoryId": "SKIN_ALLERGY", "label_en": "Hot spreading red skin swelling or pus", "label_ur": "پھیلتی گرم سرخی یا پیپ", "isEmergencyTrigger": false },
+
+    { "id": "sym_eye_sudden_vision_chemical", "categoryId": "EYE_EAR", "label_en": "Sudden vision loss or chemical splash", "label_ur": "اچانک نظر جانا یا آنکھ میں کیمیکل", "isEmergencyTrigger": true },
+    { "id": "sym_rare_glaucoma_eye_halos", "categoryId": "EYE_EAR", "label_en": "Severe one-eye ache + rainbow halos + nausea", "label_ur": "ایک آنکھ میں شدید درد اور قوس قزح کے دائرے", "isEmergencyTrigger": true },
+    { "id": "sym_eye_red_sticky", "categoryId": "EYE_EAR", "label_en": "Red itchy or sticky eyes (vision okay)", "label_ur": "آنکھوں کی سرخی یا پانی آنا", "isEmergencyTrigger": false },
+    { "id": "sym_ear_pain_discharge", "categoryId": "EYE_EAR", "label_en": "Earache, muffled hearing, or fluid", "label_ur": "کان میں درد یا رطوبت", "isEmergencyTrigger": false },
+
+    { "id": "sym_heat_stroke", "categoryId": "MUSCULO_HEAT", "label_en": "Hot skin + confusion or fainting in heat", "label_ur": "لو میں بے ہوشی یا بہکی باتیں", "isEmergencyTrigger": true },
+    { "id": "sym_heat_exhaustion", "categoryId": "MUSCULO_HEAT", "label_en": "Heavy sweat, cramps & dizziness in heat", "label_ur": "گرمی سے شدید پسینہ اور چکر", "isEmergencyTrigger": false },
+    { "id": "sym_musc_sprain_strain", "categoryId": "MUSCULO_HEAT", "label_en": "Joint sprain or mild muscle/back soreness", "label_ur": "موچ یا کمر/پٹھے کا کھنچاؤ", "isEmergencyTrigger": false },
+    { "id": "sym_musc_housework_backache", "categoryId": "MUSCULO_HEAT", "label_en": "On-and-off lower back ache (standing, chores, lifting)", "label_ur": "کام کاج یا کھڑے رہنے سے بار بار کمر درد", "isEmergencyTrigger": false },
+    { "id": "sym_musc_neck_shoulder_tension", "categoryId": "MUSCULO_HEAT", "label_en": "Neck, shoulder blade, or upper back stiffness knots", "label_ur": "گردن، کندھوں یا اوپری کمر میں اکڑاؤ اور گرہیں", "isEmergencyTrigger": false },
+    { "id": "sym_musc_wrist_carpal", "categoryId": "MUSCULO_HEAT", "label_en": "Wrist, thumb, or hand ache & tingling (repetitive work)", "label_ur": "کلائی، انگوٹھے یا ہاتھ میں بار بار کام سے درد/سنسناہٹ", "isEmergencyTrigger": false },
+    { "id": "sym_musc_cold_joint_knee", "categoryId": "MUSCULO_HEAT", "label_en": "Cold-weather knee or joint stiffness & morning flare", "label_ur": "سردی یا موسم بدلنے پر گھٹنوں/جوڑوں میں جکڑن اور درد", "isEmergencyTrigger": false },
+    { "id": "sym_musc_sciatica_leg_pain", "categoryId": "MUSCULO_HEAT", "label_en": "Lower back ache shooting down one buttock/leg (urine normal)", "label_ur": "کمر سے ایک ٹانگ کی طرف جاتا کھنچاؤ والا درد (پیشاب نارمل)", "isEmergencyTrigger": false },
+    { "id": "sym_musc_back_nerve_weakness", "categoryId": "MUSCULO_HEAT", "label_en": "Back pain + leg numbness or urine trouble", "label_ur": "کمر درد + ٹانگ سن یا پیشاب مسئلہ", "isEmergencyTrigger": true },
+
+    { "id": "sym_chronic_sugar_crisis", "categoryId": "CHRONIC_METABOLIC", "label_en": "Sugar crisis (<54 drowsy OR >300 + vomit/breath)", "label_ur": "شوگر کا بحران (<54 غنودگی یا >300 قے)", "isEmergencyTrigger": true },
+    { "id": "sym_chronic_hypo_mild", "categoryId": "CHRONIC_METABOLIC", "label_en": "Shaking, sweat with sugar 54–70 (awake)", "label_ur": "کپکپی، پسینہ (شوگر 54-70 ہوش میں)", "isEmergencyTrigger": false },
+    { "id": "sym_chronic_bp_elevated", "categoryId": "CHRONIC_METABOLIC", "label_en": "High BP reading (>= 140/90) without pain", "label_ur": "زیادہ بی پی (بغیر سینے/سر کے خطرے)", "isEmergencyTrigger": false },
+    { "id": "sym_rare_severe_anemia", "categoryId": "CHRONIC_METABOLIC", "label_en": "Pale skin, extreme fatigue & dizzy on exertion", "label_ur": "شدید خون کی کمی، پیلا پن اور کمزوری", "isEmergencyTrigger": false },
+    { "id": "sym_rare_thyroid_endocrine", "categoryId": "CHRONIC_METABOLIC", "label_en": "Unexplained weight change, tremor, cold/heat rush", "label_ur": "وزن کی تبدیلی، کپکپی یا تھائیرائیڈ علامات", "isEmergencyTrigger": false },
+    { "id": "sym_rare_vitd_bone_fatigue", "categoryId": "CHRONIC_METABOLIC", "label_en": "Diffuse bone/shin ache & low-sunlight fatigue (Vit D/Calcium)", "label_ur": "ہڈیوں، پنڈلیوں میں ہلکا درد اور وٹامن ڈی کی کمی جیسی تھکاوٹ", "isEmergencyTrigger": false },
+    { "id": "sym_rare_gout_joint_flare", "categoryId": "MUSCULO_HEAT", "label_en": "Sudden hot swollen big toe or ankle flare (uric acid / gout)", "label_ur": "پیر کے انگوٹھے یا جوڑ میں اچانک گرم سوجن و درد (یورک ایسڈ)", "isEmergencyTrigger": false },
+
+    { "id": "sym_peds_unable_drink", "categoryId": "PEDIATRIC_OLDER_PREGNANCY", "label_en": "Infant/child unable to drink or lethargic", "label_ur": "بچہ دودھ/پانی نہ پی سکے یا سست ہو", "isEmergencyTrigger": true },
+    { "id": "sym_peds_croup_stridor", "categoryId": "PEDIATRIC_OLDER_PREGNANCY", "label_en": "Child barking cough + noisy breathing", "label_ur": "بچے کو بھونکنے جیسی کھانسی و سیٹی", "isEmergencyTrigger": true },
+    { "id": "sym_elderly_delirium", "categoryId": "PEDIATRIC_OLDER_PREGNANCY", "label_en": "Older adult sudden confusion or collapse", "label_ur": "بزرگ میں اچانک ذہنی الجھن", "isEmergencyTrigger": true },
+    { "id": "sym_elderly_fall_hip", "categoryId": "PEDIATRIC_OLDER_PREGNANCY", "label_en": "Senior fall with hip pain or cannot walk", "label_ur": "بزرگ کے گرنے کے بعد کولہے میں درد", "isEmergencyTrigger": false },
+
+    { "id": "sym_gyne_period_cramps", "categoryId": "WOMEN_GYNE_PREGNANCY", "label_en": "Period lower belly / back cramps (normal flow)", "label_ur": "ماہواری کے معمول کے درد یا کمر کھنچاؤ", "isEmergencyTrigger": false },
+    { "id": "sym_gyne_heavy_bleeding", "categoryId": "WOMEN_GYNE_PREGNANCY", "label_en": "Heavy bleeding (soaking pad/hr, dizziness, large clots)", "label_ur": "غیر معمولی تیز خون بہنا یا چکر آنا", "isEmergencyTrigger": true },
+    { "id": "sym_gyne_ectopic_warning", "categoryId": "WOMEN_GYNE_PREGNANCY", "label_en": "Missed period + sharp one-side pelvis pain / dizzy", "label_ur": "ماہواری رکی + ایک طرف تیز پیٹ درد + چکر", "isEmergencyTrigger": true },
+    { "id": "sym_maternal_danger", "categoryId": "WOMEN_GYNE_PREGNANCY", "label_en": "Pregnancy: severe head pain, blur, swelling, or bleed", "label_ur": "حمل: شدید سر درد، دھندلا پن یا خون آنا", "isEmergencyTrigger": true },
+    { "id": "sym_gyne_vaginal_discharge_itch", "categoryId": "WOMEN_GYNE_PREGNANCY", "label_en": "Unusual pelvic irritation or itching", "label_ur": "پیلوک جلن یا خارش", "isEmergencyTrigger": false },
+
+    { "id": "sym_postop_wound_redness", "categoryId": "SURGICAL_POSTOP_WOUNDS", "label_en": "Mild redness or soreness near surgery stitches", "label_ur": "ٹانکوں کے گرد ہلکی سرخی یا دکھن", "isEmergencyTrigger": false },
+    { "id": "sym_postop_high_fever_pus", "categoryId": "SURGICAL_POSTOP_WOUNDS", "label_en": "Post-op fever, foul pus, or stitches splitting", "label_ur": "آپریشن کے بعد تیز بخار، پیپ یا ٹانکے کھلنا", "isEmergencyTrigger": true },
+    { "id": "sym_postop_calf_swell_sob", "categoryId": "SURGICAL_POSTOP_WOUNDS", "label_en": "One calf hot/swollen or sudden breathlessness", "label_ur": "ایک پنڈلی میں سوجن یا اچانک سانس پھولنا", "isEmergencyTrigger": true },
+    { "id": "sym_rare_tb_chronic_warning", "categoryId": "SURGICAL_POSTOP_WOUNDS", "label_en": "Cough > 14d + night sweats + weight loss", "label_ur": "14 دن کھانسی، رات کا پسینہ اور وزن کم", "isEmergencyTrigger": false },
+    { "id": "sym_rare_panic_vs_cardiac", "categoryId": "SURGICAL_POSTOP_WOUNDS", "label_en": "Sudden panic wave, fast pulse, tingling fingers", "label_ur": "اچانک خوف، تیز دھڑکن، ہاتھ سن ہونا", "isEmergencyTrigger": false }
+  ],
+  "followUpQuestions": [
+    {
+      "id": "fq_thunderclap_neck",
+      "categories": ["HEAD_NEURO", "FEVER_INFECTION"],
+      "question_en": "Did the headache peak in seconds or is the neck stiff to bend?",
+      "question_ur": "کیا سر درد اچانک چند سیکنڈ میں بڑھا یا گردن اکڑی ہے؟",
+      "warningIdIfYes": "warn_stiff_neck",
+      "emergencyCategoryIfYes": "HEAD_SPINAL_TRAUMA"
+    },
+    {
+      "id": "fq_stroke_fast",
+      "categories": ["HEAD_NEURO", "CHRONIC_METABOLIC", "PEDIATRIC_OLDER_PREGNANCY"],
+      "question_en": "Is one side of the face drooping, one arm weak, or speech slurred?",
+      "question_ur": "کیا چہرہ ایک طرف جھکا، بازو کمزور یا زبان لڑکھڑا رہی ہے؟",
+      "warningIdIfYes": "warn_face_arm_speech",
+      "emergencyCategoryIfYes": "STROKE_FAST"
+    },
+    {
+      "id": "fq_breathing_indrawing",
+      "categories": ["BREATHING_AIRWAYS", "CHEST_HEART", "PEDIATRIC_OLDER_PREGNANCY", "SURGICAL_POSTOP_WOUNDS"],
+      "question_en": "Are ribs pulling in, lips bluish, or unable to finish a full sentence?",
+      "question_ur": "کیا پسلیاں اندر دھنس رہی ہیں یا پورا جملہ بولنا مشکل ہے؟",
+      "warningIdIfYes": "warn_chest_indrawing",
+      "emergencyCategoryIfYes": "BREATHING_DISTRESS"
+    },
+    {
+      "id": "fq_unable_drink_vomit",
+      "categories": ["STOMACH_GI", "FEVER_INFECTION", "PEDIATRIC_OLDER_PREGNANCY"],
+      "question_en": "Unable to keep any water down, vomiting everything, or no urine > 6h?",
+      "question_ur": "کیا پانی بھی نہیں ٹھہر رہا یا 6 گھنٹے سے پیشاب نہیں آیا؟",
+      "warningIdIfYes": "warn_unable_to_drink",
+      "emergencyCategoryIfYes": "PEDIATRIC_DANGER"
+    },
+    {
+      "id": "fq_allergy_swelling",
+      "categories": ["SKIN_ALLERGY", "BITES_INJURIES_POISON"],
+      "question_en": "Is there swelling of lips, tongue, or throat, or sudden wheezing?",
+      "question_ur": "کیا ہونٹ، زبان یا گلے میں سوجن یا سانس میں سیٹی ہے؟",
+      "warningIdIfYes": "warn_tongue_throat_swelling",
+      "emergencyCategoryIfYes": "ANAPHYLAXIS"
+    },
+    {
+      "id": "fq_bleeding_blood",
+      "categories": ["STOMACH_GI", "FEVER_INFECTION", "BITES_INJURIES_POISON", "WOMEN_GYNE_PREGNANCY"],
+      "question_en": "Uncontrolled bleeding, soaking 1+ pad/hour, blood in vomit/stool, or purple skin spots?",
+      "question_ur": "کیا نہ رکنے والا خون، تیز ماہواری یا قے/پاخانے میں خون ہے؟",
+      "warningIdIfYes": "warn_coughing_vomiting_blood",
+      "emergencyCategoryIfYes": "UNCONTROLLED_BLEEDING"
+    },
+    {
+      "id": "fq_ectopic_bleeding",
+      "categories": ["WOMEN_GYNE_PREGNANCY", "STOMACH_GI"],
+      "question_en": "Could pregnancy be possible (missed period) with sharp one-sided belly pain or faintness?",
+      "question_ur": "کیا حمل کے امکان کے ساتھ ایک طرف تیز پیٹ درد یا چکر ہیں؟",
+      "warningIdIfYes": "warn_ectopic_pregnancy",
+      "emergencyCategoryIfYes": "MATERNAL_EMERGENCY"
+    },
+    {
+      "id": "fq_postop_clot_infection",
+      "categories": ["SURGICAL_POSTOP_WOUNDS", "MUSCULO_HEAT", "CHEST_HEART"],
+      "question_en": "Had surgery recently and now have high fever/pus, OR one hot swollen calf with chest/breath pain?",
+      "question_ur": "کیا حالیہ سرجری کے بعد بخار/پیپ یا ایک ٹانگ میں سوجن اور سانس کی تکلیف ہے؟",
+      "warningIdIfYes": "warn_dvt_pe_clot",
+      "emergencyCategoryIfYes": "CHEST_PAIN"
+    },
+    {
+      "id": "fq_pregnancy_danger",
+      "categories": ["HEAD_NEURO", "STOMACH_GI", "FEVER_INFECTION", "PEDIATRIC_OLDER_PREGNANCY", "WOMEN_GYNE_PREGNANCY", "CHRONIC_METABOLIC"],
+      "requiresPregnant": true,
+      "question_en": "During pregnancy/postpartum: bleeding, blurred vision, or severe head/upper belly pain?",
+      "question_ur": "دورانِ حمل یا زچگی: کیا خون آنا، دھندلی نظر یا شدید سر/پیٹ درد ہے؟",
+      "warningIdIfYes": "warn_pregnancy_bleed_bp",
+      "emergencyCategoryIfYes": "MATERNAL_EMERGENCY"
+    }
+  ]
+}

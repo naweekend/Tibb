@@ -1,0 +1,184 @@
+[
+  {
+    "id": "RULE_CHEST_CARDIAC",
+    "emergencyCategory": "CHEST_PAIN",
+    "priority": 100,
+    "triggerSymptomIds": ["sym_chest_crushing", "sym_chest_exertion_radiate", "sym_postop_calf_swell_sob"],
+    "triggerWarningIds": ["warn_chest_radiate", "warn_cold_sweat", "warn_dvt_pe_clot"],
+    "severeCategoryFallback": ["CHEST_HEART"],
+    "reason_en": "Chest pain with pressure/radiation, or swollen calf with sudden breath pain (clot warning), needs immediate emergency care.",
+    "reason_ur": "سینے میں دباؤ یا ٹانگ سوجن کے ساتھ سانس کی تکلیف فوری ایمرجنسی کی علامت ہے۔",
+    "sourceCitation": "WHO Basic Emergency Care — Acute Chest Pain & VTE"
+  },
+  {
+    "id": "RULE_STROKE_FAST",
+    "emergencyCategory": "STROKE_FAST",
+    "priority": 100,
+    "triggerSymptomIds": ["sym_neuro_stroke_fast"],
+    "triggerWarningIds": ["warn_face_arm_speech", "warn_sudden_vision_loss"],
+    "reason_en": "Sudden facial droop, one-sided weakness, or slurred speech indicates possible acute stroke.",
+    "reason_ur": "چہرہ ٹیڑھا ہونا، ایک طرف کمزوری یا زبان لڑکھڑانا فالج کی ہنگامی علامت ہے۔",
+    "sourceCitation": "WHO ETAT — Acute Neurological Deficit"
+  },
+  {
+    "id": "RULE_AIRWAY_CHOKING",
+    "emergencyCategory": "CHOKING",
+    "priority": 100,
+    "triggerSymptomIds": ["sym_airway_choking"],
+    "triggerWarningIds": ["warn_cannot_cough_speak"],
+    "reason_en": "Airway obstruction / choking is an immediate life-threatening emergency.",
+    "reason_ur": "گلے میں رکاوٹ یا سانس رکنا فوری جان لیوا ہنگامی حالت ہے۔",
+    "sourceCitation": "WHO Basic Emergency Care — Foreign Body Airway Obstruction"
+  },
+  {
+    "id": "RULE_ANAPHYLAXIS",
+    "emergencyCategory": "ANAPHYLAXIS",
+    "priority": 98,
+    "triggerSymptomIds": ["sym_allergy_anaphylaxis"],
+    "triggerWarningIds": ["warn_tongue_throat_swelling", "warn_allergy_wheeze_dizzy"],
+    "reason_en": "Swelling of lips, tongue, or throat with wheeze or dizziness suggests severe anaphylaxis.",
+    "reason_ur": "ہونٹ، زبان یا گلے کی سوجن شدید الرجی (اینافلیکسس) کی علامت ہے۔",
+    "sourceCitation": "WHO Emergency Triage & NHS Anaphylaxis Guidance"
+  },
+  {
+    "id": "RULE_SNAKE_BITE",
+    "emergencyCategory": "SNAKE_ENVENOMATION",
+    "priority": 98,
+    "triggerSymptomIds": ["sym_bite_snake"],
+    "triggerWarningIds": ["warn_snake_bite"],
+    "reason_en": "Any snakebite requires urgent immobilization and immediate transport to a hospital with Anti-Snake Venom (ASV).",
+    "reason_ur": "سانپ کے کاٹنے پر متاثرہ حصہ ساکت رکھ کر فوری تریاق والے ہسپتال جائیں۔",
+    "sourceCitation": "WHO South Asia Snakebite Management Guidelines"
+  },
+  {
+    "id": "RULE_ANIMAL_BITE_RABIES",
+    "emergencyCategory": "ANIMAL_BITE_RABIES",
+    "priority": 88,
+    "triggerSymptomIds": ["sym_bite_animal_dog"],
+    "triggerWarningIds": ["warn_animal_bite_bleeding"],
+    "reason_en": "Animal bites carry rabies and tetanus risk — wash for 15 minutes and visit hospital emergency today.",
+    "reason_ur": "جانور کے کاٹنے میں ریبیز کا خطرہ ہے — 15 منٹ دھو کر آج ہی ہسپتال جائیں۔",
+    "sourceCitation": "WHO Rabies Post-Exposure Prophylaxis"
+  },
+  {
+    "id": "RULE_POISONING",
+    "emergencyCategory": "POISONING_OVERDOSE",
+    "priority": 97,
+    "triggerSymptomIds": ["sym_poison_chemical_overdose"],
+    "triggerWarningIds": ["warn_swallowed_poison_chemical"],
+    "reason_en": "Suspected poisoning, pesticide ingestion, or medication overdose requires immediate emergency care.",
+    "reason_ur": "زہر، کیمیکل یا دوا کی زائد مقدار فوری ہسپتال ایمرجنسی کی حالت ہے۔",
+    "sourceCitation": "WHO Basic Emergency Care — Acute Poisoning"
+  },
+  {
+    "id": "RULE_BREATHING_DISTRESS",
+    "emergencyCategory": "BREATHING_DISTRESS",
+    "priority": 96,
+    "triggerSymptomIds": ["sym_breathing_severe_unable", "sym_peds_croup_stridor"],
+    "triggerWarningIds": ["warn_blue_lips", "warn_chest_indrawing", "warn_unable_speak_sentences"],
+    "severeCategoryFallback": ["BREATHING_AIRWAYS"],
+    "reason_en": "Severe shortness of breath, blue lips, chest indrawing, or stridor indicates acute respiratory distress.",
+    "reason_ur": "سانس لینے میں شدید مشکل، ہونٹ نیلے پڑنا یا پسلی چلنا فوری ہنگامی حالت ہے۔",
+    "sourceCitation": "WHO IMCI & ETAT Respiratory Distress"
+  },
+  {
+    "id": "RULE_SEIZURES",
+    "emergencyCategory": "SEIZURE_CONVULSIONS",
+    "priority": 95,
+    "triggerSymptomIds": ["sym_neuro_seizure"],
+    "triggerWarningIds": ["warn_seizure_active"],
+    "reason_en": "Convulsions or fits require immediate side-recovery protection and emergency hospital evaluation.",
+    "reason_ur": "دورے یا جھٹکے پڑنے پر کروٹ پر لٹا کر فوری ہسپتال لے جانا ضروری ہے۔",
+    "sourceCitation": "WHO mhGAP & IMCI Seizure Care"
+  },
+  {
+    "id": "RULE_UNCONSCIOUS",
+    "emergencyCategory": "UNCONSCIOUS_FAINTING",
+    "priority": 95,
+    "triggerSymptomIds": ["sym_neuro_unconscious", "sym_elderly_delirium"],
+    "triggerWarningIds": ["warn_fainted_unresponsive", "warn_new_confusion_delirium"],
+    "reason_en": "Unresponsiveness, fainting with slow recovery, or sudden confusion requires immediate emergency care.",
+    "reason_ur": "بے ہوشی یا اچانک شدید غنودگی فوری ایمرجنسی معائنے کی متقاضی ہے۔",
+    "sourceCitation": "WHO Basic Emergency Care — Altered Mental Status"
+  },
+  {
+    "id": "RULE_UNCONTROLLED_BLEEDING",
+    "emergencyCategory": "UNCONTROLLED_BLEEDING",
+    "priority": 95,
+    "triggerSymptomIds": ["sym_injury_heavy_bleeding", "sym_gi_blood_vomit_stool", "sym_gyne_heavy_bleeding"],
+    "triggerWarningIds": ["warn_bleeding_wont_stop", "warn_coughing_vomiting_blood", "warn_heavy_bleed_pad_hour"],
+    "reason_en": "Heavy active bleeding (wound, GI, or soaking 1+ pad/hour) indicates hemorrhage risk requiring urgent stabilization.",
+    "reason_ur": "شدید خون بہنا یا قے/پاخانے/ماہواری میں تیز خون فوری ہسپتال منتقلی کی علامت ہے۔",
+    "sourceCitation": "WHO Basic Emergency Care — Hemorrhage Control"
+  },
+  {
+    "id": "RULE_HEAD_SPINAL_TRAUMA",
+    "emergencyCategory": "HEAD_SPINAL_TRAUMA",
+    "priority": 94,
+    "triggerSymptomIds": ["sym_headache_post_trauma", "sym_musc_back_nerve_weakness", "sym_head_thunderclap", "sym_head_fever_stiff_neck", "sym_fever_petechial_rash"],
+    "triggerWarningIds": ["warn_stiff_neck", "warn_non_blanching_rash", "warn_thunderclap_onset", "warn_loss_of_bowel_bladder", "warn_post_trauma_vomit"],
+    "reason_en": "Thunderclap headache, fever with stiff neck or non-blanching rash, head trauma, or spinal nerve loss requires urgent emergency care.",
+    "reason_ur": "اچانک شدید سر درد، گردن اکڑاؤ یا نہ مٹنے والے دھبے یا سر/کمر کی چوٹ فوری ایمرجنسی ہے۔",
+    "sourceCitation": "NHS & WHO Neurological / Meningitis Red Flags"
+  },
+  {
+    "id": "RULE_SEVERE_BURN",
+    "emergencyCategory": "SEVERE_BURN",
+    "priority": 92,
+    "triggerSymptomIds": ["sym_burn_severe_chemical_elec"],
+    "triggerWarningIds": ["warn_burn_large_face_elec"],
+    "reason_en": "Major, facial, electrical, or chemical burns require 20-minute cooling and emergency burn care.",
+    "reason_ur": "بڑے حصے، چہرے، بجلی یا کیمیکل سے جلنے پر فوری ہسپتال علاج درکار ہے۔",
+    "sourceCitation": "WHO Primary Care Burn Emergency"
+  },
+  {
+    "id": "RULE_DROWNING_ELECTRIC",
+    "emergencyCategory": "DROWNING_ELECTROCUTION",
+    "priority": 96,
+    "triggerSymptomIds": ["sym_drowning_electrocution"],
+    "triggerWarningIds": ["warn_electric_or_drowning"],
+    "reason_en": "Electrocution or near-drowning requires immediate breathing/cardiac rescue and emergency hospital care.",
+    "reason_ur": "کرنٹ لگنے یا ڈوبنے کی صورت میں فوری سی پی آر/سانس بحالی اور ایمرجنسی ہسپتال لازمی ہے۔",
+    "sourceCitation": "WHO Basic Emergency Care — Resuscitation"
+  },
+  {
+    "id": "RULE_MATERNAL_DANGER",
+    "emergencyCategory": "MATERNAL_EMERGENCY",
+    "priority": 95,
+    "triggerSymptomIds": ["sym_maternal_danger", "sym_gyne_ectopic_warning"],
+    "triggerWarningIds": ["warn_pregnancy_bleed_bp", "warn_ectopic_pregnancy"],
+    "reason_en": "Pregnancy danger signs OR missed period with one-sided pelvic pain/dizziness (ectopic risk) requires immediate obstetric emergency care.",
+    "reason_ur": "حمل کی خطرے کی علامات یا ایک طرف تیز پیٹ درد فوری زچگی ایمرجنسی کی متقاضی ہے۔",
+    "sourceCitation": "WHO Maternal Emergency & Ectopic Triage"
+  },
+  {
+    "id": "RULE_PEDIATRIC_DANGER",
+    "emergencyCategory": "PEDIATRIC_DANGER",
+    "priority": 93,
+    "triggerSymptomIds": ["sym_peds_unable_drink", "sym_gi_vomits_everything"],
+    "triggerWarningIds": ["warn_unable_to_drink", "warn_vomits_everything"],
+    "reason_en": "Inability to drink/breastfeed or vomiting everything is a WHO IMCI general danger sign.",
+    "reason_ur": "پانی یا دودھ نہ پی سکنا یا ہر چیز کی قے بچوں میں فوری خطرے کی علامت ہے۔",
+    "sourceCitation": "WHO IMCI Chart Booklet"
+  },
+  {
+    "id": "RULE_SEVERE_DEHYDRATION_HEATSTROKE",
+    "emergencyCategory": "SEVERE_DEHYDRATION_SHOCK",
+    "priority": 92,
+    "triggerSymptomIds": ["sym_gi_severe_dehydration", "sym_heat_stroke", "sym_chronic_sugar_crisis", "sym_postop_high_fever_pus"],
+    "triggerWarningIds": ["warn_sunken_eyes_no_urine", "warn_hot_dry_confused", "warn_cold_clammy_shock", "warn_postop_sepsis", "warn_dka_fruity_breath"],
+    "reason_en": "Severe dehydration, heatstroke, diabetic crisis (DKA), or post-op sepsis requires immediate hospital stabilization.",
+    "reason_ur": "پانی کی شدید کمی، ہیٹ اسٹروک، شوگر بحران یا آپریشن کے بعد انفیکشن فوری ایمرجنسی مانگتا ہے۔",
+    "sourceCitation": "WHO ETAT, Sepsis & Heat-Health Guidance"
+  },
+  {
+    "id": "RULE_ACUTE_ABDOMINAL",
+    "emergencyCategory": "ACUTE_ABDOMINAL_EMERGENCY",
+    "priority": 90,
+    "triggerSymptomIds": ["sym_abdo_sudden_severe_rigid", "sym_eye_sudden_vision_chemical", "sym_rare_glaucoma_eye_halos"],
+    "triggerWarningIds": ["warn_rigid_board_abdomen"],
+    "reason_en": "Sudden rigid abdominal pain, vision loss, or severe one-eye ache with halos requires same-hour emergency hospital care.",
+    "reason_ur": "پیٹ میں سخت درد، اچانک بینائی جانا یا آنکھ کا شدید درد فوری ہنگامی معائنے کا متقاضی ہے۔",
+    "sourceCitation": "NHS & WHO Acute Emergency Criteria"
+  }
+]

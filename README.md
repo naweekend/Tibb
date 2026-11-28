@@ -118,7 +118,7 @@ The debug APK is generated at `android/app/build/outputs/apk/debug/app-debug.apk
 ### Judge Android APK Install Note
 - Android 8.0+: Download `Tibb.apk` -> tap to install -> allow **"Install unknown apps"** when prompted. Google Play Protect may show a standard unverified-publisher notice because the APK is distributed directly outside the Play Store; tap **Install anyway**. Once installed, turn on **Airplane Mode** to test 100% offline operation.
 
-## Team Tibb
+## Team Tibb Members
 1. M. Hamza Zia (Team Lead)
 2. Muhammad Ali Raza (UI/UX Lead)
 3. Nawazish Ali (UI/UX Co-Lead)

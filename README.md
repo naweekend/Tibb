@@ -6,14 +6,6 @@
 
 # Tibb (طب) — Offline Clinical Triage, First-Aid & Daily Health Companion
 
-> **Capital Youth Expo · Hackathon (Innovation Sprint) · Competition Code: `04-HK` · Track 2: Healthcare**
-
-- **Live Web PWA Demo:** `<!-- TODO: Paste your Netlify / Vercel / GitHub Pages URL here -->`
-- **Android APK Download (`Tibb.apk`):** `<!-- TODO: Paste your GitHub Releases / Google Drive direct download URL here -->`
-- **2-Minute Video Walkthrough:** `<!-- TODO: Paste your YouTube / Loom / Google Drive video URL here -->`
-
----
-
 ## Download Tibb Android App
 
 <p align="center">

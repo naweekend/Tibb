@@ -14,7 +14,15 @@
 
 ---
 
-## 👥 Team Tibb Members
+## Download Tibb
+
+<p align="center">
+  <a href="https://shorturl.at/oI4J5">
+    <img src="https://img.shields.io/badge/Download%20for-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android" />
+  </a>
+</p>
+
+## Team Tibb Members
 
 <table>
   <tr>

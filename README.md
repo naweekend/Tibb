@@ -14,6 +14,51 @@
 
 ---
 
+## 👥 Team Tibb Members
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Hamza-Ziaa">
+        <img src="https://github.com/Hamza-Ziaa.png" width="110" alt="M. Hamza Zia" />
+        <br />
+        <b>M. Hamza Zia</b>
+      </a>
+      <br />
+      <sub>Team Lead</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/muhammedaliraza61-cmd">
+        <img src="https://github.com/muhammedaliraza61-cmd.png" width="110" alt="Muhammad Ali Raza" />
+        <br />
+        <b>Muhammad Ali Raza</b>
+      </a>
+      <br />
+      <sub>UI/UX Lead</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/nawazishali-cs">
+        <img src="https://github.com/nawazishali-cs.png" width="110" alt="Nawazish Ali" />
+        <br />
+        <b>Nawazish Ali</b>
+      </a>
+      <br />
+      <sub>UI/UX Co-Lead</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/naweekend">
+        <img src="https://github.com/naweekend.png" width="110" alt="Ch Muhammad Nabeel Sadiq" />
+        <br />
+        <b>Ch Muhammad Nabeel Sadiq</b>
+      </a>
+      <br />
+      <sub>Technical Lead</sub>
+    </td>
+  </tr>
+</table>
+
 ## 1. Problem Statement & Solution
 
 Millions of households across rural and peri-urban Pakistan lack reliable mobile data during medical emergencies, while Basic Health Units (BHUs) and Lady Health Workers (LHWs) need fast, standardized screening without cloud latency or privacy leaks.
@@ -117,10 +162,3 @@ The debug APK is generated at `android/app/build/outputs/apk/debug/app-debug.apk
 
 ### Judge Android APK Install Note
 - Android 8.0+: Download `Tibb.apk` -> tap to install -> allow **"Install unknown apps"** when prompted. Google Play Protect may show a standard unverified-publisher notice because the APK is distributed directly outside the Play Store; tap **Install anyway**. Once installed, turn on **Airplane Mode** to test 100% offline operation.
-
-## Team Tibb Members
-
-1. M. Hamza Zia (Team Lead)
-2. Muhammad Ali Raza (UI/UX Lead)
-3. Nawazish Ali (UI/UX Co-Lead)
-4. Ch Muhammad Nabeel Sadiq (Technical Lead)

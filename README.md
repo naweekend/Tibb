@@ -192,10 +192,10 @@ All runtime libraries are open source. Latin fonts (Fraunces, Plus Jakarta Sans,
 <table>
   <tr>
     <td align="center" width="180">
-      <a href="https://github.com/Hamza-Ziaa"><img src="https://github.com/Hamza-Ziaa.png?size=100" width="80" alt="Hamza-Ziaa" /></a><br />
-      <a href="https://github.com/Hamza-Ziaa"><b>Hamza</b></a><br />
-      <sub>@Hamza-Ziaa</sub><br />
-      <sub><b>Team Lead</b></sub>
+      <a href="https://github.com/naweekend"><img src="https://github.com/naweekend.png?size=100" width="80" alt="naweekend" /></a><br />
+      <a href="https://github.com/naweekend"><b>naweekend</b></a><br />
+      <sub>@naweekend</sub><br />
+      <sub><b>Technical Lead</b></sub>
     </td>
     <td align="center" width="180">
       <a href="https://github.com/muhammedaliraza61-cmd"><img src="https://github.com/muhammedaliraza61-cmd.png?size=100" width="80" alt="muhammedaliraza61-cmd" /></a><br />
@@ -210,10 +210,10 @@ All runtime libraries are open source. Latin fonts (Fraunces, Plus Jakarta Sans,
       <sub><b>UI/UX Co-Lead</b></sub>
     </td>
     <td align="center" width="180">
-      <a href="https://github.com/naweekend"><img src="https://github.com/naweekend.png?size=100" width="80" alt="naweekend" /></a><br />
-      <a href="https://github.com/naweekend"><b>naweekend</b></a><br />
-      <sub>@naweekend</sub><br />
-      <sub><b>Technical Lead</b></sub>
+      <a href="https://github.com/Hamza-Ziaa"><img src="https://github.com/Hamza-Ziaa.png?size=100" width="80" alt="Hamza-Ziaa" /></a><br />
+      <a href="https://github.com/Hamza-Ziaa"><b>Hamza</b></a><br />
+      <sub>@Hamza-Ziaa</sub><br />
+      <sub><b>Team Lead</b></sub>
     </td>
   </tr>
 </table>

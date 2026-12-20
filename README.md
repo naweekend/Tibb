@@ -21,51 +21,6 @@
 
 > **Medical disclaimer.** Tibb is an educational screening and first-aid guidance aid. It does **not** diagnose, prescribe or replace a licensed clinician. In an emergency call **Rescue 1122** (or 115) or go to the nearest hospital.
 
-## Team Tibb Members
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Hamza-Ziaa">
-        <img src="https://github.com/Hamza-Ziaa.png" width="110" alt="M. Hamza Zia" />
-        <br />
-        <b>M. Hamza Zia</b>
-      </a>
-      <br />
-      <sub>Team Lead</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/muhammedaliraza61-cmd">
-        <img src="https://github.com/muhammedaliraza61-cmd.png" width="110" alt="Muhammad Ali Raza" />
-        <br />
-        <b>Muhammad Ali Raza</b>
-      </a>
-      <br />
-      <sub>UI/UX Lead</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/nawazishali-cs">
-        <img src="https://github.com/nawazishali-cs.png" width="110" alt="Nawazish Ali" />
-        <br />
-        <b>Nawazish Ali</b>
-      </a>
-      <br />
-      <sub>UI/UX Co-Lead</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/naweekend">
-        <img src="https://github.com/naweekend.png" width="110" alt="Ch Muhammad Nabeel Sadiq" />
-        <br />
-        <b>Ch Muhammad Nabeel Sadiq</b>
-      </a>
-      <br />
-      <sub>Technical Lead</sub>
-    </td>
-  </tr>
-</table>
-
 ---
 
 ## What Tibb does, in plain words

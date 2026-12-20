@@ -48,7 +48,6 @@ import {
   encryptPayloadForSession,
   ensureQuickLocalSession,
   listDecryptedForSession,
-  queueAnonymousTelemetry,
   tibbDb,
 } from './db/encryptedVault';
 import { playClinicalChime, unlockOfflineAudio } from './engine/audioFeedback';
@@ -58,7 +57,6 @@ import {
   PatientProfile,
   TriageEvaluationResult,
   evaluateCareEpisode,
-  getAgeBracket,
 } from './engine/triageEngine';
 import {
   CuisinePreference,
@@ -70,6 +68,7 @@ import {
   normalizePersonProfile,
 } from './types/clinical';
 import { formatTime12h, getLocalDateKey } from './utils/healthMath';
+import { cancelAlarmNotifications, cancelAllTibbNotifications } from './utils/reminderNotifications';
 
 const AndroidKitView = lazy(() => import('./components/AndroidKitView').then((m) => ({ default: m.AndroidKitView })));
 
@@ -92,7 +91,7 @@ class AppErrorBoundary extends Component<{ children: ReactNode }, { hasError: bo
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen bg-[var(--bg)] text-[var(--ink)] flex items-center justify-center p-6">
+        <div className="min-h-dvh bg-[var(--bg)] text-[var(--ink)] flex items-center justify-center px-6 pt-[calc(1.5rem+var(--sat))] pb-[calc(1.5rem+var(--sab))]">
           <div className="max-w-md glass-panel rounded-3xl p-8 space-y-4">
             <h1 className="font-display text-xl font-semibold">Recoverable Interface Error</h1>
             <p className="text-sm text-[var(--muted)]">
@@ -124,6 +123,27 @@ export default function App() {
   const [locale, setLocale] = useState<AppLocale>('en');
   const [workspace, setWorkspace] = useState<'GHARANA' | 'BHU'>('GHARANA');
   const [activeTab, setActiveTab] = useState<ActiveTab>('HOME');
+  // Android back button / browser back: step back through the tabs the user visited instead of
+  // closing the app. At the first Home entry the OS back action exits as normal.
+  const tabFromPopRef = useRef(false);
+  useEffect(() => {
+    window.history.replaceState({ tibbTab: 'HOME' }, '');
+    const onPop = (event: PopStateEvent) => {
+      const tab = (event.state as { tibbTab?: ActiveTab } | null)?.tibbTab ?? 'HOME';
+      tabFromPopRef.current = true;
+      setActiveTab(tab);
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+  useEffect(() => {
+    if (tabFromPopRef.current) {
+      tabFromPopRef.current = false;
+      return;
+    }
+    const current = (window.history.state as { tibbTab?: ActiveTab } | null)?.tibbTab;
+    if (current !== activeTab) window.history.pushState({ tibbTab: activeTab }, '');
+  }, [activeTab]);
   const [alarmsSubMode, setAlarmsSubMode] = useState<'REMINDERS' | 'LABS'>('REMINDERS');
   const [controlsOpen, setControlsOpen] = useState(false);
   const [confirmWipeInMenu, setConfirmWipeInMenu] = useState(false);
@@ -183,6 +203,7 @@ export default function App() {
   };
 
   const handleWipeAllVaultData = async () => {
+    await cancelAllTibbNotifications();
     await tibbDb.transaction(
       'rw',
       tibbDb.accounts,
@@ -212,6 +233,7 @@ export default function App() {
 
   const handleDeletePerson = async (personId: string) => {
     if (!session) return;
+    for (const alarm of alarms.filter((a) => a.patientId === personId)) await cancelAlarmNotifications(alarm);
     await deletePersonAndVaultData(session, personId);
     const remaining = profiles.filter((p) => p.id !== personId);
     setProfiles(remaining);
@@ -497,19 +519,6 @@ export default function App() {
     await encryptPayloadForSession(session, episodeId, 'EPISODE', stored);
     setEpisodes((prev) => [stored, ...prev]);
 
-    if (telemetryConsent) {
-      await queueAnonymousTelemetry({
-        districtCode: input.district ?? 'UNSPECIFIED',
-        mode: workspace,
-        ageBracket: getAgeBracket(input.patient.ageMonths),
-        triageTier: result.tier,
-        symptomCategory: result.symptomCategory,
-        amrBlockTriggered: false,
-        referralGenerated: result.tier !== 'GREEN',
-        referralToken: result.referralSlip.referralToken,
-      });
-    }
-
     setCompletedTriage({ input, result, episodeId });
     setActiveTab('CHECKUP');
   };
@@ -681,7 +690,7 @@ export default function App() {
 
   if (booting) {
     return (
-      <div className="min-h-screen bg-[var(--bg)] text-[var(--ink)] pt-8">
+      <div className="min-h-dvh bg-[var(--bg)] text-[var(--ink)] pt-[calc(2rem+var(--sat))]">
         <DashboardSkeleton />
       </div>
     );
@@ -777,13 +786,12 @@ export default function App() {
     <AppErrorBoundary>
       <div
         dir={isUrdu ? 'rtl' : 'ltr'}
-        className="min-h-screen bg-transparent text-[var(--ink)] lg:pb-8 relative overflow-x-hidden transition-colors duration-300"
-        style={{ paddingBottom: 'calc(5rem + env(safe-area-inset-bottom))' }}
+        className="min-h-dvh bg-transparent text-[var(--ink)] pb-[calc(5rem+var(--sab))] lg:pb-8 pl-[var(--sal)] pr-[var(--sar)] relative overflow-x-hidden transition-colors duration-300"
       >
         <OfflineIndicator isUrdu={isUrdu} />
 
         {/* Single Clean Unified Top Bar — Zero Header Crowding */}
-        <header className="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--bg)]/88 backdrop-blur-md no-print" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
+        <header className="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--bg)]/88 backdrop-blur-md no-print pt-[var(--sat)]">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
             {/* Zone 1: Clean Brand Lockup */}
             <button
@@ -846,7 +854,7 @@ export default function App() {
           </div>
 
           {controlsOpen && (
-            <div className="border-t border-[var(--border)] bg-[var(--surface)] shadow-xl animate-dropdown-enter max-h-[calc(100vh-4.25rem)] overflow-y-auto overscroll-contain pb-20 sm:pb-6">
+            <div className="border-t border-[var(--border)] bg-[var(--surface)] shadow-xl animate-dropdown-enter max-h-[calc(100dvh-4.25rem-var(--sat))] overflow-y-auto overscroll-contain pb-[calc(5rem+var(--sab))] sm:pb-6">
               <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 grid grid-cols-1 md:grid-cols-3 gap-5 text-xs">
                 {/* Language & Theme */}
                 <div className="space-y-2">
@@ -1260,8 +1268,7 @@ export default function App() {
         {/* Mobile Bottom Thumb Navigation (<= 5 Items per Master Guide V2) */}
         <nav
           aria-label="Mobile navigation"
-          className="lg:hidden fixed bottom-0 left-0 right-0 z-40 border-t border-[var(--border)] bg-[var(--bg)]/95 backdrop-blur-md grid grid-cols-5 items-center px-1 no-print"
-          style={{ paddingBottom: 'env(safe-area-inset-bottom)', minHeight: 'calc(4rem + env(safe-area-inset-bottom))' }}
+          className="lg:hidden fixed bottom-0 left-0 right-0 z-40 h-[calc(4rem+var(--sab))] pb-[var(--sab)] pl-[var(--sal)] pr-[var(--sar)] border-t border-[var(--border)] bg-[var(--bg)]/95 backdrop-blur-md grid grid-cols-5 items-center px-1 no-print"
         >
           {topNavItems.slice(0, 5).map((item) => {
             const Icon = item.icon;
@@ -1271,7 +1278,8 @@ export default function App() {
                 key={item.id}
                 type="button"
                 onClick={() => setActiveTab(item.id)}
-                className={`min-h-[48px] flex flex-col items-center justify-center gap-0.5 text-[10px] font-medium ${
+                aria-current={active ? 'page' : undefined}
+                className={`min-h-[48px] flex flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${
                   active ? 'text-[var(--accent)] font-semibold' : 'text-[var(--muted)]'
                 }`}
               >
@@ -1303,7 +1311,7 @@ export default function App() {
             role="dialog"
             aria-modal="true"
             aria-label={isUrdu ? 'فوری ہنگامی مدد' : 'Emergency Support'}
-            className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center p-4 no-print"
+            className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center px-4 pt-[calc(1rem+var(--sat))] pb-[calc(1rem+var(--sab))] no-print"
           >
             <div className="w-full max-w-lg max-h-[90vh] overflow-y-auto overscroll-contain rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-5 sm:p-6 space-y-4 shadow-2xl animate-modal-enter">
               <div className="flex items-start justify-between gap-3">

@@ -1,61 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" fill="none">
-  <rect width="1100" height="440" rx="24" fill="#F7F5FC" stroke="#EAE4F5" stroke-width="2"/>
-  <text x="40" y="44" fill="#22143A" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="600">Tibb (طب) — 100% Offline Deterministic Architecture</text>
-  <text x="40" y="66" fill="#6A5D85" font-family="Plus Jakarta Sans, Segoe UI, sans-serif" font-size="13">Zero external AI SDKs · Zero telemetry · Runs identically in PWA &amp; Android Capacitor APK</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Tibb architecture: everything runs on the device</title>
+  <desc id="d">The client UI sends every request to an emergency red-flag gate that always runs first. Non-emergency input continues to the condition and safety engine, which produces a triage result and referral. Emergencies trigger Rescue 1122, first-aid pacers and the offline hospital locator. The UI reads and writes an encrypted on-device vault.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4A2B7A"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <style>
+    .h{font:700 14px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif}
+    .b{font:500 12px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif}
+    .t{font:600 22px Fraunces,Georgia,serif}
+    .s{font:500 13px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif}
+    .l{font:600 12px 'Plus Jakarta Sans','Segoe UI',Arial,sans-serif}
+  </style>
+  <rect width="1100" height="560" rx="24" fill="#F7F5FC" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="40" y="46" class="t" fill="#22143A">Tibb architecture: 100% on-device, deterministic</text>
+  <text x="40" y="70" class="s" fill="#6A5D85">No external AI, no telemetry, no network calls. Identical in the PWA and the Android (Capacitor) app.</text>
 
-  <!-- Node 1: User Device -->
-  <rect x="40" y="100" width="220" height="120" rx="18" fill="#2C194D"/>
-  <text x="60" y="135" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">1. Client UI (React 19)</text>
-  <text x="60" y="158" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• EN / اردو / Roman Urdu</text>
-  <text x="60" y="177" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 110 BPM CPR &amp; Breath Pacers</text>
-  <text x="60" y="196" fill="#D4C6F4" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Daily Check-In &amp; Vitals</text>
+  <!-- device boundary -->
+  <rect x="24" y="90" width="1052" height="400" rx="20" stroke="#8C71C7" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="44" y="112" class="l" fill="#6D48C7">ON-DEVICE BOUNDARY</text>
 
-  <!-- Arrow 1 -> 2 -->
-  <path d="M265 160 L320 160" stroke="#4A2B7A" stroke-width="3" stroke-linecap="round"/>
-  <polygon points="320,154 332,160 320,166" fill="#4A2B7A"/>
+  <!-- Row 1 -->
+  <rect x="44" y="130" width="220" height="116" rx="16" fill="#2C194D"/>
+  <text x="62" y="162" class="h" fill="#FFFFFF">1. Client UI (React 19)</text>
+  <text x="62" y="185" class="b" fill="#D4C6F4">English / Urdu / Roman Urdu</text>
+  <text x="62" y="204" class="b" fill="#D4C6F4">Wizard, vitals, daily care</text>
+  <text x="62" y="223" class="b" fill="#D4C6F4">Safe-area aware mobile layout</text>
 
-  <!-- Node 2: Emergency Gate -->
-  <rect x="336" y="100" width="240" height="120" rx="18" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
-  <text x="356" y="135" fill="#991B1B" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">2. Emergency Red-Flag Gate</text>
-  <text x="356" y="158" fill="#7F1D1D" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Always runs FIRST (&lt;1 ms)</text>
-  <text x="356" y="177" fill="#7F1D1D" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 18 WHO IMCI / ETAT Rules</text>
-  <text x="356" y="196" fill="#7F1D1D" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Instant 1122 SOS + First Aid</text>
+  <rect x="332" y="130" width="250" height="116" rx="16" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="350" y="162" class="h" fill="#991B1B">2. Emergency red-flag gate</text>
+  <text x="350" y="185" class="b" fill="#7F1D1D">Always runs first (under 1 ms)</text>
+  <text x="350" y="204" class="b" fill="#7F1D1D">18 WHO IMCI / ETAT rules</text>
+  <text x="350" y="223" class="b" fill="#7F1D1D">Vitals thresholds by age</text>
 
-  <!-- Arrow 2 -> 3 -->
-  <path d="M580 160 L635 160" stroke="#4A2B7A" stroke-width="3" stroke-linecap="round"/>
-  <polygon points="635,154 647,160 635,166" fill="#4A2B7A"/>
+  <rect x="650" y="130" width="402" height="116" rx="16" fill="#FFFFFF" stroke="#4A2B7A" stroke-width="2"/>
+  <text x="668" y="162" class="h" fill="#22143A">3. Condition and safety engine</text>
+  <text x="668" y="185" class="b" fill="#6A5D85">70 conditions, age / pregnancy / post-op context</text>
+  <text x="668" y="204" class="b" fill="#6A5D85">DRAP blocklist: antibiotics, brands, dosages</text>
+  <text x="668" y="223" class="b" fill="#6A5D85">Non-diagnostic verifier, infant honey guard</text>
 
-  <!-- Node 3: Condition & DRAP Engine -->
-  <rect x="652" y="100" width="408" height="120" rx="18" fill="#FFFFFF" stroke="#4A2B7A" stroke-width="2"/>
-  <text x="672" y="135" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">3. Offline Condition &amp; Safety Engine</text>
-  <text x="672" y="158" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 70 Curated Conditions + Age/Pregnancy/Post-Op Context</text>
-  <text x="672" y="177" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• DRAP Blocklist (Blocks Antibiotics, Brands &amp; Dosages)</text>
-  <text x="672" y="196" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Non-Diagnostic Verifier &amp; Infant Honey Guard</text>
+  <!-- Row 1 arrows -->
+  <path d="M264 188 H328" stroke="#4A2B7A" stroke-width="3" marker-end="url(#arr)"/>
+  <path d="M582 188 H646" stroke="#4A2B7A" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="614" y="178" class="l" fill="#4A2B7A" text-anchor="middle">else</text>
 
-  <!-- Bottom Row -->
-  <!-- Node 4: Hospital Routing -->
-  <rect x="40" y="270" width="320" height="130" rx="18" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
-  <text x="60" y="305" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">4. Offline Hospital Locator</text>
-  <text x="60" y="328" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• 172 Public &amp; Private Facilities</text>
-  <text x="60" y="347" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Interactive Pin-Drop Map (No Tiles)</text>
-  <text x="60" y="366" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Haversine Distance Ranking + BHU QR</text>
+  <!-- Row 2 -->
+  <rect x="44" y="330" width="220" height="130" rx="16" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="62" y="362" class="h" fill="#22143A">4. Encrypted vault</text>
+  <text x="62" y="385" class="b" fill="#6A5D85">Dexie IndexedDB, on-device only</text>
+  <text x="62" y="404" class="b" fill="#6A5D85">PBKDF2 (600k) + AES-GCM-256</text>
+  <text x="62" y="423" class="b" fill="#6A5D85">Encrypted backup, 1-tap wipe</text>
 
-  <!-- Node 5: Encrypted Vault -->
-  <rect x="390" y="270" width="330" height="130" rx="18" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
-  <text x="410" y="305" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">5. Encrypted Family Vault</text>
-  <text x="410" y="328" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Dexie IndexedDB (100% On-Device)</text>
-  <text x="410" y="347" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• PBKDF2 (600k) + AES-GCM-256</text>
-  <text x="410" y="366" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• .tibb-backup Export &amp; 1-Click Wipe</text>
+  <rect x="300" y="330" width="250" height="130" rx="16" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <text x="318" y="362" class="h" fill="#991B1B">5. Emergency actions</text>
+  <text x="318" y="385" class="b" fill="#6A5D85">One-tap Rescue 1122</text>
+  <text x="318" y="404" class="b" fill="#6A5D85">CPR 110 BPM, choking, burn pacers</text>
+  <text x="318" y="423" class="b" fill="#6A5D85">Audio, vibration and TTS guidance</text>
 
-  <!-- Node 6: Native & Audio -->
-  <rect x="750" y="270" width="310" height="130" rx="18" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
-  <text x="770" y="305" fill="#22143A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">6. Native Android &amp; Audio</text>
-  <text x="770" y="328" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Capacitor LocalNotifications Channel</text>
-  <text x="770" y="347" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Web Audio 110 BPM CPR &amp; TTS</text>
-  <text x="770" y="366" fill="#6A5D85" font-family="Plus Jakarta Sans, sans-serif" font-size="12">• Strict CSP (connect-src 'self')</text>
+  <rect x="586" y="330" width="226" height="130" rx="16" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="604" y="362" class="h" fill="#22143A">6. Hospital locator</text>
+  <text x="604" y="385" class="b" fill="#6A5D85">172 facilities, 100 districts</text>
+  <text x="604" y="404" class="b" fill="#6A5D85">Haversine ranking, pin-drop map</text>
+  <text x="604" y="423" class="b" fill="#6A5D85">No map tiles needed</text>
 
-  <!-- Vertical connectors -->
-  <path d="M150 220 L150 266" stroke="#8C71C7" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M456 220 L555 266" stroke="#8C71C7" stroke-width="2" stroke-dasharray="5 4"/>
-  <path d="M856 220 L905 266" stroke="#8C71C7" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="848" y="330" width="204" height="130" rx="16" fill="#FFFFFF" stroke="#EAE4F5" stroke-width="2"/>
+  <text x="866" y="362" class="h" fill="#22143A">7. Result + referral</text>
+  <text x="866" y="385" class="b" fill="#6A5D85">GREEN / AMBER / RED tier</text>
+  <text x="866" y="404" class="b" fill="#6A5D85">Safe home care or warning</text>
+  <text x="866" y="423" class="b" fill="#6A5D85">Offline QR referral slip</text>
+
+  <!-- Vertical / branch arrows -->
+  <!-- UI <-> Vault (read and write) -->
+  <path d="M154 250 V326" stroke="#4A2B7A" stroke-width="3" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="168" y="294" class="l" fill="#4A2B7A">read / write</text>
+  <!-- Gate -> emergency actions (red) -->
+  <path d="M400 250 V326" stroke="#DC2626" stroke-width="3" marker-end="url(#arrRed)"/>
+  <text x="414" y="294" class="l" fill="#DC2626">red flag</text>
+  <!-- Gate -> hospital locator (red, elbow) -->
+  <path d="M520 250 V290 H699 V326" stroke="#DC2626" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrRed)"/>
+  <!-- Engine -> result -->
+  <path d="M950 250 V326" stroke="#4A2B7A" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="964" y="294" class="l" fill="#4A2B7A">tier + advice</text>
+
+  <!-- legend -->
+  <rect x="44" y="505" width="1008" height="34" rx="10" fill="#EFEBF9"/>
+  <path d="M64 522 H100" stroke="#4A2B7A" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="112" y="527" class="l" fill="#22143A">Normal data flow (else = no red flag)</text>
+  <path d="M376 522 H412" stroke="#DC2626" stroke-width="3" marker-end="url(#arrRed)"/>
+  <text x="424" y="527" class="l" fill="#22143A">Emergency path (bypasses condition matching)</text>
+  <text x="1032" y="527" class="l" fill="#22143A" text-anchor="end">No arrow leaves the device</text>
 </svg>

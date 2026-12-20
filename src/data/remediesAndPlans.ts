@@ -686,6 +686,8 @@ interface ClinicalPlanFlags {
   noGluten: boolean;
   noSoy: boolean;
   isVeg: boolean;
+  /** Vegetarian who also eats eggs (ovo-vegetarian). Default vegetarian in Pakistan means no eggs. */
+  vegAllowsEggs: boolean;
   hasDiabetes: boolean;
   hasBp: boolean;
   hasHeart: boolean;
@@ -717,6 +719,7 @@ function extractClinicalPlanFlags(
     noGluten: /\b(gluten|wheat|gandum|roti|chapati|paratha|bread|toast|oats|barley|daliya|naan)\b/i.test(allergyText),
     noSoy: /\b(soy|soya|tofu|edamame)\b/i.test(allergyText),
     isVeg: prefList.some((p) => /veg/i.test(p)),
+    vegAllowsEggs: /\b(egg|eggs|ovo|anda)\b/i.test(prefText),
     hasDiabetes:
       /diabetes|sugar|glucose|hba1c/i.test(`${chronicText} ${medText}`) ||
       /hba1c|fasting|prediabetes|diabetes/i.test(labText) ||
@@ -747,7 +750,8 @@ function isMealOptionSafe(opt: MealOptionItem, flags: ClinicalPlanFlags): boolea
   if (flags.noFish && /\b(fish|salmon|tuna|seafood|prawn)\b/.test(txt)) return false;
   if (flags.noGluten && /\b(roti|paratha|wheat|toast|bread|barley|daliya|oats|chapati)\b/.test(txt)) return false;
   if (flags.noSoy && /\b(tofu|soy|soya)\b/.test(txt)) return false;
-  if (flags.isVeg && /\b(chicken|fish|salmon|beef|keema|seekh|tikka)\b/.test(txt)) return false;
+  if (flags.isVeg && /\b(chicken|fish|salmon|tuna|beef|mutton|lamb|keema|mince|seekh|tikka|gosht|prawn|shrimp)\b/.test(txt)) return false;
+  if (flags.isVeg && !flags.vegAllowsEggs && /\b(egg|eggs|omelette|omelet|scramble|anda)\b/.test(txt)) return false;
   if (flags.hasDiabetes && /\b(dates|banana|sweet potato)\b/.test(txt)) return false;
   if (flags.hasGout && /\b(beef|keema|kaleji|prawn|seafood|salmon|fish)\b/.test(txt)) return false;
   return true;
@@ -929,7 +933,31 @@ function filterAndSelectSlot(
   }
 
   const finalPool = mergedUnique.length > 0 ? mergedUnique : options;
-  return makeSlot(slot, finalPool, variationSeed);
+  return makeSlot(slot, finalPool, pickOptionIndex(slot, variationSeed, finalPool.length));
+}
+
+const SLOT_ORDER: DietMealSlot['slot'][] = ['Breakfast', 'Mid-Day Snack', 'Lunch', 'Dinner'];
+
+/**
+ * Chooses which option a slot shows for a given seed. Each slot advances at its own pace, so consecutive days
+ * give many different breakfast / snack / lunch / dinner combinations rather than one short repeating cycle.
+ * Seed 0 always selects the first option, and consecutive seeds always change the Breakfast option.
+ */
+function pickOptionIndex(slot: DietMealSlot['slot'], seed: number, optionCount: number): number {
+  if (optionCount <= 1 || seed === 0) return 0;
+  const slotNo = Math.max(0, SLOT_ORDER.indexOf(slot));
+  const step = slotNo + 1;
+  return (((seed * step + Math.floor(seed / optionCount)) % optionCount) + optionCount) % optionCount;
+}
+
+/**
+ * Deterministic "menu of the day" seed from the local calendar date. Adding it to the user's own shuffle seed
+ * makes the diet suggestions rotate automatically every day, fully offline, with no stored state.
+ */
+export function dailyMenuSeed(date: Date = new Date()): number {
+  const start = new Date(date.getFullYear(), 0, 0);
+  const diffMs = date.getTime() - start.getTime() + (start.getTimezoneOffset() - date.getTimezoneOffset()) * 60_000;
+  return Math.floor(diffMs / 86_400_000) + date.getFullYear() * 366;
 }
 
 export function describePlanAdaptations(person: ExtendedPatientProfile): Array<{ en: string; ur: string }> {
@@ -973,7 +1001,10 @@ export function buildPersonalizedPlanOffline(
   const cuisine: CuisinePreference = explicitCuisine ?? person.cuisinePreference ?? 'BOTH';
   const flags = extractClinicalPlanFlags(person, goalList);
 
-  const isWeightLoss = goalList.includes('WEIGHT_LOSS') && !person.isPregnantOrLactating;
+  // Calorie-restricted weight-loss plans are never offered to pregnant/lactating women or to children and
+  // teenagers (growth years); they receive the balanced plan instead.
+  const isWeightLoss =
+    goalList.includes('WEIGHT_LOSS') && !person.isPregnantOrLactating && person.ageMonths >= 18 * 12;
   const isMuscleGain =
     goalList.includes('MUSCLE_GAIN') || goalList.includes('ENERGY_STRENGTH');
   const isSenior = person.ageMonths >= 60 * 12 || goalList.includes('SENIOR_MOBILITY');
@@ -1656,10 +1687,12 @@ export function buildPersonalizedPlanOffline(
     ...(flags.hasGout ? ['Gout / high uric acid: avoid organ meats (kaleji/paya), heavy red meat, and sugary colas; hydrate generously.'] : []),
     ...(flags.hasVitaminD ? ['Morning sunlight 15 mins before 10:30 AM plus calcium foods support bone strength (check serum Vit D before high-dose ampoules).'] : []),
     ...(isWeightLoss ? ['Skip deep-fried samosas/pakoras, sugary cold drinks, and late-night desserts.'] : []),
+    ...(person.ageMonths < 18 * 12 && goalList.includes('WEIGHT_LOSS') ? ['Growing children and teenagers should not follow calorie-cutting diets, so this is a balanced growth plan. Ask a pediatrician about any weight concern.'] : []),
     ...(isPostOp ? ['Recent surgery active: avoid lifting >3kg or ab workouts until surgeon clearance.'] : []),
     ...(person.isPregnantOrLactating ? ['Pregnancy/Lactation: avoid unpasteurized dairy, crash dieting, or lying flat on your back to exercise.'] : []),
     ...(person.allergies.length ? [`Automatically excluded allergens from your meals: ${person.allergies.join(', ')}.`] : []),
     'Stay hydrated and avoid vigorous workouts if experiencing fever, chest pain, or severe fatigue.',
+    'Calories shown are approximate for the listed meals only. Add roti, rice, fruit or dahi to match your hunger and energy needs, and do not eat below about 1,200 kcal a day without a doctor\'s advice.',
   ];
 
   const avoidNotes_ur = [
@@ -1674,10 +1707,12 @@ export function buildPersonalizedPlanOffline(
     ...(flags.hasGout ? ['یورک ایسڈ کنٹرول: کلیجی، پائے، بڑا گوشت اور میٹھے مشروبات بند کریں اور خوب پانی پئیں۔'] : []),
     ...(flags.hasVitaminD ? ['صبح 10:30 سے پہلے 15 منٹ ہلکی دھوپ لیں اور بغیر ٹیسٹ ہائی ڈوز وٹامن ڈی نہ کھائیں۔'] : []),
     ...(isWeightLoss ? ['سموسے پکوڑے، کولڈ ڈرنکس اور رات گئے مٹھائی سے مکمل پرہیز کریں۔'] : []),
+    ...(person.ageMonths < 18 * 12 && goalList.includes('WEIGHT_LOSS') ? ['بڑھتے بچوں اور نوجوانوں کو کیلوری کم کرنے والی خوراک نہیں دینی چاہیے، اس لیے یہ متوازن نشوونما کا منصوبہ ہے۔ وزن کے مسئلے پر بچوں کے ڈاکٹر سے مشورہ کریں۔'] : []),
     ...(isPostOp ? ['حالیہ آپریشن کی وجہ سے بھاری وزن اٹھانے یا پیٹ کی ورزش سے پرہیز کریں۔'] : []),
     ...(person.isPregnantOrLactating ? ['حمل یا دودھ پلانے کے دوران فاقہ کشی یا سخت ورزش ہرگز نہ کریں۔'] : []),
     ...(person.allergies.length ? [`آپ کی الرجی کے مطابق کھانوں سے یہ اجزا نکال دیے گئے ہیں: ${person.allergies.join('، ')}۔`] : []),
     'بخار، سینے کے درد یا شدید تھکاوٹ میں ورزش ہرگز نہ کریں۔',
+    'دکھائی گئی کیلوریز صرف درج شدہ کھانوں کا تقریباً اندازہ ہیں۔ بھوک اور توانائی کے مطابق روٹی، چاول، پھل یا دہی شامل کریں، اور معالج کے مشورے کے بغیر روزانہ تقریباً 1,200 کیلوری سے کم نہ کھائیں۔',
   ];
 
   const evidenceSummary_en = [

@@ -260,7 +260,7 @@ export function detectEmergencyFromText(rawText: string): {
       reason_ur: 'سانپ کے کاٹنے کی ہنگامی حالت',
     };
   }
-  if (/((?:dog|cat|monkey|stray|animal).*(?:bite|bit|bitten|scratch)|rabies|kutt?a.*kaat|کتے.*کاٹ)/i.test(t)) {
+  if (/((?:dog|cat|monkey|stray|animal).*(?:bite|bit|bitten|scratch)|rabies|kut{1,2}[aeoy].*kaat|کتے.*کاٹ)/i.test(t)) {
     return {
       isEmergency: true,
       category: 'ANIMAL_BITE_RABIES',
@@ -300,7 +300,7 @@ export function detectEmergencyFromText(rawText: string): {
       reason_ur: 'سینے میں شدید درد یا دل کے دورے کی ممکنہ علامت',
     };
   }
-  if (/(choking|swallowed.*stuck|stuck in throat|gala band|گلے میں|سانس رک)/i.test(t)) {
+  if (/(choking|swallowed.*stuck|stuck in throat|gala band|گلے میں (?:کچھ )?پھنس|سانس رک)/i.test(t)) {
     return {
       isEmergency: true,
       category: 'CHOKING',

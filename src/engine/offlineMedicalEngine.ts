@@ -214,6 +214,22 @@ export const ALL_CONDITIONS: MedicalConditionRecord[] = [
   ...(conditionsPart3 as MedicalConditionRecord[]),
 ];
 
+/** Infant botulism guard: remove any honey home-care step (EN and UR kept index-aligned) for children under 12 months. */
+function stripHoneyForInfants(cond: MedicalConditionRecord): MedicalConditionRecord {
+  const care = cond.safeHomeCare;
+  if (!care?.applicable) return cond;
+  const keep = care.steps_en.map((en, i) => !/honey/i.test(en) && !/شہد/.test(care.steps_ur[i] ?? ''));
+  if (keep.every(Boolean)) return cond;
+  return {
+    ...cond,
+    safeHomeCare: {
+      ...care,
+      steps_en: care.steps_en.filter((_, i) => keep[i]),
+      steps_ur: care.steps_ur.filter((_, i) => keep[i]),
+    },
+  };
+}
+
 export function getSymptomsForCategory(categoryId: string): SymptomNode[] {
   return ALL_SYMPTOMS.filter((s) => s.categoryId === categoryId);
 }
@@ -415,6 +431,12 @@ export function evaluateEmergencyRules(input: StructuredSymptomInput): {
     return { triggered: false, primaryCategory: null, reasons_en: [], reasons_ur: [] };
   }
 
+  // The WHO IMCI "child danger sign" protocol speaks to a caregiver holding a child. For people aged 12+
+  // show the general severe-dehydration / shock protocol instead of "keep the child warm / breastmilk".
+  if ((input.patient?.ageMonths ?? 300) >= 144) {
+    for (const h of hits) if (h.category === 'PEDIATRIC_DANGER') h.category = 'SEVERE_DEHYDRATION_SHOCK';
+  }
+
   hits.sort((a, b) => b.priority - a.priority);
   const uniqueReasonsEn = Array.from(new Set(hits.map((h) => h.reason_en)));
   const uniqueReasonsUr = Array.from(new Set(hits.map((h) => h.reason_ur)));
@@ -556,7 +578,7 @@ export function evaluateStructuredSymptoms(rawInput: StructuredSymptomInput): St
     return b.score - a.score;
   });
 
-  const topMatches = scored.slice(0, 3);
+  const topMatches = scored.slice(0, 3).map((m) => (ageMonths < 12 ? { ...m, condition: stripHoneyForInfants(m.condition) } : m));
   const conflictDetected = emergencyCheck.triggered && hasMildSymptom && (hasEmergencySymptom || (rawInput.selectedWarningIds?.length ?? 0) > 0);
 
   if (emergencyCheck.triggered && emergencyCheck.primaryCategory) {

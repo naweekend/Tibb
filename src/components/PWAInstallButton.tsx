@@ -73,7 +73,7 @@ export const PWAInstallButton: React.FC = () => {
         </button>
 
         {showIOSGuide && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F1F1C]/75 p-4">
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0F1F1C]/75 px-4 pt-[calc(1rem+var(--sat))] pb-[calc(1rem+var(--sab))]">
             <div className="w-full max-w-sm rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
               <div className="flex items-center justify-between">
                 <h3 className="font-display text-lg font-medium">Install Tibb on iOS</h3>

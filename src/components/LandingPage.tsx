@@ -140,10 +140,10 @@ export const LandingPage: React.FC<LandingPageProps> = ({
   return (
     <div
       dir={isUrdu ? 'rtl' : 'ltr'}
-      className="min-h-screen bg-transparent text-[var(--ink)] flex flex-col justify-between relative overflow-x-hidden transition-colors duration-300"
+      className="min-h-dvh bg-transparent text-[var(--ink)] flex flex-col justify-between pb-[var(--sab)] relative overflow-x-hidden transition-colors duration-300"
     >
       {/* Clean Single-Row Launch Header */}
-      <header className="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--bg)]/88 backdrop-blur-md" style={{ paddingTop: 'env(safe-area-inset-top)' }}>
+      <header className="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--bg)]/88 backdrop-blur-md pt-[var(--sat)]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <div className="flex items-baseline gap-1.5 shrink-0">
             <span className="font-display text-2xl font-semibold tracking-tight text-[var(--ink)]">tibb.</span>
@@ -208,7 +208,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
                 <span className="font-display text-xl font-semibold tracking-tight text-white">tibb.</span>
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#D7C8F6]">
                   <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
-                  <span className="whitespace-normal break-words">{copy.badge}</span>
+                  <span className="truncate">{copy.badge}</span>
                 </span>
               </div>
 
@@ -338,7 +338,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         </section>
       </main>
 
-      <footer className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-4 text-xs text-[var(--muted)] relative z-10" style={{ paddingBottom: 'max(1.25rem, env(safe-area-inset-bottom))' }}>
+      <footer className="max-w-6xl mx-auto w-full px-4 sm:px-6 py-5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-4 text-xs text-[var(--muted)] relative z-10">
         <span>tibb. · طب · Offline-First Healthcare</span>
         <button type="button" onClick={onOpenLegalModal} className="underline hover:text-[var(--ink)] font-medium min-h-[36px]">
           {copy.privacyBtn}
@@ -351,7 +351,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           role="dialog"
           aria-modal="true"
           aria-label={copy.sosTitle}
-          className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center px-4 pt-[calc(1rem+var(--sat))] pb-[calc(1rem+var(--sab))]"
         >
           <div className="w-full max-w-md rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 space-y-5 shadow-2xl animate-modal-enter">
             <div className="flex items-start justify-between gap-3">

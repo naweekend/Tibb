@@ -585,7 +585,7 @@ const StabilizerClayVisual: React.FC<StabilizerClayVisualProps> = ({
           </g>
         )}
       </svg>
-      <div className="w-full px-2.5 py-1.5 bg-[var(--surface)]/92 border-t border-[var(--border)] text-center text-[10px] font-bold text-[var(--ink)] leading-tight">
+      <div className="w-full px-2.5 py-1.5 bg-[var(--surface)]/92 border-t border-[var(--border)] text-center text-[11px] font-bold text-[var(--ink)] leading-tight">
         {tool === 'CPR_110' &&
           (isUr
             ? 'کہنیاں سیدھی رکھیں · سینے کے بیچ 5 سینٹی میٹر دبائیں'
@@ -981,7 +981,7 @@ export const StabilizationTimers: React.FC<StabilizationTimersProps> = ({
                 ? 'ہتھیلی کی ایڑی سینے کے درمیان رکھیں، کہنیاں سیدھی رکھیں، 5–6 سینٹی میٹر نیچے دبائیں اور پورا اوپر آنے دیں۔'
                 : 'Heel of hand center chest, lock elbows, push 5–6 cm on every beat, allow full recoil. Infants <1y: use 2 fingers.'}
             </p>
-            <div className="flex flex-wrap justify-center sm:justify-start gap-1.5 text-[10px] font-bold text-[#4A2B7A] dark:text-[#D5C5FF]">
+            <div className="flex flex-wrap justify-center sm:justify-start gap-1.5 text-[11px] font-bold text-[#4A2B7A] dark:text-[#D5C5FF]">
               <span className="px-2 py-0.5 rounded-lg bg-white/80 dark:bg-[#190F2E] border border-[var(--border)]">
                 {isUr ? '1. سینے کا مرکز' : '1. Center chest'}
               </span>

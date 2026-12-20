@@ -1061,7 +1061,7 @@ export const OfflineLocationPinMap: React.FC<OfflineLocationPinMapProps> = ({
               >
                 <ZoomIn className="w-3.5 h-3.5" />
               </button>
-              <span className="px-1.5 text-[10px] font-mono-tabular font-bold text-[var(--ink)] min-w-[34px] text-center">
+              <span className="px-1.5 text-[11px] font-mono-tabular font-bold text-[var(--ink)] min-w-[34px] text-center">
                 {camera.zoomScale.toFixed(1)}x
               </span>
               <button
@@ -1092,7 +1092,7 @@ export const OfflineLocationPinMap: React.FC<OfflineLocationPinMapProps> = ({
             </div>
 
             {/* Map Legend Top-Right */}
-            <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-xl bg-white/92 dark:bg-[#1F1338]/92 border border-[var(--border)] text-[10px] font-semibold flex items-center gap-2.5 pointer-events-none">
+            <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-xl bg-white/92 dark:bg-[#1F1338]/92 border border-[var(--border)] text-[11px] font-semibold flex items-center gap-2.5 pointer-events-none">
               <span className="flex items-center gap-1 text-emerald-700 dark:text-emerald-300">
                 <span className="w-2 h-2 rounded-full bg-emerald-600 inline-block" />
                 {isUr ? 'سرکاری' : 'Public'}
@@ -1201,7 +1201,7 @@ export const OfflineLocationPinMap: React.FC<OfflineLocationPinMapProps> = ({
                     }`}
                   >
                     <span className="truncate font-medium">{loc.label}</span>
-                    <span className={`text-[10px] shrink-0 ${active ? 'text-white/80' : 'text-[var(--muted)]'}`}>
+                    <span className={`text-[11px] shrink-0 ${active ? 'text-white/80' : 'text-[var(--muted)]'}`}>
                       {loc.province}
                     </span>
                   </button>
@@ -1306,7 +1306,7 @@ export const OfflineLocationPinMap: React.FC<OfflineLocationPinMapProps> = ({
                       ) : (
                         <Landmark className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                       )}
-                      <span className="text-[10px] font-bold uppercase tracking-wider text-[var(--muted)]">
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-[var(--muted)]">
                         {isPrivate ? (isUr ? 'نجی' : 'Private') : isUr ? 'سرکاری' : 'Public'}
                         {fac.emergency24x7 ? ' · 24/7' : ''}
                       </span>

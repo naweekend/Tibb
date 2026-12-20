@@ -17,6 +17,7 @@ import {
   restoreEncryptedBackup,
   wipeAccountData,
 } from '../db/encryptedVault';
+import { cancelAllTibbNotifications } from '../utils/reminderNotifications';
 
 interface AndroidKitViewProps {
   locale: AppLocale;
@@ -78,6 +79,7 @@ export const AndroidKitView: React.FC<AndroidKitViewProps> = ({
   };
 
   const handleWipeAccount = async () => {
+    await cancelAllTibbNotifications();
     await wipeAccountData(session.accountId);
     onWipedAccount();
   };
@@ -255,10 +257,12 @@ npm run dev
 # 2. Verify clinical unit tests, build & low-memory footprint
 npm test && npm run build && npm run benchmark
 
-# 3. Package Offline Android APK via Capacitor 6
+# 3. Package an installable Android APK via Capacitor 8 (debug-signed)
 npm run build
+npx cap add android        # first time only
+node scripts/prepare-android.mjs
 npx cap sync android
-cd android && ./gradlew assembleRelease`}
+cd android && ./gradlew assembleDebug`}
             </pre>
           </div>
         )}

@@ -6,11 +6,27 @@
     "shortDescription": "Any suspected or confirmed snakebite is a medical emergency requiring limb immobilization and immediate hospital Anti-Snake Venom (ASV) assessment.",
     "shortDescription_ur": "سانپ کے کاٹنے کا ہر واقعہ ہنگامی حالت ہے جس میں فوری طور پر متاثرہ حصہ ساکت کر کے تریاق (Anti-Venom) والے ہسپتال پہنچنا ضروری ہے۔",
     "category": "BITES_INJURIES_POISON",
-    "commonSymptoms": ["Fang marks or puncture", "Local pain or progressive swelling"],
-    "associatedSymptoms": ["Drooping eyelids", "Difficulty swallowing/speaking", "Bleeding or dizziness"],
-    "riskFactors": ["Agricultural fields", "Nighttime walking without torch", "Monsoon floods"],
+    "commonSymptoms": [
+      "Fang marks or puncture",
+      "Local pain or progressive swelling"
+    ],
+    "associatedSymptoms": [
+      "Drooping eyelids",
+      "Difficulty swallowing/speaking",
+      "Bleeding or dizziness"
+    ],
+    "riskFactors": [
+      "Agricultural fields",
+      "Nighttime walking without torch",
+      "Monsoon floods"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Rapid limb swelling", "Drooping eyelids or double vision", "Breathing weakness", "Bleeding from gums or bite site"],
+    "emergencyWarningSigns": [
+      "Rapid limb swelling",
+      "Drooping eyelids or double vision",
+      "Breathing weakness",
+      "Bleeding from gums or bite site"
+    ],
     "appropriateFirstAid": "SNAKE_ENVENOMATION",
     "safeHomeCare": {
       "applicable": false,
@@ -19,7 +35,12 @@
       "noteWhenNotApplicable_en": "No safe home remedy — ONLY hospital Anti-Snake Venom (ASV) and medical monitoring treat venomous snakebites safely.",
       "noteWhenNotApplicable_ur": "کوئی گھریلو یا دیسی علاج محفوظ نہیں — صرف ہسپتال میں تریاق کا ٹیکہ (Anti-Venom) ہی جان بچا سکتا ہے۔"
     },
-    "avoidList": ["Cutting the bite with a blade", "Sucking venom by mouth", "Tight rope/tourniquet (causes limb gangrene)", "Applying ice, black stone (monkara), herbs, or waiting for faith healers"],
+    "avoidList": [
+      "Cutting the bite with a blade",
+      "Sucking venom by mouth",
+      "Tight rope/tourniquet (causes limb gangrene)",
+      "Applying ice, black stone (monkara), herbs, or waiting for faith healers"
+    ],
     "whenToConsultDoctor": "Not suitable for delayed clinic wait.",
     "whenUrgentCare": "Emergency hospital with ASV required immediately.",
     "whenEmergencyServices": "Call Rescue 1122 immediately while keeping the patient calm and the bitten limb still.",
@@ -29,10 +50,18 @@
       "pregnancy": "Emergency transfer needed to monitor both maternal clotting and fetal safety."
     },
     "matchingRules": {
-      "symptomIds": ["sym_bite_snake"],
+      "symptomIds": [
+        "sym_bite_snake"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "WHO", "referenceTitle": "Guidelines for the Management of Snakebites (South Asia)", "year": 2024 }],
+    "sources": [
+      {
+        "institution": "WHO",
+        "referenceTitle": "Guidelines for the Management of Snakebites (South Asia)",
+        "year": 2024
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -42,11 +71,23 @@
     "shortDescription": "Bites or scratches from dogs, cats, bats, or wild animals can transmit fatal rabies and wound infections; immediate 15-minute soap washing and same-day hospital vaccination are critical.",
     "shortDescription_ur": "کتے، بلی یا جانور کے کاٹنے سے جان لیوا ریبیز کا خطرہ ہوتا ہے؛ فوری 15 منٹ صابن سے دھونا اور اسی دن ہسپتال سے ویکسین لگوانا لازمی ہے۔",
     "category": "BITES_INJURIES_POISON",
-    "commonSymptoms": ["Tooth puncture, tear, or scratch from dog/cat/animal", "Local bleeding"],
-    "associatedSymptoms": ["Swelling or skin bruising"],
-    "riskFactors": ["Stray or unvaccinated animals", "Bites on hands, face, or neck"],
+    "commonSymptoms": [
+      "Tooth puncture, tear, or scratch from dog/cat/animal",
+      "Local bleeding"
+    ],
+    "associatedSymptoms": [
+      "Swelling or skin bruising"
+    ],
+    "riskFactors": [
+      "Stray or unvaccinated animals",
+      "Bites on hands, face, or neck"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Heavy spurting bleeding", "Deep facial/neck bite", "Unvaccinated stray animal"],
+    "emergencyWarningSigns": [
+      "Heavy spurting bleeding",
+      "Deep facial/neck bite",
+      "Unvaccinated stray animal"
+    ],
     "appropriateFirstAid": "ANIMAL_BITE_RABIES",
     "safeHomeCare": {
       "applicable": false,
@@ -55,7 +96,10 @@
       "noteWhenNotApplicable_en": "Perform immediate 15-minute running water + soap wash FIRST, then go to hospital emergency TODAY for Rabies Post-Exposure Prophylaxis — home care cannot prevent rabies.",
       "noteWhenNotApplicable_ur": "فوری 15 منٹ بہتے پانی اور صابن سے دھونے کے بعد آج ہی ہسپتال جا کر ریبیز ویکسین لگوائیں۔"
     },
-    "avoidList": ["Putting red chili (lal mirch), turmeric (haldi), oil, mud, or lime on the bite", "Skipping rabies vaccine because the dog looked healthy"],
+    "avoidList": [
+      "Putting red chili (lal mirch), turmeric (haldi), oil, mud, or lime on the bite",
+      "Skipping rabies vaccine because the dog looked healthy"
+    ],
     "whenToConsultDoctor": "Emergency / THQ / DHQ hospital visit required today.",
     "whenUrgentCare": "Same-day rabies vaccine + tetanus evaluation mandatory.",
     "whenEmergencyServices": "Call 1122 immediately for heavy bleeding, facial/neck bites, or child bites.",
@@ -65,10 +109,18 @@
       "pregnancy": "Rabies post-exposure vaccination is safe and essential during pregnancy after any animal bite."
     },
     "matchingRules": {
-      "symptomIds": ["sym_bite_animal_dog"],
+      "symptomIds": [
+        "sym_bite_animal_dog"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "WHO / CDC", "referenceTitle": "Rabies Post-Exposure Prophylaxis Guidelines", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / CDC",
+        "referenceTitle": "Rabies Post-Exposure Prophylaxis Guidelines",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -78,11 +130,29 @@
     "shortDescription": "Life-threatening trauma, uncontrolled bleeding, major/chemical/electrical burns, poisoning, drowning, or choking require immediate emergency first aid and 1122 rescue.",
     "shortDescription_ur": "شدید خون بہنا، بڑا یا کیمیکل جلنا، زہر نگلنا، ڈوبنا یا گلے میں چیز پھنسنا فوری ایمرجنسی امداد اور 1122 کی متقاضی ہیں۔",
     "category": "BITES_INJURIES_POISON",
-    "commonSymptoms": ["Active hemorrhage", "Major/facial/electrical burn", "Swallowed chemical/poison", "Airway choking"],
-    "associatedSymptoms": ["Dizziness", "Pale cold skin", "Difficulty breathing"],
-    "riskFactors": ["Road/industrial trauma", "Household chemicals/pesticides", "Small food items in children"],
+    "commonSymptoms": [
+      "Active hemorrhage",
+      "Major/facial/electrical burn",
+      "Swallowed chemical/poison",
+      "Airway choking"
+    ],
+    "associatedSymptoms": [
+      "Dizziness",
+      "Pale cold skin",
+      "Difficulty breathing"
+    ],
+    "riskFactors": [
+      "Road/industrial trauma",
+      "Household chemicals/pesticides",
+      "Small food items in children"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Unresponsive", "Bleeding soaking bandages", "Chemical/acid burn", "Silent choking"],
+    "emergencyWarningSigns": [
+      "Unresponsive",
+      "Bleeding soaking bandages",
+      "Chemical/acid burn",
+      "Silent choking"
+    ],
     "appropriateFirstAid": "UNCONTROLLED_BLEEDING",
     "safeHomeCare": {
       "applicable": false,
@@ -91,7 +161,11 @@
       "noteWhenNotApplicable_en": "No home remedy — follow immediate stabilization first aid above while transferring to emergency hospital.",
       "noteWhenNotApplicable_ur": "گھریلو ٹوٹکہ محفوظ نہیں — فوری ابتدائی طبی امداد کے ساتھ ایمرجنسی ہسپتال منتقل کریں۔"
     },
-    "avoidList": ["Putting turmeric/mud/ash on wounds", "Putting toothpaste/butter/oil on burns", "Forcing vomiting after acid/kerosene/poison ingestion"],
+    "avoidList": [
+      "Putting turmeric/mud/ash on wounds",
+      "Putting toothpaste/butter/oil on burns",
+      "Forcing vomiting after acid/kerosene/poison ingestion"
+    ],
     "whenToConsultDoctor": "Emergency hospital care required.",
     "whenUrgentCare": "Emergency transfer immediately.",
     "whenEmergencyServices": "Call Rescue 1122 immediately.",
@@ -101,10 +175,22 @@
       "pregnancy": "Major trauma or burns in pregnancy require urgent obstetric monitoring."
     },
     "matchingRules": {
-      "symptomIds": ["sym_injury_heavy_bleeding", "sym_burn_severe_chemical_elec", "sym_poison_chemical_overdose", "sym_airway_choking", "sym_drowning_electrocution"],
+      "symptomIds": [
+        "sym_injury_heavy_bleeding",
+        "sym_burn_severe_chemical_elec",
+        "sym_poison_chemical_overdose",
+        "sym_airway_choking",
+        "sym_drowning_electrocution"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "WHO", "referenceTitle": "WHO Basic Emergency Care Trauma & Poisoning", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO",
+        "referenceTitle": "WHO Basic Emergency Care Trauma & Poisoning",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -114,11 +200,23 @@
     "shortDescription": "Small superficial cuts that stop bleeding within minutes or minor heat burns smaller than the patient's palm without involvement of face, hands, or joints.",
     "shortDescription_ur": "چھوٹا معمولی زخم یا ہتھیلی سے کم جگہ کا معمولی جلنا (چہرے، ہاتھوں یا جوڑوں سے ہٹ کر)۔",
     "category": "BITES_INJURIES_POISON",
-    "commonSymptoms": ["Small shallow scrape or cut", "Minor red scald smaller than palm"],
-    "associatedSymptoms": ["Mild local stinging"],
-    "riskFactors": ["Kitchen steam/splashes", "Minor falls"],
+    "commonSymptoms": [
+      "Small shallow scrape or cut",
+      "Minor red scald smaller than palm"
+    ],
+    "associatedSymptoms": [
+      "Mild local stinging"
+    ],
+    "riskFactors": [
+      "Kitchen steam/splashes",
+      "Minor falls"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Bleeding won't stop after 10 min pressure", "Burn larger than palm or on face/hands/genitals", "Spreading redness/pus"],
+    "emergencyWarningSigns": [
+      "Bleeding won't stop after 10 min pressure",
+      "Burn larger than palm or on face/hands/genitals",
+      "Spreading redness/pus"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -131,7 +229,10 @@
         "معمولی جلنا: 20 منٹ تک نل کا ٹھنڈا (برف والا نہیں) پانی بہائیں اور صاف کپڑے سے ڈھیلا ڈھانپ دیں۔"
       ]
     },
-    "avoidList": ["NEVER put toothpaste, butter, oil, ice, egg, turmeric (haldi), or mud on cuts or burns", "Never pop burn blisters"],
+    "avoidList": [
+      "NEVER put toothpaste, butter, oil, ice, egg, turmeric (haldi), or mud on cuts or burns",
+      "Never pop burn blisters"
+    ],
     "whenToConsultDoctor": "If tetanus shot is >5-10 years overdue for dirty cuts, or if redness/pus/fever starts.",
     "whenUrgentCare": "If wound edges gape deeply (may need stitches) or burn involves face/hands/joints.",
     "whenEmergencyServices": "Call 1122 for spurting blood, electrical/chemical burns, or large burns.",
@@ -141,11 +242,20 @@
       "pregnancy": "Keep tetanus vaccination up to date per antenatal care."
     },
     "matchingRules": {
-      "symptomIds": ["sym_injury_minor_cut", "sym_burn_minor_thermal"],
+      "symptomIds": [
+        "sym_injury_minor_cut",
+        "sym_burn_minor_thermal"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO", "referenceTitle": "Minor Wound & Burn Primary Care First Aid", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO",
+        "referenceTitle": "Minor Wound & Burn Primary Care First Aid",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -155,11 +265,26 @@
     "shortDescription": "Deformed limb, loud snap at injury, severe swelling, or inability to walk or bear weight indicates possible fracture requiring splint immobilization and hospital X-ray.",
     "shortDescription_ur": "ہڈی کا مڑ جانا، شدید سوجن یا وزن نہ ڈال سکنا ممکنہ فریکچر کی علامت ہے جس کے لیے ایکسرے اور ہسپتال علاج ضروری ہے۔",
     "category": "BITES_INJURIES_POISON",
-    "commonSymptoms": ["Severe localized bone/joint pain", "Visible deformity or rapid swelling", "Unable to bear weight or move limb"],
-    "associatedSymptoms": ["Bruising", "Numbness/tingling below injury"],
-    "riskFactors": ["Falls", "Sports/road accidents", "Osteoporosis in older adults"],
+    "commonSymptoms": [
+      "Severe localized bone/joint pain",
+      "Visible deformity or rapid swelling",
+      "Unable to bear weight or move limb"
+    ],
+    "associatedSymptoms": [
+      "Bruising",
+      "Numbness/tingling below injury"
+    ],
+    "riskFactors": [
+      "Falls",
+      "Sports/road accidents",
+      "Osteoporosis in older adults"
+    ],
     "possibleSeverity": "HIGH",
-    "emergencyWarningSigns": ["Bone piercing skin (open fracture)", "Cold/pale/numb foot or hand below injury", "Hip/spine/pelvic trauma"],
+    "emergencyWarningSigns": [
+      "Bone piercing skin (open fracture)",
+      "Cold/pale/numb foot or hand below injury",
+      "Hip/spine/pelvic trauma"
+    ],
     "appropriateFirstAid": "HEAD_SPINAL_TRAUMA",
     "safeHomeCare": {
       "applicable": false,
@@ -168,7 +293,10 @@
       "noteWhenNotApplicable_en": "Keep the injured limb still and gently supported/splinted in the position found, apply wrapped cold pack, and go to emergency/orthopedic clinic for X-ray.",
       "noteWhenNotApplicable_ur": "متاثرہ عضو کو ہلانے یا سیدھا کرنے کی کوشش نہ کریں — سہارا دے کر ایکسرے کے لیے ہسپتال لے جائیں۔"
     },
-    "avoidList": ["Trying to pull, twist, or 'set' a broken bone at home (pehlwan/bone setter)", "Letting the person walk on a suspected fracture"],
+    "avoidList": [
+      "Trying to pull, twist, or 'set' a broken bone at home (pehlwan/bone setter)",
+      "Letting the person walk on a suspected fracture"
+    ],
     "whenToConsultDoctor": "Same-day X-ray required.",
     "whenUrgentCare": "Visit orthopedic emergency today.",
     "whenEmergencyServices": "Call 1122 immediately for open bone wounds, cold/numb limb below injury, or suspected hip/neck/back fracture.",
@@ -178,10 +306,19 @@
       "pregnancy": "Inform radiology team before any X-ray."
     },
     "matchingRules": {
-      "symptomIds": ["sym_injury_suspected_fracture", "sym_elderly_fall_hip"],
+      "symptomIds": [
+        "sym_injury_suspected_fracture",
+        "sym_elderly_fall_hip"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO / NHS", "referenceTitle": "Fracture First Aid & Trauma Stabilization", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / NHS",
+        "referenceTitle": "Fracture First Aid & Trauma Stabilization",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -191,11 +328,24 @@
     "shortDescription": "Rapid swelling of lips, tongue, or throat, difficulty breathing, wheezing, or sudden dizziness after a food, medicine, or insect sting.",
     "shortDescription_ur": "خوراک، دوا یا کیڑے کے کاٹنے کے بعد ہونٹ، زبان یا گلے کی سوجن، سانس رکنا یا چکر آنا انتہائی ہنگامی حالت ہے۔",
     "category": "SKIN_ALLERGY",
-    "commonSymptoms": ["Swollen lips, tongue, or eyelids", "Hoarse voice or throat tightness", "Wheezing or shortness of breath"],
-    "associatedSymptoms": ["Widespread itchy hives", "Dizziness or fainting", "Stomach cramps/vomiting"],
-    "riskFactors": ["Known food/drug/sting allergy", "Asthma"],
+    "commonSymptoms": [
+      "Swollen lips, tongue, or eyelids",
+      "Hoarse voice or throat tightness",
+      "Wheezing or shortness of breath"
+    ],
+    "associatedSymptoms": [
+      "Widespread itchy hives",
+      "Dizziness or fainting",
+      "Stomach cramps/vomiting"
+    ],
+    "riskFactors": [
+      "Known food/drug/sting allergy",
+      "Asthma"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Any airway/tongue swelling or dizziness with hives"],
+    "emergencyWarningSigns": [
+      "Any airway/tongue swelling or dizziness with hives"
+    ],
     "appropriateFirstAid": "ANAPHYLAXIS",
     "safeHomeCare": {
       "applicable": false,
@@ -204,7 +354,10 @@
       "noteWhenNotApplicable_en": "No home remedy — anaphylaxis can block the airway within minutes. Use prescribed epinephrine auto-injector if carried and call 1122 immediately.",
       "noteWhenNotApplicable_ur": "گھریلو ٹوٹکے ہرگز نہ کریں — سانس بند ہونے کا خطرہ ہے، فوری 1122 پر کال کر کے ایمرجنسی پہنچیں۔"
     },
-    "avoidList": ["Waiting to see if an oral antihistamine tablet settles throat swelling", "Making the patient stand up suddenly"],
+    "avoidList": [
+      "Waiting to see if an oral antihistamine tablet settles throat swelling",
+      "Making the patient stand up suddenly"
+    ],
     "whenToConsultDoctor": "Emergency only.",
     "whenUrgentCare": "Emergency transfer immediately.",
     "whenEmergencyServices": "Call Rescue 1122 immediately.",
@@ -214,10 +367,18 @@
       "pregnancy": "Lay on left side if faint while waiting for emergency transfer."
     },
     "matchingRules": {
-      "symptomIds": ["sym_allergy_anaphylaxis"],
+      "symptomIds": [
+        "sym_allergy_anaphylaxis"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "NHS / CDC", "referenceTitle": "Anaphylaxis Emergency Management", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / CDC",
+        "referenceTitle": "Anaphylaxis Emergency Management",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -227,11 +388,25 @@
     "shortDescription": "Localized itchy rash or mild hives without breathing swelling often improves by removing triggers; hot, spreading red tender skin with fever suggests bacterial cellulitis needing doctor care.",
     "shortDescription_ur": "سانس نارمل ہونے پر خارش یا چھپاکی محرک ہٹانے سے بہتر ہو سکتی ہے، جبکہ گرم اور پھیلتی سرخی/بخار میں ڈاکٹر سے معائنہ ضروری ہے۔",
     "category": "SKIN_ALLERGY",
-    "commonSymptoms": ["Itchy raised welts or dry red patch", "Or warm tender spreading redness (cellulitis)"],
-    "associatedSymptoms": ["Recent new soap, plant, food, or insect bite"],
-    "riskFactors": ["Sensitive skin", "Diabetes (higher cellulitis risk)", "Minor skin break"],
+    "commonSymptoms": [
+      "Itchy raised welts or dry red patch",
+      "Or warm tender spreading redness (cellulitis)"
+    ],
+    "associatedSymptoms": [
+      "Recent new soap, plant, food, or insect bite"
+    ],
+    "riskFactors": [
+      "Sensitive skin",
+      "Diabetes (higher cellulitis risk)",
+      "Minor skin break"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Lip/tongue swelling", "Difficulty breathing", "Purple non-blanching spots with fever", "Rapidly spreading red warmth with fever"],
+    "emergencyWarningSigns": [
+      "Lip/tongue swelling",
+      "Difficulty breathing",
+      "Purple non-blanching spots with fever",
+      "Rapidly spreading red warmth with fever"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -244,7 +419,10 @@
         "کھجلی نہ کریں اور ڈھیلے سوتی کپڑے پہنیں۔"
       ]
     },
-    "avoidList": ["Applying unprescribed steroid creams blindly on fungal/infected rashes", "Applying turmeric, toothpaste, or harsh bleach"],
+    "avoidList": [
+      "Applying unprescribed steroid creams blindly on fungal/infected rashes",
+      "Applying turmeric, toothpaste, or harsh bleach"
+    ],
     "whenToConsultDoctor": "See a doctor if hives/rash persist >48 hours or recur often.",
     "whenUrgentCare": "Same-day medical evaluation needed if skin redness feels hot, swells rapidly, drains pus, or causes fever (cellulitis).",
     "whenEmergencyServices": "Call 1122 immediately for lip/throat swelling, wheezing, dizziness, or non-blanching fever rash.",
@@ -254,11 +432,24 @@
       "pregnancy": "Discuss any severe widespread itching late in pregnancy promptly with your obstetrician."
     },
     "matchingRules": {
-      "symptomIds": ["sym_skin_hives_urticaria", "sym_skin_contact_rash", "sym_skin_cellulitis"],
-      "supportingAny": ["assoc_itching", "assoc_swelling_redness"],
+      "symptomIds": [
+        "sym_skin_hives_urticaria",
+        "sym_skin_contact_rash",
+        "sym_skin_cellulitis"
+      ],
+      "supportingAny": [
+        "assoc_itching",
+        "assoc_swelling_redness"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / MedlinePlus", "referenceTitle": "Urticaria, Contact Dermatitis & Cellulitis", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / MedlinePlus",
+        "referenceTitle": "Urticaria, Contact Dermatitis & Cellulitis",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -268,11 +459,27 @@
     "shortDescription": "Red watery eyes without vision loss often reflect mild conjunctivitis; earache needs exam before drops; sudden vision loss, severe eye pain, or chemical splash is an emergency.",
     "shortDescription_ur": "بینائی ٹھیک ہونے پر آنکھ کی سرخی آشوبِ چشم ہو سکتی ہے، کان کے درد میں ڈاکٹر کا معائنہ ضروری ہے، جبکہ اچانک نظر جانا یا کیمیکل گرنا فوری ایمرجنسی ہے۔",
     "category": "EYE_EAR",
-    "commonSymptoms": ["Red gritty or sticky eye", "Earache or muffled hearing", "Or sudden vision loss/splash (emergency)"],
-    "associatedSymptoms": ["Recent cold/sinus congestion", "Sticky eyelashes on waking"],
-    "riskFactors": ["Shared towels", "Recent respiratory viral infection", "Workplace chemical exposure"],
+    "commonSymptoms": [
+      "Red gritty or sticky eye",
+      "Earache or muffled hearing",
+      "Or sudden vision loss/splash (emergency)"
+    ],
+    "associatedSymptoms": [
+      "Recent cold/sinus congestion",
+      "Sticky eyelashes on waking"
+    ],
+    "riskFactors": [
+      "Shared towels",
+      "Recent respiratory viral infection",
+      "Workplace chemical exposure"
+    ],
     "possibleSeverity": "MODERATE",
-    "emergencyWarningSigns": ["Sudden vision loss or blurred/halos pain", "Chemical splash in eye", "Swelling behind ear with fever", "Contact lens pain"],
+    "emergencyWarningSigns": [
+      "Sudden vision loss or blurred/halos pain",
+      "Chemical splash in eye",
+      "Swelling behind ear with fever",
+      "Contact lens pain"
+    ],
     "appropriateFirstAid": "SEVERE_BURN",
     "safeHomeCare": {
       "applicable": true,
@@ -283,10 +490,14 @@
       ],
       "steps_ur": [
         "اگر آنکھ میں کیمیکل گیا ہو تو فوراً 20 منٹ تک صاف پانی سے دھو کر ایمرجنسی جائیں۔",
-        "معمولی آشوبِ چشم میں ابال کر ٹھنڈے کیے پانی اور صاف روئی سے آنکھ صاف کریں اور تولیہ الگ رکھیں۔"
+        "معمولی آشوبِ چشم میں ابال کر ٹھنڈے کیے پانی اور صاف روئی سے آنکھ صاف کریں اور تولیہ الگ رکھیں۔",
+        "معمولی کان درد میں کان کو بالکل خشک رکھیں اور کلینک میں ڈاکٹر سے کان کا پردہ معائنہ کروائیں۔"
       ]
     },
-    "avoidList": ["Putting unprescribed steroid eye drops or leftover ear oils/drops (dangerous if eardrum perforated or corneal ulcer)", "Rubbing eyes or wearing contact lenses while red"],
+    "avoidList": [
+      "Putting unprescribed steroid eye drops or leftover ear oils/drops (dangerous if eardrum perforated or corneal ulcer)",
+      "Rubbing eyes or wearing contact lenses while red"
+    ],
     "whenToConsultDoctor": "See a doctor for earache lasting >24-48h, infant ear tugging, or sticky red eye not improving in 2-3 days.",
     "whenUrgentCare": "Same-day eye exam for contact lens wearers, light sensitivity, or pus/swelling behind the ear.",
     "whenEmergencyServices": "Immediate emergency care for chemical eye splash, eye puncture/trauma, severe pain, or sudden vision loss.",
@@ -296,10 +507,20 @@
       "pregnancy": "Consult doctor before any ophthalmic or ear drops."
     },
     "matchingRules": {
-      "symptomIds": ["sym_eye_sudden_vision_chemical", "sym_eye_red_sticky", "sym_ear_pain_discharge"],
+      "symptomIds": [
+        "sym_eye_sudden_vision_chemical",
+        "sym_eye_red_sticky",
+        "sym_ear_pain_discharge"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / CDC", "referenceTitle": "Acute Eye & Ear Triage Guidance", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / CDC",
+        "referenceTitle": "Acute Eye & Ear Triage Guidance",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -309,11 +530,25 @@
     "shortDescription": "Heavy sweating, cramps, and weakness from heat require rapid cooling and ORS hydration; hot dry/flushed skin with confusion or fainting is life-threatening heatstroke.",
     "shortDescription_ur": "گرمی میں زیادہ پسینہ اور کمزوری میں ٹھنڈی جگہ اور او آر ایس ضروری ہے، جبکہ بہکی باتیں یا بے ہوشی جان لیوا ہیٹ اسٹروک ہے۔",
     "category": "MUSCULO_HEAT",
-    "commonSymptoms": ["Heavy sweating and dizziness (exhaustion)", "Or hot skin + confusion/fainting (heatstroke)"],
-    "associatedSymptoms": ["Muscle cramps", "Nausea", "Rapid pulse"],
-    "riskFactors": ["Outdoor summer heat", "Elderly without cooling", "Dehydration"],
+    "commonSymptoms": [
+      "Heavy sweating and dizziness (exhaustion)",
+      "Or hot skin + confusion/fainting (heatstroke)"
+    ],
+    "associatedSymptoms": [
+      "Muscle cramps",
+      "Nausea",
+      "Rapid pulse"
+    ],
+    "riskFactors": [
+      "Outdoor summer heat",
+      "Elderly without cooling",
+      "Dehydration"
+    ],
     "possibleSeverity": "HIGH",
-    "emergencyWarningSigns": ["Confusion, slurred speech, fits, or fainting", "Hot flushed skin with stopped sweating"],
+    "emergencyWarningSigns": [
+      "Confusion, slurred speech, fits, or fainting",
+      "Hot flushed skin with stopped sweating"
+    ],
     "appropriateFirstAid": "SEVERE_DEHYDRATION_SHOCK",
     "safeHomeCare": {
       "applicable": true,
@@ -324,10 +559,14 @@
       ],
       "steps_ur": [
         "فوری طور پر ٹھنڈی چھاؤں میں لٹائیں اور ٹانگیں ہلکی اونچی رکھیں۔",
-        "گردن، بغلوں اور رانوں پر ٹھنڈے گیلے کپڑے رکھ کر پنکھا چلائیں اور ہوش میں ہو تو آہستہ او آر ایس پلائیں۔"
+        "گردن، بغلوں اور رانوں پر ٹھنڈے گیلے کپڑے رکھ کر پنکھا چلائیں اور ہوش میں ہو تو آہستہ او آر ایس پلائیں۔",
+        "اگر مریض کو الجھن ہو یا قے آئے تو فوراً 1122 پر کال کریں۔"
       ]
     },
-    "avoidList": ["Giving fluids to a confused or drowsy person", "Continuing outdoor work in heat"],
+    "avoidList": [
+      "Giving fluids to a confused or drowsy person",
+      "Continuing outdoor work in heat"
+    ],
     "whenToConsultDoctor": "Consult doctor if fatigue persists next day.",
     "whenUrgentCare": "Go to clinic if unable to drink due to nausea/vomiting.",
     "whenEmergencyServices": "Call 1122 immediately for confusion, slurred speech, hot dry skin, fainting, or seizures.",
@@ -337,10 +576,19 @@
       "pregnancy": "Overheating risks fetal distress — cool immediately and seek care if dizzy."
     },
     "matchingRules": {
-      "symptomIds": ["sym_heat_stroke", "sym_heat_exhaustion"],
+      "symptomIds": [
+        "sym_heat_stroke",
+        "sym_heat_exhaustion"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO / NDMA", "referenceTitle": "Heat-Health Action Guidance", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / NDMA",
+        "referenceTitle": "Heat-Health Action Guidance",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -350,11 +598,26 @@
     "shortDescription": "Mild back strain or ankle sprain improves with gentle rest and wrapped cold packs; back pain with leg numbness, weakness, or bladder/bowel trouble is a spinal emergency.",
     "shortDescription_ur": "معمولی موچ یا کمر درد آرام اور ٹھنڈی پٹی سے بہتر ہوتا ہے، لیکن اگر ٹانگ سن ہو یا پیشاب کا قابو نہ رہے تو فوری ایمرجنسی ہے۔",
     "category": "MUSCULO_HEAT",
-    "commonSymptoms": ["Sore twisted ankle/joint", "Dull lower back ache after lifting"],
-    "associatedSymptoms": ["Mild swelling", "Stiffness after sitting"],
-    "riskFactors": ["Heavy lifting", "Uneven walking surface", "Sedentary posture"],
+    "commonSymptoms": [
+      "Sore twisted ankle/joint",
+      "Dull lower back ache after lifting"
+    ],
+    "associatedSymptoms": [
+      "Mild swelling",
+      "Stiffness after sitting"
+    ],
+    "riskFactors": [
+      "Heavy lifting",
+      "Uneven walking surface",
+      "Sedentary posture"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Leg numbness/weakness", "Groin/saddle numbness", "Loss of bladder/bowel control", "Unable to bear weight"],
+    "emergencyWarningSigns": [
+      "Leg numbness/weakness",
+      "Groin/saddle numbness",
+      "Loss of bladder/bowel control",
+      "Unable to bear weight"
+    ],
     "appropriateFirstAid": "HEAD_SPINAL_TRAUMA",
     "safeHomeCare": {
       "applicable": true,
@@ -363,10 +626,15 @@
         "For mild mechanical back ache, gentle short walks are safer than prolonged strict bed rest."
       ],
       "steps_ur": [
-        "معمولی موچ (بغیر سن ہونے کے): 24 سے 48 گھنٹے آرام دیں، کپڑے میں لپٹی برف سے 15 منٹ ٹھنڈی ٹکور کریں اور ٹخنے کو اونچا رکھیں۔"
+        "معمولی موچ (بغیر سن ہونے کے): 24 سے 48 گھنٹے آرام دیں، کپڑے میں لپٹی برف سے 15 منٹ ٹھنڈی ٹکور کریں اور ٹخنے کو اونچا رکھیں۔",
+        "معمولی کمر درد میں مکمل بیڈ ریسٹ کے بجائے مختصر ہلکی سیر زیادہ محفوظ ہے۔"
       ]
     },
-    "avoidList": ["Putting bare ice directly on skin", "Forceful massage/manipulation over acute fracture or spinal pain", "Strict bed rest >2 days for ordinary back strain"],
+    "avoidList": [
+      "Putting bare ice directly on skin",
+      "Forceful massage/manipulation over acute fracture or spinal pain",
+      "Strict bed rest >2 days for ordinary back strain"
+    ],
     "whenToConsultDoctor": "See a doctor if pain fails to improve after 5-7 days.",
     "whenUrgentCare": "Same-day X-ray if unable to take 4 steps on an injured ankle/foot.",
     "whenEmergencyServices": "Call 1122 / emergency immediately if groin numbness, leg weakness, or bladder/bowel loss occurs (cauda equina warning).",
@@ -376,10 +644,19 @@
       "pregnancy": "Pelvic/back pain with cramping or bleeding needs obstetric check."
     },
     "matchingRules": {
-      "symptomIds": ["sym_musc_sprain_strain", "sym_musc_back_nerve_weakness"],
+      "symptomIds": [
+        "sym_musc_sprain_strain",
+        "sym_musc_back_nerve_weakness"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / MedlinePlus", "referenceTitle": "Sprains, Strains & Back Red Flags", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / MedlinePlus",
+        "referenceTitle": "Sprains, Strains & Back Red Flags",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -389,11 +666,27 @@
     "shortDescription": "Low sugar (<70 mg/dL) needs immediate 15g fast sugar if awake or 1122 if drowsy; very high sugar (>=300) with vomiting or BP >=180/120 with organ warning signs requires emergency care.",
     "shortDescription_ur": "70 سے کم شوگر پر ہوش میں ہوں تو فوراً 15 گرام میٹھا لیں ورنہ 1122 بلائیں؛ 300 سے زائد شوگر + قے یا 180/120 بی پی + خطرے کی علامات فوری ایمرجنسی ہیں۔",
     "category": "CHRONIC_METABOLIC",
-    "commonSymptoms": ["Shaking, sweating, hunger (low sugar)", "Excessive thirst + vomiting (high sugar)", "Elevated BP reading"],
-    "associatedSymptoms": ["Blurred vision", "Headache", "Drowsiness"],
-    "riskFactors": ["Missed meals with diabetes medicine", "Missed BP/insulin doses", "Infection stress"],
+    "commonSymptoms": [
+      "Shaking, sweating, hunger (low sugar)",
+      "Excessive thirst + vomiting (high sugar)",
+      "Elevated BP reading"
+    ],
+    "associatedSymptoms": [
+      "Blurred vision",
+      "Headache",
+      "Drowsiness"
+    ],
+    "riskFactors": [
+      "Missed meals with diabetes medicine",
+      "Missed BP/insulin doses",
+      "Infection stress"
+    ],
     "possibleSeverity": "HIGH",
-    "emergencyWarningSigns": ["Drowsy/unable to swallow with low sugar", "Fruity breath/fast breathing + vomiting with high sugar", "BP >=180/120 + chest/stroke symptoms"],
+    "emergencyWarningSigns": [
+      "Drowsy/unable to swallow with low sugar",
+      "Fruity breath/fast breathing + vomiting with high sugar",
+      "BP >=180/120 + chest/stroke symptoms"
+    ],
     "appropriateFirstAid": "SEVERE_DEHYDRATION_SHOCK",
     "safeHomeCare": {
       "applicable": true,
@@ -406,7 +699,10 @@
         "بغیر درد کے ہائی بی پی میں 5 منٹ آرام سے بیٹھ کر دوبارہ چیک کریں اور ڈاکٹر سے رجوع کریں۔"
       ]
     },
-    "avoidList": ["NEVER pour juice/honey into an unconscious/drowsy hypoglycemia patient", "NEVER alter insulin or BP pills independently"],
+    "avoidList": [
+      "NEVER pour juice/honey into an unconscious/drowsy hypoglycemia patient",
+      "NEVER alter insulin or BP pills independently"
+    ],
     "whenToConsultDoctor": "Prompt doctor follow-up for recurring lows or sustained BP >=140/90.",
     "whenUrgentCare": "Same-day care for repeated readings >=180/120 or sugar >=300 mg/dL.",
     "whenEmergencyServices": "Call 1122 immediately for unconsciousness/confusion, vomiting with high sugar, or BP crisis with chest/neurological symptoms.",
@@ -416,10 +712,20 @@
       "pregnancy": "Strict same-day obstetric review for any BP spike >=140/90 or abnormal sugar in pregnancy."
     },
     "matchingRules": {
-      "symptomIds": ["sym_chronic_sugar_crisis", "sym_chronic_hypo_mild", "sym_chronic_bp_elevated"],
+      "symptomIds": [
+        "sym_chronic_sugar_crisis",
+        "sym_chronic_hypo_mild",
+        "sym_chronic_bp_elevated"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO / CDC", "referenceTitle": "Hypertension & Diabetes Acute Action Rules", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / CDC",
+        "referenceTitle": "Hypertension & Diabetes Acute Action Rules",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -429,11 +735,29 @@
     "shortDescription": "Infants unable to drink or with croup stridor, pregnant women with headache/vision/bleeding, and older adults with acute confusion (delirium) or post-fall hip pain require urgent hospital evaluation.",
     "shortDescription_ur": "دودھ نہ پیتا بچہ یا سیٹی والی کھانسی، دورانِ حمل سر درد/خون آنا، اور بزرگ میں اچانک غنودگی یا گرنے کے بعد کولہے کا درد فوری ہسپتال توجہ مانگتا ہے۔",
     "category": "PEDIATRIC_OLDER_PREGNANCY",
-    "commonSymptoms": ["Infant unable to breastfeed", "Child barking croup stridor", "Pregnancy headache/vision/bleeding", "Senior acute confusion or hip fall pain"],
-    "associatedSymptoms": ["Lethargy", "Swelling", "Inability to stand"],
-    "riskFactors": ["Age <5y", "Age >65y", "Pregnancy/postpartum period"],
+    "commonSymptoms": [
+      "Infant unable to breastfeed",
+      "Child barking croup stridor",
+      "Pregnancy headache/vision/bleeding",
+      "Senior acute confusion or hip fall pain"
+    ],
+    "associatedSymptoms": [
+      "Lethargy",
+      "Swelling",
+      "Inability to stand"
+    ],
+    "riskFactors": [
+      "Age <5y",
+      "Age >65y",
+      "Pregnancy/postpartum period"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Unable to drink", "Stridor at rest", "Pregnancy bleeding/vision changes/fits", "Sudden delirium"],
+    "emergencyWarningSigns": [
+      "Unable to drink",
+      "Stridor at rest",
+      "Pregnancy bleeding/vision changes/fits",
+      "Sudden delirium"
+    ],
     "appropriateFirstAid": "MATERNAL_EMERGENCY",
     "safeHomeCare": {
       "applicable": false,
@@ -442,7 +766,11 @@
       "noteWhenNotApplicable_en": "No safe home remedy — high-risk danger signs in infants, pregnant mothers, and older adults require direct hospital assessment immediately.",
       "noteWhenNotApplicable_ur": "گھریلو علاج پر انحصار نہ کریں — بچوں، حاملہ خواتین اور بزرگوں کی ان علامات میں فوری ہسپتال لے جائیں۔"
     },
-    "avoidList": ["Delaying emergency care overnight", "Lying late-pregnant mothers flat on their back (use LEFT side)", "Forcing fluids in a drowsy child/senior"],
+    "avoidList": [
+      "Delaying emergency care overnight",
+      "Lying late-pregnant mothers flat on their back (use LEFT side)",
+      "Forcing fluids in a drowsy child/senior"
+    ],
     "whenToConsultDoctor": "Immediate emergency / obstetric / pediatric evaluation.",
     "whenUrgentCare": "Same-hour hospital transfer.",
     "whenEmergencyServices": "Call Rescue 1122 immediately.",
@@ -452,10 +780,22 @@
       "pregnancy": "Transport on LEFT side with antenatal/BP records."
     },
     "matchingRules": {
-      "symptomIds": ["sym_peds_unable_drink", "sym_peds_croup_stridor", "sym_maternal_danger", "sym_elderly_delirium", "sym_elderly_fall_hip"],
+      "symptomIds": [
+        "sym_peds_unable_drink",
+        "sym_peds_croup_stridor",
+        "sym_maternal_danger",
+        "sym_elderly_delirium",
+        "sym_elderly_fall_hip"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "WHO / NHS", "referenceTitle": "IMCI Pediatric, Maternal & Older Adult Alerts", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / NHS",
+        "referenceTitle": "IMCI Pediatric, Maternal & Older Adult Alerts",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -465,11 +805,26 @@
     "shortDescription": "Recurring dull lower back pain triggered by prolonged standing, sweeping, bending forward, or lifting buckets — without leg numbness or bladder problems.",
     "shortDescription_ur": "زیادہ دیر کھڑے رہنے، جھک کر صفائی کرنے یا وزن اٹھانے سے بار بار اٹھنے والا کمر کا ہلکا درد (بغیر ٹانگ سن ہونے یا پیشاب کی رکاوٹ کے)۔",
     "category": "MUSCULO_HEAT",
-    "commonSymptoms": ["On-and-off lower back ache", "Stiffness after bending or kitchen chores"],
-    "associatedSymptoms": ["Fatigue after long housework", "Mild relief when lying with knees supported"],
-    "riskFactors": ["Prolonged standing", "Forward bending posture", "Weak core or low Vitamin D"],
+    "commonSymptoms": [
+      "On-and-off lower back ache",
+      "Stiffness after bending or kitchen chores"
+    ],
+    "associatedSymptoms": [
+      "Fatigue after long housework",
+      "Mild relief when lying with knees supported"
+    ],
+    "riskFactors": [
+      "Prolonged standing",
+      "Forward bending posture",
+      "Weak core or low Vitamin D"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Sudden groin numbness", "New leg weakness or foot drop", "Loss of urine/stool control", "Fever with spine tenderness"],
+    "emergencyWarningSigns": [
+      "Sudden groin numbness",
+      "New leg weakness or foot drop",
+      "Loss of urine/stool control",
+      "Fever with spine tenderness"
+    ],
     "appropriateFirstAid": "HEAD_SPINAL_TRAUMA",
     "safeHomeCare": {
       "applicable": true,
@@ -484,7 +839,11 @@
         "روزانہ ہلکی پیلوک اسٹریچ کریں اور سوتے وقت کروٹ لے کر گھٹنوں کے درمیان تکیہ رکھیں۔"
       ]
     },
-    "avoidList": ["Twisting waist while lifting heavy water buckets", "Strict flat bed rest for more than 2 days", "Rough forceful spine cracking by untrained bone-setters"],
+    "avoidList": [
+      "Twisting waist while lifting heavy water buckets",
+      "Strict flat bed rest for more than 2 days",
+      "Rough forceful spine cracking by untrained bone-setters"
+    ],
     "whenToConsultDoctor": "See a physician or physiotherapist if recurrent back pain lasts > 2 weeks despite ergonomic changes.",
     "whenUrgentCare": "Same-day care if fever, unexplained weight loss, or pain waking you from deep sleep occurs.",
     "whenEmergencyServices": "Call 1122 immediately for groin numbness, leg weakness, or loss of bladder/bowel control.",
@@ -494,11 +853,20 @@
       "pregnancy": "Use pregnancy support belt and avoid heavy lifting; report rhythmic lower cramping immediately."
     },
     "matchingRules": {
-      "symptomIds": ["sym_musc_housework_backache", "sym_musc_sprain_strain"],
+      "symptomIds": [
+        "sym_musc_housework_backache",
+        "sym_musc_sprain_strain"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / NICE", "referenceTitle": "Low Back Pain & Ergonomics Self-Management", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / NICE",
+        "referenceTitle": "Low Back Pain & Ergonomics Self-Management",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-27"
   },
   {
@@ -508,11 +876,26 @@
     "shortDescription": "Muscle knots around the neck/upper shoulders or wrist-thumb ache/tingling from kneading dough, wringing clothes, phone use, or stitching.",
     "shortDescription_ur": "آٹا گوندھنے، کپڑے نچوڑنے، سلائی یا موبائل/اسکرین کے زیادہ استعمال سے گردن، کندھوں اور کلائی میں درد یا سنسناہٹ۔",
     "category": "MUSCULO_HEAT",
-    "commonSymptoms": ["Neck/shoulder stiffness", "Wrist or thumb ache on gripping", "Mild hand tingling at night"],
-    "associatedSymptoms": ["Tension headache", "Tight upper back"],
-    "riskFactors": ["Repetitive hand chores", "High pillow neck strain", "Downward phone posture"],
+    "commonSymptoms": [
+      "Neck/shoulder stiffness",
+      "Wrist or thumb ache on gripping",
+      "Mild hand tingling at night"
+    ],
+    "associatedSymptoms": [
+      "Tension headache",
+      "Tight upper back"
+    ],
+    "riskFactors": [
+      "Repetitive hand chores",
+      "High pillow neck strain",
+      "Downward phone posture"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Pain radiating down left arm with chest pressure or sweat", "Fever with rigid neck", "Sudden arm paralysis"],
+    "emergencyWarningSigns": [
+      "Pain radiating down left arm with chest pressure or sweat",
+      "Fever with rigid neck",
+      "Sudden arm paralysis"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -527,7 +910,11 @@
         "سوتے وقت درمیانہ تکیہ استعمال کریں تاکہ گردن زیادہ اونچی نہ رہے۔"
       ]
     },
-    "avoidList": ["Sleeping propped on two stacked pillows", "Forceful neck snapping/cracking", "Ignoring left arm pain accompanied by chest tightness"],
+    "avoidList": [
+      "Sleeping propped on two stacked pillows",
+      "Forceful neck snapping/cracking",
+      "Ignoring left arm pain accompanied by chest tightness"
+    ],
     "whenToConsultDoctor": "Consult a doctor if wrist weakness drops objects or neck pain persists > 2 weeks.",
     "whenUrgentCare": "Same-day assessment if shooting electric pain down the arm causes grip weakness.",
     "whenEmergencyServices": "Call 1122 immediately if neck/arm pain is paired with chest tightness, sweating, or fever + stiff neck.",
@@ -537,11 +924,20 @@
       "pregnancy": "Pregnancy fluid retention often triggers temporary carpal tunnel wrist tingling — elevate hands and use neutral wrist rest."
     },
     "matchingRules": {
-      "symptomIds": ["sym_musc_neck_shoulder_tension", "sym_musc_wrist_carpal"],
+      "symptomIds": [
+        "sym_musc_neck_shoulder_tension",
+        "sym_musc_wrist_carpal"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / AAOS", "referenceTitle": "Cervicalgia & Repetitive Strain Care", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / AAOS",
+        "referenceTitle": "Cervicalgia & Repetitive Strain Care",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-27"
   },
   {
@@ -551,11 +947,25 @@
     "shortDescription": "Intermittent joint stiffness and aching (often morning knees, hips, or fingers < 30 minutes) worsened by cold drafts or climbing stairs.",
     "shortDescription_ur": "سرد ہوا، نمی یا سیڑھیاں چڑھنے پر گھٹنوں، کولہوں یا انگلیوں میں صبح کے وقت جکڑن اور ہلکا درد۔",
     "category": "MUSCULO_HEAT",
-    "commonSymptoms": ["Morning knee/joint stiffness", "Cold-draft aching", "Creaking on stairs"],
-    "associatedSymptoms": ["Mild swelling without high fever"],
-    "riskFactors": ["Winter air/cold drafts", "Age > 45", "Squatting on low floor stools"],
+    "commonSymptoms": [
+      "Morning knee/joint stiffness",
+      "Cold-draft aching",
+      "Creaking on stairs"
+    ],
+    "associatedSymptoms": [
+      "Mild swelling without high fever"
+    ],
+    "riskFactors": [
+      "Winter air/cold drafts",
+      "Age > 45",
+      "Squatting on low floor stools"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Single hot, red swollen joint with fever (septic arthritis)", "Sudden inability to bear weight", "Locked knee"],
+    "emergencyWarningSigns": [
+      "Single hot, red swollen joint with fever (septic arthritis)",
+      "Sudden inability to bear weight",
+      "Locked knee"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -570,7 +980,11 @@
         "گھٹنوں پر دباؤ کم کرنے کے لیے اونچی کرسی یا کموڈ استعمال کریں۔"
       ]
     },
-    "avoidList": ["Kneeling or sitting cross-legged on cold floors for long periods", "Daily unmonitored NSAID painkillers (stomach/kidney risk)", "High-impact jumping"],
+    "avoidList": [
+      "Kneeling or sitting cross-legged on cold floors for long periods",
+      "Daily unmonitored NSAID painkillers (stomach/kidney risk)",
+      "High-impact jumping"
+    ],
     "whenToConsultDoctor": "Consult a clinician if stiffness lasts > 60 minutes daily or multiple joints swell symmetrically.",
     "whenUrgentCare": "Same-day care if one joint suddenly becomes hot, bright red, agonizing, and accompanied by fever.",
     "whenEmergencyServices": "Emergency care if unable to stand after injury or high fever with acutely swollen joint.",
@@ -580,10 +994,18 @@
       "pregnancy": "Safe joint warmth and flat posture stretches help late-pregnancy hip/knee pressure."
     },
     "matchingRules": {
-      "symptomIds": ["sym_musc_cold_joint_knee"],
+      "symptomIds": [
+        "sym_musc_cold_joint_knee"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NICE / Versus Arthritis UK", "referenceTitle": "Osteoarthritis Cold Flare Self-Care", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NICE / Versus Arthritis UK",
+        "referenceTitle": "Osteoarthritis Cold Flare Self-Care",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-27"
   }
 ]

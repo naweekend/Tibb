@@ -1,28 +1,34 @@
-# Tibb (طب) — Security, Cryptography & Clinical Safety Policy
+# Security and clinical safety
 
-## 1. Zero-Cloud, Zero-Leak Architecture
-- **100% On-Device Execution:** All symptom triage, emergency red-flag evaluation, hospital Haversine routing, lab biomarker checks, and daily wellness tracking execute locally in the browser or Capacitor Android WebView.
-- **Strict Content Security Policy (`server.ts`):**
-  - `default-src 'self'`
-  - `connect-src 'self' data: blob:` (blocks third-party telemetry, analytics, and external LLM/API calls)
-  - `object-src 'none'`
-  - `X-Content-Type-Options: nosniff` & `Referrer-Policy: no-referrer`
-- **No External AI Keys:** No `GEMINI_API_KEY` or third-party AI SDKs exist anywhere in the runtime or bundle.
+## Reporting a vulnerability
+Please **do not** open a public issue for security problems. Use GitHub's private vulnerability reporting (*Security → Report a vulnerability*) on this repository. Include steps to reproduce and the affected version. We aim to acknowledge reports within 7 days.
 
-## 2. Local Vault Cryptography (`src/db/encryptedVault.ts`)
-- **Key Derivation:** Per-account `PBKDF2-HMAC-SHA256` (`600,000` iterations) from the user's PIN/passphrase and random salt.
-- **Record Encryption:** Every stored record (`PROFILE`, `EPISODE`, `LAB`, `ALARM`, `THREAD`, `REPORT`, `WELLNESS`) is encrypted with `AES-GCM-256`, binding `accountId` into Additional Authenticated Data (AAD) so records cannot be decrypted across accounts.
-- **Backup & Erasure:**
-  - Encrypted `.tibb-backup` export/restore protected by a user-supplied passphrase.
-  - 1-click **Permanently Delete This Account & Data** wipes all IndexedDB vault tables and local audit logs.
+## 1. Zero-cloud architecture
+- All triage, emergency evaluation, routing, lab checks and daily tracking run on the device (browser or Capacitor WebView).
+- No external AI SDKs, API keys, analytics or telemetry.
+- The optional Node host sets: `default-src 'self'`, `connect-src 'self' data: blob:`, `object-src 'none'`, `base-uri 'self'`, `frame-ancestors 'self'`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`, and HSTS in production. In production, inline and eval script execution is not allowed.
+- Static hosting via Netlify adds `nosniff`, `Referrer-Policy` and a restrictive `Permissions-Policy` (`netlify.toml`).
 
-## 3. Clinical Safety & Anti-Hallucination Guards
-- **Emergency-First Override (`triageEngine.ts`, `offlineMedicalEngine.ts`):** `18` WHO IMCI/ETAT red-flag emergency categories always execute before any mild condition matching.
-- **DRAP Antimicrobial Stewardship (`drap_blocklist.json`):** Automatically blocks prescription antibiotics, Pakistani brand names, and drug dosages.
-- **Pediatric & Non-Diagnostic Guards:** Blocks honey recommendations for infants under 12 months and enforces strictly non-diagnostic screening wording (`verifyAgainstClinicalGroundTruth()`).
-- **Input Sanitization & PII Scrubbing:** Uses `DOMPurify`, Unicode BiDi override stripping, and `containsPii()` regex detection for Pakistani CNICs, phone numbers, and emails.
+## 2. Encrypted vault (`src/db/encryptedVault.ts`)
+- **Key derivation:** per-account PBKDF2-HMAC-SHA256 with 600,000 iterations from the user's PIN or passphrase and a random salt.
+- **Encryption:** every record (`PROFILE`, `EPISODE`, `LAB`, `ALARM`, `THREAD`, `REPORT`, `WELLNESS`) is encrypted with AES-GCM-256. The account ID is bound into the Additional Authenticated Data, so a record cannot be decrypted under another account.
+- **Lockout:** repeated failed unlocks are rate-limited and logged locally.
+- **Backup and erasure:** passphrase-protected `.tibb-backup` export and restore; one-tap permanent wipe of all vault tables and local audit logs.
+- **Limits:** a weak PIN weakens protection; a lost passphrase cannot be recovered; a rooted or compromised device can read memory while the app is unlocked.
 
-## 4. Android Native Permissions (`android-native-kit/AndroidManifest.xml`)
-- `allowBackup="false"` and `fullBackupContent="false"` prevent unencrypted Android cloud backups of health data.
-- `usesCleartextTraffic="false"` enforces HTTPS scheme inside the local Capacitor WebView.
-- `INTERNET` is declared solely for Capacitor's local `https://localhost` WebView bridge; all clinical features operate in **Airplane Mode**.
+## 3. Clinical safety guards
+- **Emergency-first:** 18 WHO IMCI / ETAT red-flag rules always run before condition matching.
+- **DRAP stewardship:** antibiotics, Pakistani brand names and restricted drug classes (174 terms) are blocked from patient notes and never recommended. No dosages are produced.
+- **Pediatric guards:** honey advice is removed for infants under 12 months; age-banded breathing-rate and danger-sign thresholds; the child danger-sign protocol is shown only to children.
+- **Non-diagnostic wording:** enforced by `verifyAgainstClinicalGroundTruth()`.
+- **Input handling:** DOMPurify sanitising and Unicode bidi-override stripping on free text; the symptom matcher was fuzz-tested with 5,000 random profiles and hostile text (200,000 characters, nested patterns, control characters) with no crashes and every run under 200 ms.
+
+## 4. Android
+- `allowBackup=false` and `usesCleartextTraffic=false`; applied by `scripts/prepare-android.mjs`.
+- `INTERNET` is declared only because Capacitor loads the bundle from a local `https://localhost` origin. The app makes no outbound requests; all clinical features work in Airplane Mode.
+- The camera is used only for the optional heart-rate estimate; frames are processed in memory and never leave the device.
+
+## 5. Known limitations
+- The rule base is compiled from public guidance and has not been individually reviewed by a licensed clinician.
+- Hospital data may become outdated.
+- Keyword-based free-text matching can miss unusual phrasing.

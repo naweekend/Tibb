@@ -78,7 +78,7 @@ export const AuthLockScreen: React.FC<AuthLockScreenProps> = ({
   return (
     <div
       dir={isUrdu ? 'rtl' : 'ltr'}
-      className="min-h-screen bg-transparent text-[var(--ink)] flex flex-col justify-between p-4 sm:p-8"
+      className="min-h-dvh bg-transparent text-[var(--ink)] flex flex-col justify-between px-4 sm:px-8 pt-[calc(1rem+var(--sat))] pb-[calc(1rem+var(--sab))]"
     >
       <header className="w-full max-w-6xl mx-auto flex items-center justify-between gap-4">
         <div className="flex items-baseline gap-2.5">

@@ -1,0 +1,70 @@
+# Builds Tibb.apk in the cloud (no Android Studio needed) and attaches it to a GitHub Release.
+# How to use:  Actions tab -> "Build Tibb APK" -> Run workflow   (or push a tag like v1.0.0)
+name: Build Tibb APK
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Run tests (engine, safety guards, vault, clinical validation)
+        run: npm test
+
+      - name: Build web app
+        run: npm run build
+
+      - name: Add Android platform (first run only)
+        run: |
+          if [ ! -d android ]; then npx cap add android; fi
+
+      - name: Patch manifest permissions and sync web assets
+        run: |
+          node scripts/prepare-android.mjs
+          npx cap sync android
+
+      - name: Assemble debug APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Rename APK
+        run: |
+          mkdir -p out
+          cp android/app/build/outputs/apk/debug/app-debug.apk out/Tibb.apk
+          ls -lh out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tibb-apk
+          path: out/Tibb.apk
+
+      - name: Publish GitHub Release (tag builds only)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: out/Tibb.apk
+          generate_release_notes: true

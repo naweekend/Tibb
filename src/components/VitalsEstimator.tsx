@@ -80,7 +80,7 @@ export const VitalsEstimator: React.FC<VitalsEstimatorProps> = ({
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const rafRef = useRef<number | null>(null);
-  const scanDeadlineTimerRef = useRef<number | null>(null);
+  const scanTimeoutTimerRef = useRef<number | null>(null);
   const bestFallbackBpmRef = useRef<number | null>(null);
   const ppgFramesRef = useRef<PpgSampleFrame[]>([]);
   const lastEvalCountRef = useRef<number>(0);
@@ -99,9 +99,9 @@ export const VitalsEstimator: React.FC<VitalsEstimatorProps> = ({
       window.cancelAnimationFrame(rafRef.current);
       rafRef.current = null;
     }
-    if (scanDeadlineTimerRef.current !== null) {
-      window.clearInterval(scanDeadlineTimerRef.current);
-      scanDeadlineTimerRef.current = null;
+    if (scanTimeoutTimerRef.current !== null) {
+      window.clearInterval(scanTimeoutTimerRef.current);
+      scanTimeoutTimerRef.current = null;
     }
     if (streamRef.current) {
       streamRef.current.getTracks().forEach((t) => {
@@ -151,23 +151,6 @@ export const VitalsEstimator: React.FC<VitalsEstimatorProps> = ({
       return;
     }
 
-    // Explicitly query & request camera permission (triggers native Android prompt in Capacitor WebView)
-    try {
-      if (navigator.permissions && navigator.permissions.query) {
-        const permStatus = await navigator.permissions.query({ name: 'camera' as PermissionName });
-        if (permStatus.state === 'denied') {
-          setCameraError(
-            isUrdu
-              ? 'کیمرہ کی اجازت بند ہے — فون کی سیٹنگز میں جا کر Tibb کو کیمرہ کی اجازت دیں۔'
-              : 'Camera permission is blocked. Open your phone Settings → Apps → Tibb → Permissions and allow Camera.'
-          );
-          return;
-        }
-      }
-    } catch {
-      // permissions.query not supported for camera on some browsers — continue to getUserMedia which will prompt
-    }
-
     try {
       let stream: MediaStream;
       try {
@@ -212,8 +195,8 @@ export const VitalsEstimator: React.FC<VitalsEstimatorProps> = ({
       setCameraRunning(true);
       const tOrigin = performance.now();
 
-      // Explicit 15s deadline so PPG resolves quickly or auto-resets cleanly
-      scanDeadlineTimerRef.current = window.setInterval(() => {
+      // Explicit 15s timeout so PPG resolves quickly or auto-resets cleanly
+      scanTimeoutTimerRef.current = window.setInterval(() => {
         const elapsed = Math.floor((performance.now() - tOrigin) / 1000);
         setScanElapsedSec(Math.min(MAX_CAMERA_SCAN_SEC, elapsed));
         if (elapsed >= MAX_CAMERA_SCAN_SEC) {
@@ -302,17 +285,12 @@ export const VitalsEstimator: React.FC<VitalsEstimatorProps> = ({
       };
 
       rafRef.current = window.requestAnimationFrame(sampleLoop);
-    } catch (err) {
+    } catch {
       stopCameraScan();
-      const isDenied = err instanceof DOMException && (err.name === 'NotAllowedError' || err.name === 'PermissionDeniedError');
       setCameraError(
-        isDenied
-          ? isUrdu
-            ? 'کیمرہ کی اجازت نہیں ملی — فون کی سیٹنگز میں جا کر Tibb کو کیمرہ کی اجازت دیں، پھر دوبارہ کوشش کریں۔'
-            : 'Camera permission denied. Go to phone Settings → Apps → Tibb → Permissions → allow Camera, then try again.'
-          : isUrdu
-            ? 'کیمرہ شروع نہیں ہو سکا — ٹیپ کاؤنٹر استعمال کریں۔'
-            : 'Could not start camera. Use Breath & Pulse Tap counter.'
+        isUrdu
+          ? 'کیمرہ اجازت نہیں ملی — براہ کرم کیمرہ آن کریں یا ٹیپ کاؤنٹر استعمال کریں۔'
+          : 'Camera permission declined. Allow camera access or use Breath & Pulse Tap.'
       );
     }
   };

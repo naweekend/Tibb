@@ -695,7 +695,7 @@ export const HomeHubDashboard: React.FC<HomeHubDashboardProps> = ({
                     style={{ width: `${Math.max(4, Math.min(100, readiness.score))}%` }}
                   />
                 </div>
-                <div className="grid grid-cols-4 gap-1.5 text-[10px] font-medium text-[#E3DCF4]/90">
+                <div className="grid grid-cols-4 gap-1.5 text-[11px] font-medium text-[#E3DCF4]/90">
                   <div className="truncate">{isUrdu ? 'قدم' : 'Steps'}: {stepPct}%</div>
                   <div className="truncate">{isUrdu ? 'پانی' : 'Water'}: {readiness.hydrationPct}%</div>
                   <div className="truncate">{isUrdu ? 'غذا' : 'Meals'}: {readiness.mealsPct}%</div>
@@ -1264,7 +1264,7 @@ export const HomeHubDashboard: React.FC<HomeHubDashboardProps> = ({
                           className="rounded-xl bg-white/10 border border-white/15 px-3 py-2.5 flex items-center justify-between gap-2"
                         >
                           <div className="min-w-0">
-                            <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider text-[#D7C8F6]">
+                            <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#D7C8F6]">
                               {fac.sectorType === 'PRIVATE' ? (
                                 <Building2 className="h-3 w-3 shrink-0" />
                               ) : (
@@ -1464,7 +1464,7 @@ export const HomeHubDashboard: React.FC<HomeHubDashboardProps> = ({
 
       {/* FOCUSED DAILY DOCTOR CHECK-IN MODAL */}
       {checkInModalOpen && (
-        <div className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 pb-[var(--sab)] pt-[var(--sat)] sm:p-4">
           <form
             id="daily-checkin-form"
             onSubmit={handleSaveDoctorCheckIn}

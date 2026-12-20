@@ -27,6 +27,7 @@ import {
   computeWorkoutSafetyCeiling,
   describePlanAdaptations,
   generatePersonalizedPlan,
+  dailyMenuSeed,
   scaleExerciseByComfort,
 } from '../data/remediesAndPlans';
 import { AppLocale } from '../data/trilingual';
@@ -39,7 +40,7 @@ import type {
   HomeRemedyItem,
   WellnessGoal,
 } from '../types/clinical';
-import { UnitSystem, formatWeightDisplay, kgToLbs } from '../utils/healthMath';
+import { UnitSystem, formatWeightDisplay, getLocalDateKey, kgToLbs } from '../utils/healthMath';
 import { ExerciseClayMotion, MealClayVisual, resolveExerciseDemoMode } from './FacelessClayArt';
 
 interface WellnessCoachViewProps {
@@ -99,6 +100,8 @@ export const WellnessCoachView: React.FC<WellnessCoachViewProps> = ({
   );
   const [generating, setGenerating] = useState(false);
   const [menuVariationSeed, setMenuVariationSeed] = useState(0);
+  // The menu rotates automatically each local day (offline, deterministic); Shuffle adds to it.
+  const dayRotation = dailyMenuSeed();
   const [showAllMeals, setShowAllMeals] = useState(false);
   const [focusedMealIdx, setFocusedMealIdx] = useState(0);
   const [activeExerciseIdx, setActiveExerciseIdx] = useState(0);
@@ -145,11 +148,28 @@ export const WellnessCoachView: React.FC<WellnessCoachViewProps> = ({
   const [remedyCat, setRemedyCat] = useState<'ALL' | HomeRemedyItem['category']>('ALL');
 
   const fallbackWithAlts = useMemo(
-    () => buildPersonalizedPlanOffline(person, selectedGoals, menuVariationSeed, cuisinePreference),
-    [person, selectedGoals, menuVariationSeed, cuisinePreference]
+    () => buildPersonalizedPlanOffline(person, selectedGoals, menuVariationSeed + dayRotation, cuisinePreference),
+    [person, selectedGoals, menuVariationSeed, dayRotation, cuisinePreference]
   );
 
   const adaptationBadges = useMemo(() => describePlanAdaptations(person), [person]);
+
+  // Daily freshness: a stored plan generated on an earlier calendar day is rebuilt with today's menu.
+  // Water and step goals the user set are left untouched. Rebuilding stamps today's date, so this runs once per day.
+  const storedPlanStamp = wellness.plan?.generatedAtIso;
+  useEffect(() => {
+    if (!wellness.plan || !storedPlanStamp) return;
+    const stamped = new Date(storedPlanStamp);
+    if (Number.isNaN(stamped.getTime()) || getLocalDateKey(stamped) === getLocalDateKey()) return;
+    const refreshed = buildPersonalizedPlanOffline(
+      person,
+      wellness.plan.goals && wellness.plan.goals.length > 0 ? wellness.plan.goals : selectedGoals,
+      menuVariationSeed + dayRotation,
+      wellness.plan.cuisinePreference ?? cuisinePreference
+    );
+    void onUpdateWellness({ ...wellness, plan: refreshed, updatedAtIso: new Date().toISOString() });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [storedPlanStamp, person.id]);
 
   const activePlan = useMemo(() => {
     if (!wellness.plan) return fallbackWithAlts;
@@ -261,7 +281,7 @@ export const WellnessCoachView: React.FC<WellnessCoachViewProps> = ({
     const updatedPlan = buildPersonalizedPlanOffline(
       person,
       selectedGoals,
-      menuVariationSeed,
+      menuVariationSeed + dayRotation,
       nextCuisine
     );
     await onUpdateWellness({
@@ -282,7 +302,7 @@ export const WellnessCoachView: React.FC<WellnessCoachViewProps> = ({
       const nextPlan = await generatePersonalizedPlan(
         person,
         selectedGoals,
-        nextSeed,
+        nextSeed + dayRotation,
         cuisinePreference
       );
       await onUpdateWellness({
@@ -327,7 +347,7 @@ export const WellnessCoachView: React.FC<WellnessCoachViewProps> = ({
     const rotated = buildPersonalizedPlanOffline(
       person,
       selectedGoals,
-      nextSeed,
+      nextSeed + dayRotation,
       cuisinePreference
     );
     await onUpdateWellness({
@@ -705,7 +725,7 @@ export const WellnessCoachView: React.FC<WellnessCoachViewProps> = ({
                         }`}
                       >
                         <span
-                          className={`w-4 h-4 rounded-full text-[10px] font-bold flex items-center justify-center shrink-0 ${
+                          className={`w-4 h-4 rounded-full text-[11px] font-bold flex items-center justify-center shrink-0 ${
                             done
                               ? 'bg-[#2C194D] text-white dark:bg-white dark:text-[#22143A]'
                               : 'border border-current/40'
@@ -1006,7 +1026,7 @@ export const WellnessCoachView: React.FC<WellnessCoachViewProps> = ({
                     <span className={`text-xs font-bold leading-tight ${isUrdu ? 'font-urdu text-sm' : ''}`}>
                       {isUrdu ? opt.ur : opt.en}
                     </span>
-                    <span className={`text-[10px] leading-tight mt-0.5 ${active ? 'text-white/85 dark:text-[#22143A]/80' : 'text-[var(--muted)]'}`}>
+                    <span className={`text-[11px] leading-tight mt-0.5 ${active ? 'text-white/85 dark:text-[#22143A]/80' : 'text-[var(--muted)]'}`}>
                       {lockedOut ? (isUrdu ? 'صحت حفاظت' : 'Safety capped') : isUrdu ? opt.subUr : opt.subEn}
                     </span>
                   </button>

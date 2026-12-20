@@ -14,6 +14,11 @@ const config: CapacitorConfig = {
     webContentsDebuggingEnabled: false,
   },
   plugins: {
+    // Edge-to-edge: Capacitor injects --safe-area-inset-* CSS variables; the app pads its header and
+    // bottom navigation with them (see --sat / --sab in src/index.css).
+    SystemBars: {
+      insetsHandling: 'css',
+    },
     LocalNotifications: {
       smallIcon: 'ic_launcher',
       iconColor: '#2C194D',

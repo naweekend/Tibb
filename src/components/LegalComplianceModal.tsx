@@ -29,7 +29,7 @@ export const LegalComplianceModal: React.FC<LegalComplianceModalProps> = ({
       role="dialog"
       aria-modal="true"
       aria-label={isUrdu ? 'رازداری اور قانونی ضوابط' : 'Privacy, Terms & Data Control'}
-      className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto"
+      className="fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center px-4 pt-[calc(1rem+var(--sat))] pb-[calc(1rem+var(--sab))] overflow-y-auto"
     >
       <div
         dir={isUrdu ? 'rtl' : 'ltr'}
@@ -85,32 +85,14 @@ export const LegalComplianceModal: React.FC<LegalComplianceModalProps> = ({
           </section>
 
           <section className="rounded-2xl border border-[var(--border)] p-4 space-y-3">
-            <div className="flex items-start justify-between gap-4">
-              <div>
-                <h3 className="text-sm font-semibold text-[var(--ink)]">
-                  {isUrdu ? '3. گمنام عوامی صحت شماریات (اختیاری)' : '3. Anonymous Public Health Telemetry (Opt-In)'}
-                </h3>
-                <p className="mt-1">
-                  {isUrdu
-                    ? 'کوکیز یا اشتہاری ٹریکرز استعمال نہیں ہوتے۔ صرف آپ کی اجازت سے گمنام ضلع سطح کے اعدادوشمار (بغیر نام یا فون) بھیجے جا سکتے ہیں۔'
-                    : 'Zero third-party cookies or ad scripts run in Tibb. Only if you opt in below, anonymized non-PII district triage counts (k-anonymized >= 10) may sync when online.'}
-                </p>
-              </div>
-              <button
-                type="button"
-                role="switch"
-                aria-checked={telemetryConsent}
-                onClick={() => onChangeTelemetryConsent(!telemetryConsent)}
-                className={`min-h-[40px] px-4 rounded-full text-xs font-semibold shrink-0 tactile-press inline-flex items-center gap-1.5 ${
-                  telemetryConsent
-                    ? 'azure-pill-active'
-                    : 'border border-[var(--border)] text-[var(--ink)]'
-                }`}
-              >
-                {telemetryConsent && <Check className="h-3.5 w-3.5" />}
-                {telemetryConsent ? (isUrdu ? 'فعال' : 'Accepted') : isUrdu ? 'بند' : 'Off (Default)'}
-              </button>
-            </div>
+            <h3 className="text-sm font-semibold text-[var(--ink)]">
+              {isUrdu ? '3. کوئی ڈیٹا آپ کے فون سے باہر نہیں جاتا' : '3. No Data Leaves Your Device'}
+            </h3>
+            <p className="mt-1">
+              {isUrdu
+                ? 'طب میں کوکیز، اشتہاری ٹریکرز، اینالیٹکس یا کلاؤڈ سنک نہیں ہے۔ آپ کا درج کیا ہوا کوئی ڈیٹا کہیں نہیں بھیجا جاتا۔'
+                : 'Tibb has no cookies, ad scripts, analytics or cloud sync. Nothing you enter is ever sent anywhere.'}
+            </p>
           </section>
 
           {onWipeLocalData && (

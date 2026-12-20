@@ -496,8 +496,8 @@ export const PersonOnboardingModal: React.FC<PersonOnboardingModalProps> = ({
   };
 
   const containerClasses = fullPage
-    ? 'min-h-screen bg-[var(--bg)] text-[var(--ink)] flex items-center justify-center p-4 sm:p-8'
-    : 'fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto';
+    ? 'min-h-dvh bg-[var(--bg)] text-[var(--ink)] flex items-center justify-center px-4 sm:px-8 pt-[calc(1rem+var(--sat))] pb-[calc(1rem+var(--sab))]'
+    : 'fixed inset-0 z-50 bg-[#140C26]/75 backdrop-blur-xs flex items-center justify-center px-4 pt-[calc(1rem+var(--sat))] pb-[calc(1rem+var(--sab))] overflow-y-auto';
 
   const completionPct = step * 25;
   const effectiveDisplayGoals = selectedGoals.length > 0 ? selectedGoals : [bmiInfo.recommendedGoal];

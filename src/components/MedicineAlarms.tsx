@@ -26,6 +26,7 @@ import {
 import { playClinicalChime, speakOfflineGuidance, unlockOfflineAudio } from '../engine/audioFeedback';
 import { PatientProfile } from '../engine/triageEngine';
 import { formatTime12h, getLocalDateKey, parse24hTo12h, to24hTime } from '../utils/healthMath';
+import { stableNotificationId } from '../utils/notificationIds';
 
 interface MedicineAlarmsProps {
   locale: AppLocale;
@@ -168,7 +169,7 @@ export const MedicineAlarms: React.FC<MedicineAlarmsProps> = ({
                   : 'Tibb Medicine Reminder';
         const notifs: Parameters<typeof LocalNotifications.schedule>[0]['notifications'] = [
           {
-            id: Math.floor(Math.random() * 100000),
+            id: stableNotificationId(alarm.id, 0),
             channelId: 'tibb_reminders',
             title: `${titlePrefix} — ${alarm.patientName}`,
             body: alarm.medicineLabel,
@@ -182,7 +183,7 @@ export const MedicineAlarms: React.FC<MedicineAlarmsProps> = ({
         if (frequency === 'TWICE_DAILY' && alarm.secondTime24h) {
           const [h2, m2] = alarm.secondTime24h.split(':');
           notifs.push({
-            id: Math.floor(Math.random() * 100000),
+            id: stableNotificationId(alarm.id, 1),
             channelId: 'tibb_reminders',
             title: `${titlePrefix} (2nd Dose) — ${alarm.patientName}`,
             body: alarm.medicineLabel,

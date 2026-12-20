@@ -33,7 +33,9 @@ describe('Offline Clinical Server, Security Headers & Legacy AI API Removal', ()
     expect(res.status).toBe(200);
     const csp = res.headers.get('content-security-policy') ?? '';
     expect(csp).toContain("default-src 'self'");
-    expect(csp).toContain('https://aistudio.google.com');
+    expect(csp).toContain("frame-ancestors 'self'");
+    expect(csp).toContain("connect-src 'self' data: blob:");
+    expect(csp).not.toContain('aistudio');
     expect(res.headers.get('x-frame-options')).toBeNull();
     expect(res.headers.get('x-content-type-options')).toBe('nosniff');
 

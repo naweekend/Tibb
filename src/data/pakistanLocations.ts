@@ -637,6 +637,11 @@ export const PAKISTAN_LOCATIONS: OfflineLocationEntry[] = [
   { id: 'loc_yazman_cholistan', label: 'Bahawalpur — Yazman / Cholistan / Derawar', district: 'Bahawalpur', tehsil: 'Yazman', province: 'Punjab', lat: 29.1212, lng: 71.7458, keywords: ['yazman', 'cholistan', 'derawar'] },
   { id: 'loc_taunsa_dgk', label: 'Dera Ghazi Khan — Taunsa Sharif / Fort Munro', district: 'Dera Ghazi Khan', tehsil: 'Taunsa / Koh-e-Suleman', province: 'Punjab', lat: 30.7094, lng: 70.6508, keywords: ['taunsa', 'fort munro'] },
   { id: 'loc_kel_taobat', label: 'Neelum Upper — Kel / Arang Kel / Taobat', district: 'Neelum', tehsil: 'Sharda / Kel', province: 'AJK', lat: 34.8256, lng: 74.3458, keywords: ['kel', 'arang kel', 'taobat'] },
+  { id: 'loc_fix_mastung', label: 'Mastung — Mastung City', district: 'Mastung', tehsil: 'Mastung City', province: 'Balochistan', lat: 29.7997, lng: 66.8455, keywords: ["mastung"] },
+  { id: 'loc_fix_kharan', label: 'Kharan — Kharan City', district: 'Kharan', tehsil: 'Kharan City', province: 'Balochistan', lat: 28.5833, lng: 65.4167, keywords: ["kharan"] },
+  { id: 'loc_fix_layyah', label: 'Layyah — Layyah City', district: 'Layyah', tehsil: 'Layyah City', province: 'Punjab', lat: 30.9613, lng: 70.939, keywords: ["layyah"] },
+  { id: 'loc_fix_rajanpur', label: 'Rajanpur — Rajanpur City', district: 'Rajanpur', tehsil: 'Rajanpur City', province: 'Punjab', lat: 29.1041, lng: 70.3297, keywords: ["rajanpur"] },
+  { id: 'loc_fix_jamshoro', label: 'Jamshoro — Jamshoro', district: 'Jamshoro', tehsil: 'Jamshoro', province: 'Sindh', lat: 25.4326, lng: 68.2683, keywords: ["jamshoro"] },
 ];
 
 export function searchOfflineLocations(query: string, limit?: number): OfflineLocationEntry[] {

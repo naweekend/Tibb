@@ -6,11 +6,28 @@
     "shortDescription": "A common, dull, band-like ache across the forehead or back of the head often linked to dehydration, eye strain, skipped meals, or poor sleep.",
     "shortDescription_ur": "پیشانی یا سر کے پچھلے حصے میں ہلکا دباؤ والا درد جو عموماً پانی کی کمی، نیند کی کمی یا تھکن کی وجہ سے ہوتا ہے۔",
     "category": "HEAD_NEURO",
-    "commonSymptoms": ["Dull pressing ache on both sides of head", "Tightness in neck or shoulder muscles"],
-    "associatedSymptoms": ["Fatigue", "Screen eye strain", "Mild hunger or dehydration"],
-    "riskFactors": ["Long screen exposure", "Stress", "Skipped meals", "Dehydration"],
+    "commonSymptoms": [
+      "Dull pressing ache on both sides of head",
+      "Tightness in neck or shoulder muscles"
+    ],
+    "associatedSymptoms": [
+      "Fatigue",
+      "Screen eye strain",
+      "Mild hunger or dehydration"
+    ],
+    "riskFactors": [
+      "Long screen exposure",
+      "Stress",
+      "Skipped meals",
+      "Dehydration"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Explosive thunderclap onset", "Fever with stiff neck", "Sudden face/arm weakness or blurred speech", "Headache after head injury"],
+    "emergencyWarningSigns": [
+      "Explosive thunderclap onset",
+      "Fever with stiff neck",
+      "Sudden face/arm weakness or blurred speech",
+      "Headache after head injury"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -25,7 +42,11 @@
         "پیشانی پر ٹھنڈا یا نیم گرم گیلا کپڑا رکھیں اور گردن و کندھوں کو نرمی سے آرام دیں۔"
       ]
     },
-    "avoidList": ["Excessive caffeine or sugary energy drinks", "Skipping sleep or dehydration", "Taking frequent daily painkillers without a doctor's plan (causes rebound headaches)"],
+    "avoidList": [
+      "Excessive caffeine or sugary energy drinks",
+      "Skipping sleep or dehydration",
+      "Taking frequent daily painkillers without a doctor's plan (causes rebound headaches)"
+    ],
     "whenToConsultDoctor": "If headaches occur several times a week, wake you from sleep, or do not settle within 48 hours.",
     "whenUrgentCare": "If headache steadily worsens over days, follows mild dehydration/vomiting, or occurs during pregnancy.",
     "whenEmergencyServices": "Call 1122 immediately for sudden worst-ever thunderclap headache, fever + stiff neck, confusion, seizures, or stroke signs.",
@@ -35,12 +56,22 @@
       "pregnancy": "Any new or severe headache in pregnancy requires urgent BP check to rule out preeclampsia."
     },
     "matchingRules": {
-      "symptomIds": ["sym_headache_mild_tension"],
-      "supportingAny": ["assoc_dizziness"],
+      "symptomIds": [
+        "sym_headache_mild_tension"
+      ],
+      "supportingAny": [
+        "assoc_dizziness"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / MedlinePlus", "referenceTitle": "Tension Headaches Guidance", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / MedlinePlus",
+        "referenceTitle": "Tension Headaches Guidance",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -50,11 +81,27 @@
     "shortDescription": "A moderate-to-severe throbbing headache, often on one side, commonly accompanied by nausea and sensitivity to light or sound.",
     "shortDescription_ur": "عموماً سر کے ایک حصے میں دھڑکتا ہوا شدید درد جس کے ساتھ متلی اور روشنی یا آواز سے الجھن ہو سکتی ہے۔",
     "category": "HEAD_NEURO",
-    "commonSymptoms": ["Throbbing one-sided head pain", "Sensitivity to bright light or noise"],
-    "associatedSymptoms": ["Nausea or vomiting", "Visual zig-zag aura before pain"],
-    "riskFactors": ["Family history", "Skipped meals", "Strong odors", "Sleep schedule disruption"],
+    "commonSymptoms": [
+      "Throbbing one-sided head pain",
+      "Sensitivity to bright light or noise"
+    ],
+    "associatedSymptoms": [
+      "Nausea or vomiting",
+      "Visual zig-zag aura before pain"
+    ],
+    "riskFactors": [
+      "Family history",
+      "Skipped meals",
+      "Strong odors",
+      "Sleep schedule disruption"
+    ],
     "possibleSeverity": "MODERATE",
-    "emergencyWarningSigns": ["Sudden peak within seconds", "Fever + stiff neck", "Slurred speech or one-sided paralysis", "First severe migraine after age 50"],
+    "emergencyWarningSigns": [
+      "Sudden peak within seconds",
+      "Fever + stiff neck",
+      "Slurred speech or one-sided paralysis",
+      "First severe migraine after age 50"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -69,7 +116,11 @@
         "درد شروع کرنے والی وجوہات (نیند، بھوک، دھوپ) کا ریکارڈ رکھ کر ڈاکٹر کو دکھائیں۔"
       ]
     },
-    "avoidList": ["Bright sunlight or screens during an attack", "Skipping meals or fasting without medical guidance", "Self-medicating strong painkillers repeatedly"],
+    "avoidList": [
+      "Bright sunlight or screens during an attack",
+      "Skipping meals or fasting without medical guidance",
+      "Self-medicating strong painkillers repeatedly"
+    ],
     "whenToConsultDoctor": "See a doctor for proper preventive options if attacks happen more than twice a month or interfere with work/school.",
     "whenUrgentCare": "If vomiting prevents keeping liquids down for 12+ hours or pain lasts beyond 72 hours.",
     "whenEmergencyServices": "Seek 1122 immediately if weakness on one side, double vision, speech loss, stiff neck, or explosive sudden onset develops.",
@@ -79,11 +130,22 @@
       "pregnancy": "Must verify blood pressure urgently and review only doctor-approved care during pregnancy."
     },
     "matchingRules": {
-      "symptomIds": ["sym_headache_migraine"],
-      "supportingAny": ["assoc_nausea_vomit", "assoc_light_sound"],
+      "symptomIds": [
+        "sym_headache_migraine"
+      ],
+      "supportingAny": [
+        "assoc_nausea_vomit",
+        "assoc_light_sound"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / CDC", "referenceTitle": "Migraine Clinical Guidance", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / CDC",
+        "referenceTitle": "Migraine Clinical Guidance",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -93,11 +155,28 @@
     "shortDescription": "Thunderclap sudden headache or headache paired with fever, stiff neck, confusion, or non-blanching rash requires emergency hospital imaging and care.",
     "shortDescription_ur": "اچانک دھماکہ خیز سر درد یا بخار کے ساتھ گردن اکڑنا، غنودگی یا جسم پر سرخ دھبے فوری ایمرجنسی کی علامت ہیں۔",
     "category": "HEAD_NEURO",
-    "commonSymptoms": ["Sudden 'worst-ever' thunderclap pain", "High fever with stiff neck", "Extreme drowsiness"],
-    "associatedSymptoms": ["Repeated vomiting", "Purple/red spots not fading under pressure", "Confusion or fits"],
-    "riskFactors": ["Recent head blow", "Severe bacterial/viral infection", "High blood pressure"],
+    "commonSymptoms": [
+      "Sudden 'worst-ever' thunderclap pain",
+      "High fever with stiff neck",
+      "Extreme drowsiness"
+    ],
+    "associatedSymptoms": [
+      "Repeated vomiting",
+      "Purple/red spots not fading under pressure",
+      "Confusion or fits"
+    ],
+    "riskFactors": [
+      "Recent head blow",
+      "Severe bacterial/viral infection",
+      "High blood pressure"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Stiff neck", "Non-blanching petechial rash", "Unresponsive or seizing", "Thunderclap onset"],
+    "emergencyWarningSigns": [
+      "Stiff neck",
+      "Non-blanching petechial rash",
+      "Unresponsive or seizing",
+      "Thunderclap onset"
+    ],
     "appropriateFirstAid": "HEAD_SPINAL_TRAUMA",
     "safeHomeCare": {
       "applicable": false,
@@ -106,7 +185,11 @@
       "noteWhenNotApplicable_en": "No safe home remedy — life-threatening conditions such as meningitis or brain bleed require immediate emergency hospital testing.",
       "noteWhenNotApplicable_ur": "اس حالت میں کوئی گھریلو علاج محفوظ نہیں — فوری ہسپتال ایمرجنسی معائنہ اور ٹیسٹ لازمی ہیں۔"
     },
-    "avoidList": ["Waiting at home overnight", "Giving leftover antibiotics or strong sleeping pills", "Laying unresponsive patients flat on their back"],
+    "avoidList": [
+      "Waiting at home overnight",
+      "Giving leftover antibiotics or strong sleeping pills",
+      "Laying unresponsive patients flat on their back"
+    ],
     "whenToConsultDoctor": "Not suitable for routine clinic delay — go straight to emergency.",
     "whenUrgentCare": "Immediate hospital emergency required.",
     "whenEmergencyServices": "Call Rescue 1122 immediately.",
@@ -116,10 +199,21 @@
       "pregnancy": "Also check blood pressure immediately for eclampsia/preeclampsia emergency."
     },
     "matchingRules": {
-      "symptomIds": ["sym_head_thunderclap", "sym_head_fever_stiff_neck", "sym_headache_post_trauma", "sym_fever_petechial_rash"],
+      "symptomIds": [
+        "sym_head_thunderclap",
+        "sym_head_fever_stiff_neck",
+        "sym_headache_post_trauma",
+        "sym_fever_petechial_rash"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "WHO / NHS", "referenceTitle": "Acute Meningitis & Subarachnoid Warning Signs", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / NHS",
+        "referenceTitle": "Acute Meningitis & Subarachnoid Warning Signs",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -129,11 +223,27 @@
     "shortDescription": "Sudden facial droop, one-sided arm/leg weakness, or slurred speech indicates interrupted brain blood flow where every minute counts.",
     "shortDescription_ur": "چہرہ ٹیڑھا ہونا، ایک طرف کا بازو یا ٹانگ کمزور ہونا یا بولنے میں دشواری فوری ہسپتال علاج کی متقاضی ہے۔",
     "category": "HEAD_NEURO",
-    "commonSymptoms": ["Face drooping on one side", "Unable to raise one arm", "Slurred or garbled speech"],
-    "associatedSymptoms": ["Sudden vision loss", "Loss of balance", "Severe sudden headache"],
-    "riskFactors": ["High blood pressure", "Diabetes", "Heart disease", "Smoking", "Older age"],
+    "commonSymptoms": [
+      "Face drooping on one side",
+      "Unable to raise one arm",
+      "Slurred or garbled speech"
+    ],
+    "associatedSymptoms": [
+      "Sudden vision loss",
+      "Loss of balance",
+      "Severe sudden headache"
+    ],
+    "riskFactors": [
+      "High blood pressure",
+      "Diabetes",
+      "Heart disease",
+      "Smoking",
+      "Older age"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Any FAST sign even if it resolves within minutes (TIA)"],
+    "emergencyWarningSigns": [
+      "Any FAST sign even if it resolves within minutes (TIA)"
+    ],
     "appropriateFirstAid": "STROKE_FAST",
     "safeHomeCare": {
       "applicable": false,
@@ -142,7 +252,11 @@
       "noteWhenNotApplicable_en": "No safe home remedy — clot-busting hospital care is strictly time-critical. Call 1122 immediately.",
       "noteWhenNotApplicable_ur": "گھریلو ٹوٹکے ہرگز نہ کریں — وقت انتہائی قیمتی ہے، فوری 1122 یا بڑے ہسپتال جائیں۔"
     },
-    "avoidList": ["Giving water, food, or pills by mouth (choking hazard)", "Waiting to see if weakness improves", "Bloodletting or unverified oils"],
+    "avoidList": [
+      "Giving water, food, or pills by mouth (choking hazard)",
+      "Waiting to see if weakness improves",
+      "Bloodletting or unverified oils"
+    ],
     "whenToConsultDoctor": "Not suitable for routine appointment.",
     "whenUrgentCare": "Emergency stroke hospital required immediately.",
     "whenEmergencyServices": "Call 1122 immediately and record the exact time symptoms started.",
@@ -152,10 +266,18 @@
       "pregnancy": "Pregnancy increases clot and blood pressure risks — immediate hospital transfer needed."
     },
     "matchingRules": {
-      "symptomIds": ["sym_neuro_stroke_fast"],
+      "symptomIds": [
+        "sym_neuro_stroke_fast"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "WHO / CDC", "referenceTitle": "Stroke FAST Recognition & Pre-Hospital Care", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / CDC",
+        "referenceTitle": "Stroke FAST Recognition & Pre-Hospital Care",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -165,11 +287,26 @@
     "shortDescription": "Brief lightheadedness when standing quickly or during hot weather, without fainting, chest pain, or neurological weakness.",
     "shortDescription_ur": "جلدی کھڑے ہونے یا گرمی میں ہلکے چکر آنا، بشرطیکہ بے ہوشی، سینے کا درد یا کمزوری نہ ہو۔",
     "category": "HEAD_NEURO",
-    "commonSymptoms": ["Brief lightheadedness on standing", "Mild fatigue"],
-    "associatedSymptoms": ["Warm weather exposure", "Missed fluids or meals"],
-    "riskFactors": ["Dehydration", "Blood pressure medications", "Prolonged standing"],
+    "commonSymptoms": [
+      "Brief lightheadedness on standing",
+      "Mild fatigue"
+    ],
+    "associatedSymptoms": [
+      "Warm weather exposure",
+      "Missed fluids or meals"
+    ],
+    "riskFactors": [
+      "Dehydration",
+      "Blood pressure medications",
+      "Prolonged standing"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Actual fainting", "Chest pain or palpitations", "Double vision or slurred speech", "BP < 90/60 with cold clammy skin"],
+    "emergencyWarningSigns": [
+      "Actual fainting",
+      "Chest pain or palpitations",
+      "Double vision or slurred speech",
+      "BP < 90/60 with cold clammy skin"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -184,7 +321,11 @@
         "بلڈ پریشر اور شوگر چیک کریں۔"
       ]
     },
-    "avoidList": ["Standing up rapidly from bed", "Driving or climbing stairs while dizzy", "Adding high salt without doctor advice if you have hypertension"],
+    "avoidList": [
+      "Standing up rapidly from bed",
+      "Driving or climbing stairs while dizzy",
+      "Adding high salt without doctor advice if you have hypertension"
+    ],
     "whenToConsultDoctor": "Consult your doctor if dizziness recurs over several days or started after a new prescription.",
     "whenUrgentCare": "If spinning vertigo lasts hours with repeated vomiting or ear hearing loss.",
     "whenEmergencyServices": "Call 1122 if fainting, chest pain, shortness of breath, or any FAST stroke signs occur.",
@@ -194,12 +335,22 @@
       "pregnancy": "Lie on the LEFT side (never flat on back) if lightheaded during mid/late pregnancy."
     },
     "matchingRules": {
-      "symptomIds": ["sym_neuro_mild_dizziness"],
-      "supportingAny": ["assoc_dizziness"],
+      "symptomIds": [
+        "sym_neuro_mild_dizziness"
+      ],
+      "supportingAny": [
+        "assoc_dizziness"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / MedlinePlus", "referenceTitle": "Dizziness & Postural Lightheadedness", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / MedlinePlus",
+        "referenceTitle": "Dizziness & Postural Lightheadedness",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -209,11 +360,29 @@
     "shortDescription": "Heavy pressure, squeezing chest tightness, or pain spreading to the arm, jaw, neck, or back may signal reduced blood flow to the heart muscle.",
     "shortDescription_ur": "سینے میں بھاری دباؤ، جکڑن یا بازو/جبڑے/کمر تک پھیلتا درد دل کے دورے کی خطرناک علامت ہو سکتا ہے۔",
     "category": "CHEST_HEART",
-    "commonSymptoms": ["Crushing central chest tightness", "Pain spreading to left arm, shoulder, jaw, or upper back"],
-    "associatedSymptoms": ["Cold sweat", "Shortness of breath", "Nausea or sudden weakness"],
-    "riskFactors": ["High blood pressure", "Diabetes", "High cholesterol", "Smoking", "Family heart history"],
+    "commonSymptoms": [
+      "Crushing central chest tightness",
+      "Pain spreading to left arm, shoulder, jaw, or upper back"
+    ],
+    "associatedSymptoms": [
+      "Cold sweat",
+      "Shortness of breath",
+      "Nausea or sudden weakness"
+    ],
+    "riskFactors": [
+      "High blood pressure",
+      "Diabetes",
+      "High cholesterol",
+      "Smoking",
+      "Family heart history"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Any crushing chest pressure lasting >5 minutes", "Cold sweat", "Breathlessness", "Fainting"],
+    "emergencyWarningSigns": [
+      "Any crushing chest pressure lasting >5 minutes",
+      "Cold sweat",
+      "Breathlessness",
+      "Fainting"
+    ],
     "appropriateFirstAid": "CHEST_PAIN",
     "safeHomeCare": {
       "applicable": false,
@@ -222,7 +391,11 @@
       "noteWhenNotApplicable_en": "No safe home remedy — call Rescue 1122 immediately for urgent ECG and cardiac hospital treatment.",
       "noteWhenNotApplicable_ur": "کوئی گھریلو ٹوٹکہ محفوظ نہیں — فوری 1122 پر کال کر کے ای سی جی اور کارڈیک ایمرجنسی پہنچیں۔"
     },
-    "avoidList": ["Driving yourself to the hospital", "Assuming severe central chest pressure is only 'gas/acidity'", "Walking up stairs"],
+    "avoidList": [
+      "Driving yourself to the hospital",
+      "Assuming severe central chest pressure is only 'gas/acidity'",
+      "Walking up stairs"
+    ],
     "whenToConsultDoctor": "Do not wait for an outpatient clinic.",
     "whenUrgentCare": "Emergency hospital transfer immediately.",
     "whenEmergencyServices": "Call Rescue 1122 / Edhi 115 immediately.",
@@ -232,11 +405,23 @@
       "pregnancy": "Chest pain or acute breathlessness in pregnancy needs immediate emergency obstetric & cardiac assessment."
     },
     "matchingRules": {
-      "symptomIds": ["sym_chest_crushing", "sym_chest_exertion_radiate"],
-      "supportingAny": ["assoc_sweating", "warn_chest_radiate"],
+      "symptomIds": [
+        "sym_chest_crushing",
+        "sym_chest_exertion_radiate"
+      ],
+      "supportingAny": [
+        "assoc_sweating",
+        "warn_chest_radiate"
+      ],
       "minMatchScore": 40
     },
-    "sources": [{ "institution": "WHO / NHS", "referenceTitle": "Acute Chest Pain & Heart Attack Emergency", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / NHS",
+        "referenceTitle": "Acute Chest Pain & Heart Attack Emergency",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -246,11 +431,26 @@
     "shortDescription": "Localized chest tenderness worse with movement/touch may be muscular strain, while sharp pain on deep breathing can signal lung lining inflammation or clot requiring clinician exam.",
     "shortDescription_ur": "چھونے یا حرکت سے درد پٹھے کا کھنچاؤ ہو سکتا ہے، جبکہ گہری سانس پر چبھن کے لیے ڈاکٹر کا معائنہ ضروری ہے۔",
     "category": "CHEST_HEART",
-    "commonSymptoms": ["Sharp pain on deep breath or cough", "Tender spot on ribs/chest wall"],
-    "associatedSymptoms": ["Recent heavy lifting or coughing bouts", "Mild fever (if infection)"],
-    "riskFactors": ["Vigorous lifting", "Recent viral cough", "Long immobility (clot risk)"],
+    "commonSymptoms": [
+      "Sharp pain on deep breath or cough",
+      "Tender spot on ribs/chest wall"
+    ],
+    "associatedSymptoms": [
+      "Recent heavy lifting or coughing bouts",
+      "Mild fever (if infection)"
+    ],
+    "riskFactors": [
+      "Vigorous lifting",
+      "Recent viral cough",
+      "Long immobility (clot risk)"
+    ],
     "possibleSeverity": "MODERATE",
-    "emergencyWarningSigns": ["Sudden shortness of breath", "Coughing up blood", "Chest pressure radiating to arm/jaw", "Fainting or racing pulse"],
+    "emergencyWarningSigns": [
+      "Sudden shortness of breath",
+      "Coughing up blood",
+      "Chest pressure radiating to arm/jaw",
+      "Fainting or racing pulse"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -263,7 +463,10 @@
         "اگر سانس ٹھیک ہو اور بخار نہ ہو تو بھی ڈاکٹر سے تسلی ضرور کروائیں کہ درد صرف پٹھے کا ہے۔"
       ]
     },
-    "avoidList": ["Ignoring sharp pain accompanied by breathlessness (possible pulmonary embolism or pneumonia)", "Heavy exercise until cleared"],
+    "avoidList": [
+      "Ignoring sharp pain accompanied by breathlessness (possible pulmonary embolism or pneumonia)",
+      "Heavy exercise until cleared"
+    ],
     "whenToConsultDoctor": "Schedule same-day evaluation for sharp pain with breathing.",
     "whenUrgentCare": "Visit urgent care today if accompanied by fever, calf swelling, or persistent pain.",
     "whenEmergencyServices": "Call 1122 if breathlessness, coughing blood, sweating, or radiating pressure develops.",
@@ -273,11 +476,20 @@
       "pregnancy": "Pregnancy raises blood clot risk — seek same-day evaluation for sharp breath-related chest pain."
     },
     "matchingRules": {
-      "symptomIds": ["sym_chest_pleuritic", "sym_chest_wall_strain"],
+      "symptomIds": [
+        "sym_chest_pleuritic",
+        "sym_chest_wall_strain"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / MedlinePlus", "referenceTitle": "Non-Cardiac vs Pleuritic Chest Pain", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / MedlinePlus",
+        "referenceTitle": "Non-Cardiac vs Pleuritic Chest Pain",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -287,11 +499,29 @@
     "shortDescription": "A mild viral infection of the nose and throat causing runny nose, sneezing, mild cough, and sometimes low-grade fever that usually improves within a week.",
     "shortDescription_ur": "ناک اور گلے کا عام وائرل انفیکشن جس میں نزلہ، چھینکیں اور ہلکی کھانسی ہوتی ہے اور عموماً چند دن میں بہتر ہو جاتا ہے۔",
     "category": "BREATHING_AIRWAYS",
-    "commonSymptoms": ["Runny or stuffy nose", "Sneezing", "Mild cough", "Scratchy sore throat"],
-    "associatedSymptoms": ["Mild body ache", "Low-grade fever (<101°F)"],
-    "riskFactors": ["Seasonal viral spread", "Crowded indoor rooms", "Smoke exposure"],
+    "commonSymptoms": [
+      "Runny or stuffy nose",
+      "Sneezing",
+      "Mild cough",
+      "Scratchy sore throat"
+    ],
+    "associatedSymptoms": [
+      "Mild body ache",
+      "Low-grade fever (<101°F)"
+    ],
+    "riskFactors": [
+      "Seasonal viral spread",
+      "Crowded indoor rooms",
+      "Smoke exposure"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Fast breathing", "Chest indrawing", "Stridor noise", "Unable to drink", "Blue lips"],
+    "emergencyWarningSigns": [
+      "Fast breathing",
+      "Chest indrawing",
+      "Stridor noise",
+      "Unable to drink",
+      "Blue lips"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -306,7 +536,11 @@
         "مریض کو سگریٹ اور دھوئیں سے دور رکھیں۔"
       ]
     },
-    "avoidList": ["Self-prescribed antibiotics (antibiotics do NOT treat viral colds)", "Giving honey to infants under 12 months (botulism risk)", "OTC cold syrups in young children"],
+    "avoidList": [
+      "Self-prescribed antibiotics (antibiotics do NOT treat viral colds)",
+      "Giving honey to infants under 12 months (botulism risk)",
+      "OTC cold syrups in young children"
+    ],
     "whenToConsultDoctor": "If fever exceeds 48 hours, ear pain develops, or symptoms fail to improve after 7 days.",
     "whenUrgentCare": "If cough persists over 14 days (needs TB/chronic airway check) or high fever spikes.",
     "whenEmergencyServices": "Call 1122 immediately for fast breathing, chest indrawing, stridor, unable to drink, or bluish lips.",
@@ -316,12 +550,23 @@
       "pregnancy": "Use fluids, rest, and saline drops; verify any medication with your obstetrician."
     },
     "matchingRules": {
-      "symptomIds": ["sym_cough_cold_mild", "sym_sore_throat"],
-      "supportingAny": ["assoc_cough_phlegm"],
+      "symptomIds": [
+        "sym_cough_cold_mild",
+        "sym_sore_throat"
+      ],
+      "supportingAny": [
+        "assoc_cough_phlegm"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO / NHS", "referenceTitle": "WHO IMCI Cough & Cold Care", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / NHS",
+        "referenceTitle": "WHO IMCI Cough & Cold Care",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -331,11 +576,29 @@
     "shortDescription": "Fast breathing, chest tightness, wheezing, or high fever with deep phlegm cough indicates lower airway inflammation needing prompt medical examination.",
     "shortDescription_ur": "تیز سانس، پسلی چلنا، سانس میں سیٹی یا تیز بخار کے ساتھ سینے کی جکڑن فوری طبی معائنے کی متقاضی ہے۔",
     "category": "BREATHING_AIRWAYS",
-    "commonSymptoms": ["Fast or labored breathing", "Deep chest cough with phlegm or wheezing", "High fever"],
-    "associatedSymptoms": ["Chest indrawing", "Difficulty finishing full sentences", "Extreme fatigue"],
-    "riskFactors": ["Asthma history", "Infancy (<5y)", "Age >65", "Smoke/air pollution"],
+    "commonSymptoms": [
+      "Fast or labored breathing",
+      "Deep chest cough with phlegm or wheezing",
+      "High fever"
+    ],
+    "associatedSymptoms": [
+      "Chest indrawing",
+      "Difficulty finishing full sentences",
+      "Extreme fatigue"
+    ],
+    "riskFactors": [
+      "Asthma history",
+      "Infancy (<5y)",
+      "Age >65",
+      "Smoke/air pollution"
+    ],
     "possibleSeverity": "HIGH",
-    "emergencyWarningSigns": ["Chest indrawing or stridor", "Blue lips", "Unable to speak or drink", "RR above age threshold"],
+    "emergencyWarningSigns": [
+      "Chest indrawing or stridor",
+      "Blue lips",
+      "Unable to speak or drink",
+      "RR above age threshold"
+    ],
     "appropriateFirstAid": "BREATHING_DISTRESS",
     "safeHomeCare": {
       "applicable": false,
@@ -344,7 +607,11 @@
       "noteWhenNotApplicable_en": "No safe home remedy alone — suspected pneumonia or severe asthma exacerbation requires doctor auscultation, pulse oximetry, and prescribed treatment.",
       "noteWhenNotApplicable_ur": "صرف گھریلو علاج کافی نہیں — پھیپھڑوں کے معائنے اور آکسیجن کی جانچ کے لیے فوری ڈاکٹر یا ہسپتال جانا ضروری ہے۔"
     },
-    "avoidList": ["Laying a breathless patient flat on their back", "Stopping a prescribed asthma preventer/rescue inhaler", "Taking leftover antibiotics without exam"],
+    "avoidList": [
+      "Laying a breathless patient flat on their back",
+      "Stopping a prescribed asthma preventer/rescue inhaler",
+      "Taking leftover antibiotics without exam"
+    ],
     "whenToConsultDoctor": "See a doctor today if wheeze is mild and completely settled.",
     "whenUrgentCare": "Same-day hospital or BHU visit required for high fever + deep cough or wheezing.",
     "whenEmergencyServices": "Call 1122 immediately for fast breathing, chest indrawing, stridor, blue lips, or exhaustion.",
@@ -354,10 +621,21 @@
       "pregnancy": "Prompt evaluation needed to protect oxygen delivery to both mother and baby."
     },
     "matchingRules": {
-      "symptomIds": ["sym_breathing_severe_unable", "sym_breathing_asthma_wheeze", "sym_cough_fever_chest", "sym_peds_croup_stridor"],
+      "symptomIds": [
+        "sym_breathing_severe_unable",
+        "sym_breathing_asthma_wheeze",
+        "sym_cough_fever_chest",
+        "sym_peds_croup_stridor"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO IMCI / ETAT", "referenceTitle": "Pneumonia & Acute Asthma Triage", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO IMCI / ETAT",
+        "referenceTitle": "Pneumonia & Acute Asthma Triage",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -367,11 +645,26 @@
     "shortDescription": "A cough lasting longer than 2 weeks requires clinic evaluation and sputum/chest testing to rule out tuberculosis (TB), chronic bronchitis, or asthma.",
     "shortDescription_ur": "2 ہفتوں سے زیادہ رہنے والی کھانسی میں ٹی بی، دمہ یا پھیپھڑوں کی جانچ کے لیے قریبی مرکز صحت میں ٹیسٹ ضروری ہے۔",
     "category": "BREATHING_AIRWAYS",
-    "commonSymptoms": ["Cough lasting over 14 days", "Night sweats or unexplained weight loss"],
-    "associatedSymptoms": ["Low afternoon fever", "Fatigue", "Blood-streaked phlegm"],
-    "riskFactors": ["Close household TB contact", "Smoking", "Dust/biomass smoke"],
+    "commonSymptoms": [
+      "Cough lasting over 14 days",
+      "Night sweats or unexplained weight loss"
+    ],
+    "associatedSymptoms": [
+      "Low afternoon fever",
+      "Fatigue",
+      "Blood-streaked phlegm"
+    ],
+    "riskFactors": [
+      "Close household TB contact",
+      "Smoking",
+      "Dust/biomass smoke"
+    ],
     "possibleSeverity": "HIGH",
-    "emergencyWarningSigns": ["Coughing up frank blood", "Severe shortness of breath", "Chest pain"],
+    "emergencyWarningSigns": [
+      "Coughing up frank blood",
+      "Severe shortness of breath",
+      "Chest pain"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": false,
@@ -380,7 +673,10 @@
       "noteWhenNotApplicable_en": "Clinical testing (sputum test / chest X-ray at BHU or hospital) is required rather than relying on cough syrups or home remedies.",
       "noteWhenNotApplicable_ur": "صرف شربت یا گھریلو ٹوٹکوں پر اکتفا نہ کریں — قریبی سرکاری مرکزِ صحت سے بلغم کا ٹیسٹ کروائیں۔"
     },
-    "avoidList": ["Suppressing a >14-day cough blindly with OTC syrups", "Spitting openly around family/infants (cover coughs & ventilate room)"],
+    "avoidList": [
+      "Suppressing a >14-day cough blindly with OTC syrups",
+      "Spitting openly around family/infants (cover coughs & ventilate room)"
+    ],
     "whenToConsultDoctor": "Visit a BHU / TB clinic this week for screening.",
     "whenUrgentCare": "Same-day care if accompanied by fever, weight loss, or chest pain.",
     "whenEmergencyServices": "Call 1122 if coughing large amounts of blood or severe breathlessness.",
@@ -390,10 +686,18 @@
       "pregnancy": "Ensure clinician review before any imaging or medication."
     },
     "matchingRules": {
-      "symptomIds": ["sym_cough_over_14d"],
+      "symptomIds": [
+        "sym_cough_over_14d"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO / National TB Program", "referenceTitle": "Chronic Cough >14 Days Screening", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / National TB Program",
+        "referenceTitle": "Chronic Cough >14 Days Screening",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -403,11 +707,26 @@
     "shortDescription": "A brief mild-to-moderate fever without danger signs, commonly due to a self-limiting viral illness while the body fights infection.",
     "shortDescription_ur": "بغیر کسی خطرناک علامت کے ہلکا یا درمیانہ بخار جو عموماً عام وائرل انفیکشن کی وجہ سے ہوتا ہے۔",
     "category": "FEVER_INFECTION",
-    "commonSymptoms": ["Fever under 48 hours", "Mild tiredness or chills"],
-    "associatedSymptoms": ["Mild headache", "Decreased appetite"],
-    "riskFactors": ["Viral exposure", "Seasonal changes"],
+    "commonSymptoms": [
+      "Fever under 48 hours",
+      "Mild tiredness or chills"
+    ],
+    "associatedSymptoms": [
+      "Mild headache",
+      "Decreased appetite"
+    ],
+    "riskFactors": [
+      "Viral exposure",
+      "Seasonal changes"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Fever in infant <2 months", "Seizures", "Stiff neck or non-blanching rash", "Unable to drink", "Fast breathing"],
+    "emergencyWarningSigns": [
+      "Fever in infant <2 months",
+      "Seizures",
+      "Stiff neck or non-blanching rash",
+      "Unable to drink",
+      "Fast breathing"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -422,7 +741,11 @@
         "ہر 4 سے 6 گھنٹے بعد بخار اور علامات چیک کریں۔"
       ]
     },
-    "avoidList": ["Ice-cold water or spirit/alcohol sponging", "Wrapping feverish patients in heavy blankets", "Unprescribed antibiotics"],
+    "avoidList": [
+      "Ice-cold water or spirit/alcohol sponging",
+      "Wrapping feverish patients in heavy blankets",
+      "Unprescribed antibiotics"
+    ],
     "whenToConsultDoctor": "Consult a doctor if fever lasts beyond 48 hours or keeps rising.",
     "whenUrgentCare": "Same-day clinic/lab review if temperature reaches >=102°F (38.9°C) or if severe body/eye pain starts.",
     "whenEmergencyServices": "Call 1122 immediately for convulsions, confusion, stiff neck, petechial rash, or breathing difficulty.",
@@ -432,12 +755,22 @@
       "pregnancy": "High fever in pregnancy should be reviewed promptly by a doctor."
     },
     "matchingRules": {
-      "symptomIds": ["sym_fever_mild_recent"],
-      "supportingAny": ["assoc_fever_chills"],
+      "symptomIds": [
+        "sym_fever_mild_recent"
+      ],
+      "supportingAny": [
+        "assoc_fever_chills"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO IMCI", "referenceTitle": "Supportive Fever Care Protocol", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO IMCI",
+        "referenceTitle": "Supportive Fever Care Protocol",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -447,11 +780,29 @@
     "shortDescription": "High fever with severe joint/bone/retro-orbital pain or fever lasting over 3 days requires laboratory blood testing — cannot be confirmed without a doctor and lab.",
     "shortDescription_ur": "تیز بخار کے ساتھ جوڑوں/آنکھوں کے پیچھے درد یا 3 دن سے زائد بخار میں لیب ٹیسٹ کے بغیر حتمی تشخیص ممکن نہیں۔",
     "category": "FEVER_INFECTION",
-    "commonSymptoms": ["High fever (>=102°F)", "Severe bone/joint or behind-eye pain", "Prolonged weakness >3 days"],
-    "associatedSymptoms": ["Nausea", "Loss of appetite", "Mild abdominal discomfort"],
-    "riskFactors": ["Mosquito exposure", "Unsafe drinking water", "Monsoon season"],
+    "commonSymptoms": [
+      "High fever (>=102°F)",
+      "Severe bone/joint or behind-eye pain",
+      "Prolonged weakness >3 days"
+    ],
+    "associatedSymptoms": [
+      "Nausea",
+      "Loss of appetite",
+      "Mild abdominal discomfort"
+    ],
+    "riskFactors": [
+      "Mosquito exposure",
+      "Unsafe drinking water",
+      "Monsoon season"
+    ],
     "possibleSeverity": "HIGH",
-    "emergencyWarningSigns": ["Bleeding gums/nose", "Persistent vomiting", "Severe abdominal pain", "Purple skin spots", "Cold clammy skin"],
+    "emergencyWarningSigns": [
+      "Bleeding gums/nose",
+      "Persistent vomiting",
+      "Severe abdominal pain",
+      "Purple skin spots",
+      "Cold clammy skin"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": false,
@@ -460,7 +811,10 @@
       "noteWhenNotApplicable_en": "While sipping clean water/ORS on the way, suspected dengue, malaria, or typhoid requires clinical evaluation and blood tests (CBC/platelets/malaria/cultures) rather than home care alone.",
       "noteWhenNotApplicable_ur": "پانی و او آر ایس جاری رکھتے ہوئے فوری ڈاکٹر اور خون کے ٹیسٹ کروائیں — صرف گھریلو علاج محفوظ نہیں۔"
     },
-    "avoidList": ["Taking NSAID painkillers (aspirin, ibuprofen, diclofenac) when dengue is possible — increases bleeding risk", "Leftover antibiotics before lab/doctor review"],
+    "avoidList": [
+      "Taking NSAID painkillers (aspirin, ibuprofen, diclofenac) when dengue is possible — increases bleeding risk",
+      "Leftover antibiotics before lab/doctor review"
+    ],
     "whenToConsultDoctor": "Required today for clinical exam and CBC / blood smear testing.",
     "whenUrgentCare": "Same-day hospital/BHU testing if fever >=48 hours or severe body ache.",
     "whenEmergencyServices": "Call 1122 immediately for gum/nose bleeding, blood in vomit/stool, severe stomach pain, or extreme restlessness/lethargy.",
@@ -470,11 +824,23 @@
       "pregnancy": "Dengue and malaria carry serious maternal/fetal risks — urgent obstetric review essential."
     },
     "matchingRules": {
-      "symptomIds": ["sym_fever_dengue_pattern", "sym_fever_prolonged_enteric"],
-      "supportingAny": ["assoc_body_joint_ache", "assoc_fever_chills"],
+      "symptomIds": [
+        "sym_fever_dengue_pattern",
+        "sym_fever_prolonged_enteric"
+      ],
+      "supportingAny": [
+        "assoc_body_joint_ache",
+        "assoc_fever_chills"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO / NIH Pakistan", "referenceTitle": "Dengue & Enteric Fever Clinical Guidance", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO / NIH Pakistan",
+        "referenceTitle": "Dengue & Enteric Fever Clinical Guidance",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -484,11 +850,28 @@
     "shortDescription": "Burning or frequent urination often reflects bladder irritation/UTI; if high fever, flank/back pain, or vomiting is present, kidney infection requires urgent care.",
     "shortDescription_ur": "پیشاب میں جلن اور بار بار آنا نالی کا انفیکشن ہو سکتا ہے؛ اگر کمر کے پہلو میں درد اور تیز بخار ہو تو فوری علاج ضروری ہے۔",
     "category": "FEVER_INFECTION",
-    "commonSymptoms": ["Burning on urination", "Frequent urgent small voids"],
-    "associatedSymptoms": ["Lower pelvic pressure", "Cloudy urine", "Flank back pain + fever (kidney warning)"],
-    "riskFactors": ["Dehydration", "Holding urine", "Diabetes", "Pregnancy"],
+    "commonSymptoms": [
+      "Burning on urination",
+      "Frequent urgent small voids"
+    ],
+    "associatedSymptoms": [
+      "Lower pelvic pressure",
+      "Cloudy urine",
+      "Flank back pain + fever (kidney warning)"
+    ],
+    "riskFactors": [
+      "Dehydration",
+      "Holding urine",
+      "Diabetes",
+      "Pregnancy"
+    ],
     "possibleSeverity": "MODERATE",
-    "emergencyWarningSigns": ["High fever with chills + flank back pain", "Vomiting", "Sudden confusion in older adults", "Inability to pass urine"],
+    "emergencyWarningSigns": [
+      "High fever with chills + flank back pain",
+      "Vomiting",
+      "Sudden confusion in older adults",
+      "Inability to pass urine"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -501,7 +884,11 @@
         "درست علاج کے لیے کلینک سے پیشاب کا ٹیسٹ کروائیں؛ پرانی اینٹی بائیوٹکس ہرگز نہ کھائیں۔"
       ]
     },
-    "avoidList": ["Leftover antibiotics (causes resistance and hides kidney infection)", "Holding urine for long hours", "Excessive caffeine/spices"],
+    "avoidList": [
+      "Leftover antibiotics (causes resistance and hides kidney infection)",
+      "Holding urine for long hours",
+      "Excessive caffeine/spices"
+    ],
     "whenToConsultDoctor": "See a doctor within 24 hours for a urine test and proper prescribed course.",
     "whenUrgentCare": "Go today if fever, chills, flank back pain, vomiting, or pregnancy is present.",
     "whenEmergencyServices": "Call 1122 if shivering rigors, confusion, very low BP, or inability to keep fluids down.",
@@ -511,11 +898,22 @@
       "pregnancy": "Even mild urinary symptoms in pregnancy need urgent doctor assessment to protect mother and pregnancy."
     },
     "matchingRules": {
-      "symptomIds": ["sym_uti_burning", "sym_uti_flank_fever"],
-      "supportingAny": ["assoc_burning_urine"],
+      "symptomIds": [
+        "sym_uti_burning",
+        "sym_uti_flank_fever"
+      ],
+      "supportingAny": [
+        "assoc_burning_urine"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / CDC", "referenceTitle": "Urinary Tract & Pyelonephritis Triage", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / CDC",
+        "referenceTitle": "Urinary Tract & Pyelonephritis Triage",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -525,11 +923,28 @@
     "shortDescription": "Sudden severe abdominal pain, board-like rigidity, or progressive right-lower abdominal pain with nausea/fever may require urgent surgical evaluation.",
     "shortDescription_ur": "اچانک سخت پیٹ درد یا دائیں نچلے حصے میں بڑھتا ہوا درد اور متلی/بخار فوری ہسپتال ایمرجنسی کی علامت ہو سکتے ہیں۔",
     "category": "STOMACH_GI",
-    "commonSymptoms": ["Sudden severe or worsening abdominal pain", "Pain moving to lower right abdomen", "Rigid tender belly"],
-    "associatedSymptoms": ["Nausea or vomiting", "Fever", "Loss of appetite"],
-    "riskFactors": ["Acute onset", "Pregnancy (ectopic/obstetric risk)", "Gallstones/ulcer history"],
+    "commonSymptoms": [
+      "Sudden severe or worsening abdominal pain",
+      "Pain moving to lower right abdomen",
+      "Rigid tender belly"
+    ],
+    "associatedSymptoms": [
+      "Nausea or vomiting",
+      "Fever",
+      "Loss of appetite"
+    ],
+    "riskFactors": [
+      "Acute onset",
+      "Pregnancy (ectopic/obstetric risk)",
+      "Gallstones/ulcer history"
+    ],
     "possibleSeverity": "EMERGENCY",
-    "emergencyWarningSigns": ["Board-hard rigid belly", "Fainting/dizziness", "Blood in vomit/stool", "Pregnancy + lower abdominal pain"],
+    "emergencyWarningSigns": [
+      "Board-hard rigid belly",
+      "Fainting/dizziness",
+      "Blood in vomit/stool",
+      "Pregnancy + lower abdominal pain"
+    ],
     "appropriateFirstAid": "ACUTE_ABDOMINAL_EMERGENCY",
     "safeHomeCare": {
       "applicable": false,
@@ -538,7 +953,11 @@
       "noteWhenNotApplicable_en": "No safe home remedy — keep nil by mouth and go to an emergency hospital immediately for surgical and ultrasound assessment.",
       "noteWhenNotApplicable_ur": "کوئی گھریلو علاج محفوظ نہیں — کھانا پینا روک کر فوری ہسپتال ایمرجنسی جائیں۔"
     },
-    "avoidList": ["Laxatives/castor oil (risk of appendix rupture)", "Strong painkillers before doctor exam", "Hot water bottles on a rigid belly"],
+    "avoidList": [
+      "Laxatives/castor oil (risk of appendix rupture)",
+      "Strong painkillers before doctor exam",
+      "Hot water bottles on a rigid belly"
+    ],
     "whenToConsultDoctor": "Not suitable for delayed appointment.",
     "whenUrgentCare": "Immediate hospital emergency required.",
     "whenEmergencyServices": "Call 1122 immediately for sudden rigid belly, pregnancy abdominal pain, fainting, or bloody vomit.",
@@ -548,10 +967,20 @@
       "pregnancy": "Urgent emergency evaluation required to rule out ectopic pregnancy or placental abruption."
     },
     "matchingRules": {
-      "symptomIds": ["sym_abdo_sudden_severe_rigid", "sym_abdo_right_lower_pain", "sym_gi_blood_vomit_stool"],
+      "symptomIds": [
+        "sym_abdo_sudden_severe_rigid",
+        "sym_abdo_right_lower_pain",
+        "sym_gi_blood_vomit_stool"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / WHO", "referenceTitle": "Acute Abdominal Pain Emergency Assessment", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / WHO",
+        "referenceTitle": "Acute Abdominal Pain Emergency Assessment",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -561,11 +990,26 @@
     "shortDescription": "Burning upper stomach discomfort, sour burps, or fullness after heavy or spicy meals without radiating chest pressure or bleeding.",
     "shortDescription_ur": "تیز مرچ مصالحے والے کھانے کے بعد سینے یا معدے کے اوپری حصے میں جلن اور کھٹی ڈکاریں (بغیر دل کے دباؤ یا خون کی قے)۔",
     "category": "STOMACH_GI",
-    "commonSymptoms": ["Upper stomach burning", "Sour taste or reflux after meals", "Mild bloating"],
-    "associatedSymptoms": ["Worse when lying flat after dinner"],
-    "riskFactors": ["Spicy/oily meals", "NSAID painkiller use", "Late-night dinners", "Smoking/tea on empty stomach"],
+    "commonSymptoms": [
+      "Upper stomach burning",
+      "Sour taste or reflux after meals",
+      "Mild bloating"
+    ],
+    "associatedSymptoms": [
+      "Worse when lying flat after dinner"
+    ],
+    "riskFactors": [
+      "Spicy/oily meals",
+      "NSAID painkiller use",
+      "Late-night dinners",
+      "Smoking/tea on empty stomach"
+    ],
     "possibleSeverity": "MILD",
-    "emergencyWarningSigns": ["Crushing chest pain or arm/jaw spread", "Vomiting blood or black tarry stools", "Unintended weight loss or food sticking"],
+    "emergencyWarningSigns": [
+      "Crushing chest pain or arm/jaw spread",
+      "Vomiting blood or black tarry stools",
+      "Unintended weight loss or food sticking"
+    ],
     "appropriateFirstAid": null,
     "safeHomeCare": {
       "applicable": true,
@@ -576,10 +1020,14 @@
       ],
       "steps_ur": [
         "کم مقدار میں ہلکا کھانا کھائیں اور کھانے کے فوراً بعد 2 سے 3 گھنٹے تک سیدھا نہ لیٹیں۔",
+        "اگر رات کو تیزابیت ہو تو بستر کا سرہانا ذرا اونچا رکھیں۔",
         "زیادہ تلی ہوئی چیزیں، تیز چائے اور غیر ضروری درد کی گولیوں سے پرہیز کریں۔"
       ]
     },
-    "avoidList": ["Lying flat right after heavy dinner", "Unnecessary painkillers (ibuprofen/aspirin) on an empty stomach"],
+    "avoidList": [
+      "Lying flat right after heavy dinner",
+      "Unnecessary painkillers (ibuprofen/aspirin) on an empty stomach"
+    ],
     "whenToConsultDoctor": "Consult a doctor if symptoms occur more than twice a week or fail to settle within 2 weeks.",
     "whenUrgentCare": "Visit clinic if swallowing becomes painful or upper pain wakes you at night.",
     "whenEmergencyServices": "Call 1122 immediately for crushing chest/arm pain, cold sweat, or vomiting blood / black stool.",
@@ -589,12 +1037,22 @@
       "pregnancy": "Eat small frequent meals and stay upright after eating; discuss pregnancy-safe options with your doctor."
     },
     "matchingRules": {
-      "symptomIds": ["sym_abdo_epigastric_reflux"],
-      "supportingAny": ["assoc_heartburn_acid"],
+      "symptomIds": [
+        "sym_abdo_epigastric_reflux"
+      ],
+      "supportingAny": [
+        "assoc_heartburn_acid"
+      ],
       "excludeIfSevere": true,
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "NHS / MedlinePlus", "referenceTitle": "Indigestion & Heartburn Guidance", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "NHS / MedlinePlus",
+        "referenceTitle": "Indigestion & Heartburn Guidance",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   },
   {
@@ -604,11 +1062,27 @@
     "shortDescription": "Loose watery stools and mild stomach cramps, most often viral or food-borne, where preventing dehydration with WHO ORS is the top priority.",
     "shortDescription_ur": "پتلے دست اور ہلکے پیٹ درد میں سب سے اہم علاج صاف او آر ایس کے ذریعے پانی کی کمی سے بچاؤ ہے۔",
     "category": "STOMACH_GI",
-    "commonSymptoms": ["Frequent loose watery stools", "Mild stomach cramps", "Mild nausea"],
-    "associatedSymptoms": ["Thirst", "Mild low fever"],
-    "riskFactors": ["Contaminated water/food", "Unwashed hands"],
+    "commonSymptoms": [
+      "Frequent loose watery stools",
+      "Mild stomach cramps",
+      "Mild nausea"
+    ],
+    "associatedSymptoms": [
+      "Thirst",
+      "Mild low fever"
+    ],
+    "riskFactors": [
+      "Contaminated water/food",
+      "Unwashed hands"
+    ],
     "possibleSeverity": "MODERATE",
-    "emergencyWarningSigns": ["Unable to drink", "Vomits everything", "Sunken eyes / no urine >6h", "Blood in stool", "Extreme lethargy"],
+    "emergencyWarningSigns": [
+      "Unable to drink",
+      "Vomits everything",
+      "Sunken eyes / no urine >6h",
+      "Blood in stool",
+      "Extreme lethargy"
+    ],
     "appropriateFirstAid": "SEVERE_DEHYDRATION_SHOCK",
     "safeHomeCare": {
       "applicable": true,
@@ -619,10 +1093,15 @@
       ],
       "steps_ur": [
         "او آر ایس کا 1 پیکٹ 1 لیٹر ابلے ٹھنڈے پانی میں گھول کر تھوڑا تھوڑا بار بار پلائیں (24 گھنٹے بعد باقی محلول ضائع کریں)۔",
-        "کھچڑی، کیلا، دہی اور بچوں کو ماں کا دودھ جاری رکھیں؛ بھوکا نہ رکھیں۔"
+        "کھچڑی، کیلا، دہی اور بچوں کو ماں کا دودھ جاری رکھیں؛ بھوکا نہ رکھیں۔",
+        "ٹوائلٹ کے بعد صابن اور پانی سے ہاتھ اچھی طرح دھوئیں۔"
       ]
     },
-    "avoidList": ["Sugary sodas or energy drinks", "Withholding food/milk", "Unprescribed anti-diarrheal pills or antibiotics"],
+    "avoidList": [
+      "Sugary sodas or energy drinks",
+      "Withholding food/milk",
+      "Unprescribed anti-diarrheal pills or antibiotics"
+    ],
     "whenToConsultDoctor": "Visit clinic if diarrhea lasts beyond 48 hours.",
     "whenUrgentCare": "Same-day care if blood appears in stool, fever is high, or patient is under 6 months.",
     "whenEmergencyServices": "Call 1122 / go to hospital urgently if sunken eyes, absent urine >6h, lethargic, or vomiting everything.",
@@ -632,11 +1111,24 @@
       "pregnancy": "Maintain strict ORS hydration and seek same-day care if vomiting persists."
     },
     "matchingRules": {
-      "symptomIds": ["sym_gi_diarrhea_mild", "sym_gi_vomits_everything", "sym_gi_severe_dehydration"],
-      "supportingAny": ["assoc_loose_stools", "assoc_nausea_vomit"],
+      "symptomIds": [
+        "sym_gi_diarrhea_mild",
+        "sym_gi_vomits_everything",
+        "sym_gi_severe_dehydration"
+      ],
+      "supportingAny": [
+        "assoc_loose_stools",
+        "assoc_nausea_vomit"
+      ],
       "minMatchScore": 45
     },
-    "sources": [{ "institution": "WHO", "referenceTitle": "Diarrhoea Treatment Plan A & C", "year": 2025 }],
+    "sources": [
+      {
+        "institution": "WHO",
+        "referenceTitle": "Diarrhoea Treatment Plan A & C",
+        "year": 2025
+      }
+    ],
     "lastReviewedDate": "2026-11-25"
   }
 ]
